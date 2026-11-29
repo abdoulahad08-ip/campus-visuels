@@ -1,0 +1,51 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Solution cyber",
+   "title": "Ils n'ont pas volé ton téléphone. Ils ont volé ton *numéro.*",
+   "body": "SIM swap : l'arnaque qui vide un Mobile Money sans toucher au téléphone. Glisse."
+  },
+  {
+   "type": "probleme",
+   "tag": "Ça existe ici",
+   "title": "Abidjan, septembre 2026 : 5 134 600 FCFA *envolés*",
+   "body": "Une commerçante perd le réseau. Des complices ont refait sa SIM avec de faux papiers. Son Mobile Money est vidé."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le signal d'alerte",
+   "title": "« Pas de service » sans raison ? *Agis tout de suite*",
+   "body": "Ton téléphone ne capte plus, ceux autour de toi captent : appelle ton opérateur depuis un autre téléphone."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La solution pas à pas",
+   "title": "Protège ton numéro *avant l'arnaque*",
+   "body": "Un numéro pour vendre en ligne, un autre pour ton Mobile Money. Et n'y laisse pas toute ton épargne."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "Réglage WhatsApp",
+   "title": "Active la vérification en *deux étapes*",
+   "body": "Paramètres, Compte, Vérification en deux étapes, Activer. Choisis un code à 6 chiffres. Ta ligne seule ne suffira plus."
+  },
+  {
+   "type": "solution",
+   "tag": "Déjà arrivé ?",
+   "title": "Bloque ta ligne et ton *Mobile Money*",
+   "body": "Appelle ton opérateur d'un autre téléphone, préviens tes contacts, porte plainte : DSC au Sénégal, PLCC en Côte d'Ivoire."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Protège ton argent, puis fais-le *travailler.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
