@@ -1,0 +1,69 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 29 novembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 29 novembre",
+   "title": "BRVM : *pause* après 10 séances de baisse. Ce que ça change pour ton épargne.",
+   "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Wall Street finit la semaine en hausse : le *Nasdaq 100* gagne près de 2,7 %",
+   "body": "Séance raccourcie du 27 novembre"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite *quasi stable* (-0,05 %) après 10 séances de baisse",
+   "body": "Séance du 27 novembre : 453,34 points",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Nigeria : Aeon, startup de cybersécurité, lève *2 M$*",
+   "body": "Annonce du 28 novembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Boston Scientific : *117 789* personnes touchées par une fuite partie d'un appel frauduleux",
+   "body": "Annonce du 28 novembre",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "OpenAI *contre-attaque* Apple en justice sur les secrets industriels",
+   "body": "Riposte du 27 novembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Malouines : le tribunal du droit de la mer rejette la *demande argentine* d'arrêter un forage",
+   "body": "Décision rendue fin novembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Une séance stable ne fait pas *une tendance.*",
+   "body": "-0,05 % vendredi après 10 séances de baisse. Regarde la valeur de chaque société que tu suis, pas seulement l'indice."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
