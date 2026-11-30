@@ -1,0 +1,52 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Leçon de bâtisseur",
+   "title": "Ton premier investissement n'est pas une action. C'est *ta réserve.*",
+   "body": "Ta réserve tiendrait combien de mois ? Réponds par un chiffre, puis glisse."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Investir l'argent dont tu auras *besoin.*",
+   "body": "Sans réserve, c'est l'imprévu qui décide quand tu vends. Souvent au pire moment."
+  },
+  {
+   "type": "resultat",
+   "theme": "turquoise",
+   "tag": "Exemple fictif",
+   "title": "300 000 FCFA investis, le cours baisse de 20 %",
+   "big": "−60 000 FCFA",
+   "body": "Une urgence de 200 000 FCFA arrive : tu vends en baisse et la perte devient définitive."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La leçon",
+   "title": "La réserve d'abord. *La bourse* ensuite.",
+   "body": "Avec une réserve, tu paies l'urgence sans vendre. Tes actions, elles, peuvent attendre."
+  },
+  {
+   "type": "solution",
+   "tag": "3 actions cette semaine",
+   "title": "Construis ta réserve *avant* ta première action.",
+   "body": "1. Calcule tes dépenses du mois. 2. Garde 3 mois à part. 3. Investis le reste, à long terme."
+  },
+  {
+   "type": "promesse",
+   "tag": "Le repère",
+   "title": "3 à 6 mois de dépenses : la *recommandation courante.*",
+   "body": "C'est ce qui te permet d'investir à froid, sans dépendre du cours du jour."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Bâtir, puis investir avec *méthode.*",
+   "big": "campusbourse.com",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours."
+  }
+ ]
+}
