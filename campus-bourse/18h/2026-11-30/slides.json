@@ -1,0 +1,26 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "marque",
+   "theme": "or",
+   "tag": "Quiz BRVM",
+   "title": "Que mesure la *capitalisation* boursière ?",
+   "body": "A. Le cours × le nombre d'actions\nB. Le bénéfice annuel de la société\nC. L'argent dont elle dispose en caisse\nRéponds en commentaire."
+  },
+  {
+   "type": "resultat",
+   "tag": "La réponse : A",
+   "title": "Capitalisation = cours × *nombre d'actions*",
+   "big": "90 Md FCFA",
+   "body": "Exemple fictif : 20 millions d'actions à 4 500 FCFA. Si le cours double, elle double, sans que la société change. B, c'est le résultat net ; C, la trésorerie."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Le prix ne dit pas *la valeur*",
+   "body": "Fiches des sociétés cotées à la BRVM en 3 niveaux, comptes de 5 exercices. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
