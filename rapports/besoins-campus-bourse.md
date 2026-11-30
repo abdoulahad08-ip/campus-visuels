@@ -2,7 +2,7 @@
 
 Mis à jour chaque lundi par le rapport hebdo. On n'invente aucun commentaire : une ligne n'apparaît qu'avec une preuve mesurée.
 
-Dernière mise à jour : 23 nov 2026 (semaine du 16 au 22 nov). **Le texte des commentaires n'est accessible ni via Buffer ni via Metricool** : les « preuves » sont des comptes de commentaires et de vues, pas les mots exacts. Pour avoir les mots, il faudrait que l'utilisateur copie les commentaires reçus (TikTok, LinkedIn, X, WhatsApp) dans ce fichier ou dans le rapport.
+Dernière mise à jour : 30 nov 2026 (semaine du 23 au 29 nov ; 3 commentaires sur 63 posts, textes non accessibles). **Le texte des commentaires n'est accessible ni via Buffer ni via Metricool** : les « preuves » sont des comptes de commentaires et de vues, pas les mots exacts. Pour avoir les mots, il faudrait que l'utilisateur copie les commentaires reçus (TikTok, LinkedIn, X, WhatsApp) dans ce fichier ou dans le rapport.
 
 | Besoin (hypothèse tirée des sujets qui attirent) | Preuve (posts, dates, chiffres) | Fréquence | Réponse possible (post Campus Bourse) |
 |---|---|---|---|
@@ -10,3 +10,8 @@ Dernière mise à jour : 23 nov 2026 (semaine du 16 au 22 nov). **Le texte des c
 | Se protéger des arnaques au téléphone / Mobile Money | « Téléphone volé » 379 vues (18 nov), « code reçu par SMS » 200 (17 nov), Mobile Money 592 (10 nov) | 4 semaines de signal (vues), 0 comm. | Solution cyber mar/jeu/dim : fausses plateformes de trading et faux « conseillers BRVM » sur WhatsApp, vérifier une SGI agréée |
 | Savoir où va son salaire avant d'investir (dettes, épargne) | Question « quelle part de ton salaire part aux dettes ? » 2 comm. (16 nov), sondage « ton salaire s'arrête demain » 1 comm. (9 nov) | 2 semaines, 3 comm. | 18h question courte : « Combien mets-tu de côté avant d'acheter ta 1re action ? Un chiffre. » + concept (épargne de précaution avant la bourse) |
 | Savoir quoi regarder avant d'acheter une action BRVM | « 3 questions avant d'investir » 159 vues mais 4,4 % d'engagement (17 nov) ; dividende 449 (10 nov) ; lancement Campus Bourse 3,07 % et 1 comm. (22 nov) | 3 semaines de signal | Piliers lundi (solution de la semaine) et jeudi (audit fondamental), toujours avec un exemple chiffré |
+| Savoir quoi faire de son épargne quand la BRVM baisse (ajouté le 30 nov) | Bilan mi-semaine « −4,23 % en 2 séances, ce que ça change pour ton épargne » 222 vues (25 nov, top 2) ; Flash LinkedIn 26 nov (9e baisse) : seul commentaire LinkedIn | 1 semaine, 1 comm. | Pilier mercredi/vendredi « ce que ça change pour ton épargne » + 18h démo liste de suivi / comparateur |
+| Ne pas mettre tout son argent au même endroit (ajouté le 30 nov) | Démo « Ton argent BRVM dans un seul secteur ? » 229 vues, 1 partage (25 nov, top 1) | 1 semaine | 18h démo « Mon portefeuille » (plafond 35 % par secteur) + concept diversification |
+| Tenir son épargne dans la durée (ajouté le 30 nov) | « Épargne : ne pas y toucher, c'est ça la vraie discipline » 173 vues, 4,6 % (27 nov, top 3) ; « dépenses de cérémonies » 160 (23 nov) | 1 semaine (+ « salaire » les semaines précédentes) | Leçon de bâtisseur lun/ven : épargne de précaution avant la 1re action |
+
+Mise à jour du 30 nov sur les lignes existantes : arnaques — 1 commentaire (« 20 % par mois sur WhatsApp », 136 vues, 24 nov) ; vocabulaire anglais — « earnings / revenue » 141 vues, 3,8 % (25 nov), « since / for » 121 (28 nov) ; quoi regarder avant d'acheter — dividende-piège 135, audit Sonatel 131, « −30 % = bon marché ? » 122.
