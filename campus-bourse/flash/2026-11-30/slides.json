@@ -1,0 +1,69 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 30 novembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 30 novembre",
+   "title": "Nigeria : l'IPO Dangote demandée *près de 3 fois*. Ce que ça change pour toi.",
+   "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Asie en forte hausse lundi : le *Kospi* bondit de 6,2 %, le Nikkei gagne 2,3 %",
+   "body": "Séance du 30 novembre"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "Nigeria : l'IPO de la raffinerie Dangote demandée *près de 3 fois*",
+   "body": "Cotation au NGX prévue le 1er décembre",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Égypte : la start-up logistique Trella lève *22 M$*",
+   "body": "Annonce du 30 novembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Ghana : après des cyberattaques, la banque centrale *limite les retraits* numériques",
+   "body": "Annonce du 29 novembre",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Nigeria : projet de *data center IA* jusqu'à 100 MW à Lagos",
+   "body": "Lettre d'intention du 29 novembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Ukraine : Zelensky se dit prêt à un *cessez-le-feu* sur la ligne de front actuelle",
+   "body": "Déclaration du 29 novembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Une forte demande ne dit rien du *juste prix.*",
+   "body": "Près de 3 fois l'offre et 3,8 millions de souscripteurs. Le cours peut monter comme baisser : regarde ce que la société gagne, ce qu'elle doit et le prix payé."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
