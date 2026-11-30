@@ -1,0 +1,3 @@
+Aucune source externe : exemple entièrement fictif (sociétés A et B), chiffres construits pour la démonstration et vérifiés en Python.
+ROE = bénéfice net ÷ capitaux propres ; endettement = dettes ÷ capitaux propres (définitions standard).
+Visuel preuve produit : campus-bourse/captures/rendus/04_verdict (capture réelle du 25 nov 2026, zones masquées).

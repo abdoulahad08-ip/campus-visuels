@@ -1,0 +1,47 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "La solution de la semaine",
+   "title": "Un ROE de *30 %* peut cacher un piège",
+   "body": "ROE = bénéfice ÷ capitaux propres. Seul, il ne dit pas d'où vient la rentabilité. Exemple fictif."
+  },
+  {
+   "type": "resultat",
+   "tag": "Exemple fictif · Société A · en FCFA",
+   "title": "Bénéfice 300 M, capitaux propres 1 000 M",
+   "big": "ROE 30 %",
+   "body": "Mais 4 000 M FCFA de dettes : c'est surtout l'argent emprunté qui gonfle ce ROE."
+  },
+  {
+   "type": "resultat",
+   "theme": "turquoise",
+   "tag": "Exemple fictif · Société B · en FCFA",
+   "title": "Bénéfice 200 M, capitaux propres 1 000 M",
+   "big": "ROE 20 %",
+   "body": "Et seulement 500 M FCFA de dettes : la rentabilité vient surtout de son activité."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Le ratio qui révèle",
+   "title": "Dettes ÷ capitaux *propres*",
+   "big": "4 vs 0,5",
+   "body": "A emprunte 4 FCFA pour 1 FCFA des actionnaires. Si l'activité ralentit, la dette reste à payer."
+  },
+  {
+   "type": "solution",
+   "tag": "La méthode",
+   "title": "Lis le ROE avec la *dette* et 5 ans d'historique",
+   "body": "Un ROE régulier sans dette excessive pèse plus qu'un pic isolé. Banques : compare entre banques."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Lis la *rentabilité* et le risque ensemble",
+   "body": "Les ratios des sociétés cotées à la BRVM sur 5 exercices. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
