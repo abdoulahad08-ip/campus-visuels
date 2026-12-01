@@ -1,0 +1,69 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 1er décembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 1er décembre",
+   "title": "BRVM : rebond après plusieurs baisses. *Ce que ça change* pour ton épargne.",
+   "body": "Tu as vendu pendant la baisse ? OUI / NON\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Nigeria : la croissance du PIB atteint *4,99 %* au 3e trimestre",
+   "body": "Plus haut depuis 2021 · chiffres du 30 novembre"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite reprend *0,59 %* à 456,03 points",
+   "body": "Séance du 30 novembre, après plusieurs baisses",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "LoftyInc boucle un fonds de *60  M$* pour les start-up africaines",
+   "body": "Clôture annoncée le 1er décembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Attaques dopées à l'IA : des firmes cyber *refusent des victimes*",
+   "body": "Hausse des intrusions signalée le 30 novembre",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "WIOCC : nouveaux investisseurs pour ses *câbles et data centers*",
+   "body": "AFC, Vision Invest et DFC · 30 novembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Guinée-Bissau : la CEDEAO *préoccupée* par le report des élections",
+   "body": "Scrutin repoussé à novembre 2028"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Une séance ne fait pas *une tendance.*",
+   "body": "+0,59 % lundi après plusieurs baisses. Ton épargne se juge sur des années : regarde ce que gagnent les sociétés que tu détiens."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
