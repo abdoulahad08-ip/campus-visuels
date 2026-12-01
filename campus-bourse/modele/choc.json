@@ -1,0 +1,131 @@
+[
+ {
+  "nom": "m01_couverture",
+  "kicker": "Le modèle Campus Bourse",
+  "titre": "Comment on analyse *chaque société cotée*",
+  "puces": [
+   "Le baromètre du marché",
+   "Tendance et volatilité",
+   "La valorisation",
+   "Le verdict du modèle",
+   "Les règles du portefeuille"
+  ]
+ },
+ {
+  "nom": "m02_barometre",
+  "kicker": "1 · Baromètre",
+  "titre": "Le marché *en un coup d'œil.*",
+  "texte": "Situation à la séance du 1er décembre 2026.",
+  "source": "campus-bourse/captures/sources/m_barometre.jpg",
+  "crop": [
+   30,
+   285,
+   690,
+   560
+  ],
+  "stats": [
+   {
+    "v": "15",
+    "l": "titres en survente"
+   },
+   {
+    "v": "22",
+    "l": "près de leur plus bas"
+   },
+   {
+    "v": "3",
+    "l": "sous la valeur centrale"
+   }
+  ]
+ },
+ {
+  "nom": "m03_technique",
+  "kicker": "2 · Lecture technique",
+  "titre": "Tendance, volatilité, supports : *déjà calculés.*",
+  "texte": "Pour chaque titre, sans logiciel de trading.",
+  "source": "campus-bourse/captures/sources/m_tendance_volatilite.jpg",
+  "crop": [
+   30,
+   145,
+   690,
+   700
+  ]
+ },
+ {
+  "nom": "m04_valorisation",
+  "kicker": "3 · Valorisation",
+  "titre": "Ce que vaut *vraiment* une société.",
+  "texte": "Valeur intrinsèque, prix max d'achat, fourchette, marge de sécurité.",
+  "source": "campus-bourse/captures/sources/m_valorisation_palm.jpg",
+  "crop": [
+   30,
+   425,
+   690,
+   1045
+  ],
+  "masquer": [
+   [
+    60,
+    505,
+    660,
+    565
+   ],
+   [
+    60,
+    755,
+    420,
+    820
+   ],
+   [
+    60,
+    960,
+    420,
+    1025
+   ]
+  ]
+ },
+ {
+  "nom": "m05_verdict",
+  "kicker": "4 · Verdict",
+  "titre": "Un modèle *exigeant.*",
+  "texte": "Au 1er décembre, un seul titre passait l'ensemble des critères.",
+  "source": "campus-bourse/captures/sources/m_verdict_du_jour.jpg",
+  "crop": [
+   30,
+   265,
+   690,
+   780
+  ]
+ },
+ {
+  "nom": "m06_portefeuille",
+  "kicker": "5 · Portefeuille",
+  "titre": "Combien mettre *sur chaque ligne ?*",
+  "texte": "Un rôle et un plafond pour chaque titre : cœur ou satellite.",
+  "source": "campus-bourse/captures/sources/m_titres_a_suivre.jpg",
+  "crop": [
+   30,
+   330,
+   690,
+   860
+  ],
+  "masquer": [
+   [
+    40,
+    425,
+    300,
+    860
+   ]
+  ]
+ },
+ {
+  "nom": "m07_cta",
+  "kicker": "Campus Bourse",
+  "titre": "L'analyse est faite. *Toi, tu décides.*",
+  "puces": [
+   "Comprendre les chiffres",
+   "Analyser sans Excel",
+   "Décider avec méthode"
+  ]
+ }
+]
