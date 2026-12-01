@@ -1,0 +1,26 @@
+Duel de valeur 1er déc 2026 — PALM CI vs SOGB (exercice 2025, cours du 30/11/2026)
+
+BRVM, états financiers PALM CI exercice 2025 (résultat net 15 508 655 k FCFA ; capitaux propres 142 638 984 k ; dividendes 7 754 327 k ; dividende brut proposé 502 FCFA ; RN 2024 15 861 643 k)
+https://www.brvm.org/sites/default/files/20260323_-_etats_financiers_-_exercice_2025_-_palm_ci.pdf
+BRVM, états financiers SOGB exercice 2025 (résultat net 12 492 623 k FCFA ; capital 21 601 840 k + primes et réserves 34 335 898 k + résultat = 68 430 361 k ; dividendes 12 313 049 k ; RN 2024 13 110 790 k)
+https://www.brvm.org/sites/default/files/20260422_-_etats_financiers_syscohada_-_exercice_2025_-_sogb_ci.pdf
+Sikafinance, cotation PALC (clôture 30/11/2026 : 7 310 FCFA, veille 7 350, −0,54 %)
+https://www.sikafinance.com/marches/cotation_PALC.ci
+Sikafinance, cotation SOGC (clôture 30/11/2026 : 7 150 FCFA, veille 7 230, −1,11 %)
+https://www.sikafinance.com/marches/cotation_SOGC.ci
+BRVM, fiche PALC (séance du 30/11/2026 : cours de référence 7 350 FCFA, PER 7,33, 15 459 316 titres)
+https://www.brvm.org/fr/palc
+BRVM, fiche SOGC (séance du 30/11/2026 : cours de référence 7 200 FCFA, PER 12,45, 21 601 840 titres)
+https://www.brvm.org/fr/sogc
+Richbourse, dividendes PALC (net 441,40 FCFA versé le 29 juin 2026) et SOGC (net 501,60 FCFA versé le 6 août 2026)
+https://www.richbourse.com/common/dividende/index/PALC
+https://www.richbourse.com/common/dividende/index/SOGC
+Le Jecos via AllAfrica, SOGB résultat net 2025 en baisse de 4,71 %
+https://fr.allafrica.com/stories/202605110849.html
+Daba Finance, PALM CI résultats 2025 (CA 197,6 Md, RN 15,5 Md, dividende brut 502 FCFA)
+https://dabafinance.com/fr/nouvelles/producteur-palm-c-te-d-ivoire-sorties-2025-r-sultats-sur-le-brvm
+
+Calculs (Python), cours de clôture du 30/11/2026 (7 310 et 7 150, confirmés par brvm.org « Cours Clôture » et Sikafinance) : ROE = RN ÷ capitaux propres fin 2025 ; BPA = RN ÷ titres ; PER = cours ÷ BPA ; DPA brut = dividendes ÷ titres ; rendement brut = DPA brut ÷ cours ; payout = dividendes ÷ RN.
+PALM CI : ROE 10,87 % ; BPA 1 003,2 ; PER 7,29 ; DPA brut 501,6 (annoncé 502) ; rendement brut 6,86 % ; payout 50,0 % ; RN −2,2 %.
+SOGB : ROE 18,26 % ; BPA 578,3 ; PER 12,36 ; DPA brut 570,0 ; rendement brut 7,97 % ; payout 98,6 % ; RN −4,7 %.
+(Le PER affiché par brvm.org, 7,33 / 12,45, utilise le cours de référence 7 350 / 7 200.)

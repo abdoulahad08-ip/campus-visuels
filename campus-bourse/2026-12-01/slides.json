@@ -1,0 +1,50 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "corail",
+   "tag": "Le duel de valeur",
+   "title": "Palmier à huile à la BRVM : 3 chiffres *avant le cours*",
+   "body": "PALM CI et SOGB, comptes 2025. Tu lis quoi en premier : ROE, dividende ou PER ?"
+  },
+  {
+   "type": "resultat",
+   "theme": "foret",
+   "tag": "Chiffre 1 · ROE 2025",
+   "title": "Bénéfice ÷ capitaux *propres*",
+   "big": "10,9 % vs 18,3 %",
+   "body": "PALM CI vs SOGB. SOGB travaille avec 68 Md FCFA de capitaux propres, PALM CI avec 143 Md."
+  },
+  {
+   "type": "resultat",
+   "theme": "turquoise",
+   "tag": "Chiffre 2 · Rendement brut",
+   "title": "Dividende 2025 ÷ cours du *30 nov.*",
+   "big": "6,9 % vs 8,0 %",
+   "body": "PALM CI 502, SOGB 570 FCFA bruts par action, avant IRVM. Bénéfice distribué : 50 % contre 99 %."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Chiffre 3 · PER",
+   "title": "Cours ÷ bénéfice par *action* 2025",
+   "big": "7,3 vs 12,4",
+   "body": "PALM CI vs SOGB. Combien d'années de bénéfice 2025 le cours du 30 nov. représente."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "La méthode",
+   "title": "Un chiffre seul ne *décide* rien",
+   "body": "Les deux bénéfices ont reculé en 2025. Lis chaque ratio sur 5 exercices, jamais sur un seul."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Compare-les *toi-même*",
+   "body": "Le comparateur face-à-face des sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
