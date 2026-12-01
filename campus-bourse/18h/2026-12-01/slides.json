@@ -1,0 +1,26 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "marque",
+   "theme": "corail",
+   "tag": "Le concept du jour",
+   "title": "Le *taux de distribution*, c'est quoi ?",
+   "body": "La part du bénéfice qu'une société verse en dividendes.\nTu le vérifies avant d'acheter ? OUI ou NON\nRéponds en commentaire."
+  },
+  {
+   "type": "resultat",
+   "tag": "Exemple fictif",
+   "title": "Bénéfice 1 000 FCFA  dividende *600* FCFA",
+   "big": "60 %",
+   "body": "Taux = dividende ÷ bénéfice par action.\nLe reste, 400 FCFA, sert à investir ou à se désendetter.\nÀ 1 200 FCFA de dividende, le taux passe à 120 % : la société verse plus qu'elle ne gagne, ça ne dure pas."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Bénéfices et dividendes sur *5 ans*",
+   "body": "Pour chaque société cotée à la BRVM, les comptes de 5 exercices officiels, pour lire un taux dans la durée.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
