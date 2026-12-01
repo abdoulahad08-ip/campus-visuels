@@ -1,0 +1,51 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Solution cyber",
+   "title": "Grosse introduction en bourse, *grosse arnaque* en embuscade",
+   "body": "On t'a déjà proposé des actions sur WhatsApp ? OUI ou NON. Glisse."
+  },
+  {
+   "type": "probleme",
+   "tag": "Ça existe vraiment",
+   "title": "Septembre 2026 : alerte dès l'ouverture de l'*IPO Dangote*",
+   "body": "Le régulateur boursier du Nigeria met en garde contre de fausses plateformes : passer uniquement par les canaux autorisés."
+  },
+  {
+   "type": "probleme",
+   "theme": "turquoise",
+   "tag": "Le scénario",
+   "title": "« Réserve tes actions, *places limitées* »",
+   "body": "Un message WhatsApp, un lien, puis un numéro Mobile Money où payer vite. Ensuite, plus de nouvelles."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Les signaux d'alerte",
+   "title": "4 signaux qui doivent te *stopper*",
+   "body": "Paiement sur un numéro perso. Urgence. Gain promis. Aucune SGI agréée nommée."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La solution pas à pas",
+   "title": "Paie une SGI agréée, *jamais* un particulier",
+   "body": "Une action s'achète via une SGI agréée par l'AMF-UMOA, sur un compte-titres à ton nom. Vérifie la liste officielle."
+  },
+  {
+   "type": "solution",
+   "tag": "Déjà payé ?",
+   "title": "Ne paie plus *rien*",
+   "body": "Garde les captures, signale le numéro à ton opérateur, porte plainte : DSC au Sénégal, PLCC en Côte d'Ivoire."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Protège ton argent, puis fais-le *travailler.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
