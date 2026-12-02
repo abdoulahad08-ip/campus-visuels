@@ -1,0 +1,52 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Leçon d'anglais",
+   "title": "« The market is bull » ? *Faux.*",
+   "body": "Taureau ou ours ? Les 4 mots de la bourse à connaître en anglais. Glisse."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "Mot n°1",
+   "title": "Marché haussier = a *bull market*",
+   "body": "Les prix montent, ou on s'attend à ce qu'ils montent.\nIt's a bull market.\n→ C'est un marché haussier."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "Mot n°2",
+   "title": "Marché baissier = a *bear market*",
+   "body": "Repère courant : un indice en chute de 20 % ou plus.\nWe are in a bear market.\n→ Nous sommes en marché baissier."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Erreur fréquente",
+   "title": "Bull et bear sont des *noms*",
+   "body": "Pour décrire, prends l'adjectif.\nFaux : The market is bull.\nJuste : The market is bullish.\nFaux : I am bear.\nJuste : I am bearish."
+  },
+  {
+   "type": "promesse",
+   "tag": "Exercice",
+   "title": "À toi : trouve le *bon mot*",
+   "body": "1. Prices keep rising: it's a ___ market.\n2. She expects a rise: she is ___.\n3. Index down 20%? A ___ market."
+  },
+  {
+   "type": "resultat",
+   "tag": "Correction",
+   "title": "Tu as trouvé les *trois* ?",
+   "big": "bull · bullish · bear",
+   "body": "Devant « market » : le nom. Après « is » : bullish ou bearish."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Apprendre, une leçon à la *fois.*",
+   "big": "campusbourse.com",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours."
+  }
+ ]
+}
