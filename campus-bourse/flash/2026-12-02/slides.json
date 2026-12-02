@@ -1,0 +1,69 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 2 décembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 2 décembre",
+   "title": "Warren Buffett est mort à 96 ans. *Ce que ça change* pour ton épargne.",
+   "body": "Tu gardes tes actions plus d'un an ? OUI / NON\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Pétrole : le Brent gagne *1,8 %* à 92,06 $ le baril",
+   "body": "Séance du 1er décembre, tensions à Ormuz"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "Warren Buffett, l'investisseur de Berkshire Hathaway, est *décédé* à 96 ans",
+   "body": "Annonce de Berkshire Hathaway, 1er décembre",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Nigeria : Chowdeck lève *21 M$* en série B",
+   "body": "Livraison à domicile · annoncé le 1er décembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "React2Keys : plus de *50 000 identifiants* volés via une faille Next.js",
+   "body": "Faille non corrigée sur plus de 19 000 serveurs",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Vodacom obtient *433 M€* de la BEI et de l'UE pour ses réseaux",
+   "body": "5 pays africains · annoncé le 1er décembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "L'Estonie *ferme* ses postes-frontières routiers avec la Russie",
+   "body": "Pour au moins six mois"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Comprendre l'entreprise, puis laisser *le temps* travailler.",
+   "body": "Sa disparition ne change pas les comptes des sociétés que tu suis. Sa démarche, elle, reste valable."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
