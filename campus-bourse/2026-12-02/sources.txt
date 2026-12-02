@@ -1,0 +1,20 @@
+Bilan mi-semaine BRVM — mercredi 2 déc 2026 (séances du lundi 30 nov et du mardi 1er déc 2026 ; séance du mercredi 2 déc non close au moment de la production, 07h45 Dakar). Aucune source citée dans les posts (consigne du 27 nov).
+
+- BRVM, Bulletin Officiel de la Cote du mardi 1er décembre 2026 (Composite 468,75, +2,79 %, +35,57 % depuis le 1er janvier ; BRVM 30 227,07 ; Prestige 176,48 ; capitalisation actions 18 381 904 703 300 FCFA ; 35 hausses, 6 baisses, 5 inchangées ; Top 5 : Coris Bank International BF, SAFCA CI +7,42 %, Sicable, BOA CI, BIIC ; Flop 5 : AGL CI, NEI-CEDA CI -3,90 %, Erium CI, TotalEnergies Marketing CI, CFAO Motors CI)
+  https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261201.pdf
+- BRVM, Indices (séance du lundi 30 nov 2026 : Composite 456,03, +0,59 %, préc. 453,34 ; capitalisation actions 17 883 061 872 135 FCFA ; 21 hausses, 23 baisses, 4 inchangés ; Top 5 dont SAFC +5,94 % ; Flop 5 dont NEIC -6,46 %) puis séance du 1er déc (468,75, +2,79 %)
+  https://www.brvm.org/fr/indices/1000
+- Le Jecos, « BRVM : Les indices phares enregistrent leur sixième journée de baisse ininterrompue ce vendredi 20 novembre 2026 » (Composite 492,89)
+  https://www.lejecos.com/BRVM-Les-indices-phares-enregistrent-leur-sixieme-journee-de-baisse-ininterrompue-ce-vendredi-20-novembre-2026_a31884.html
+- KIVIA Finance, « Alios Finance CI : Le bénéfice bondit de 231 % à 731 millions FCFA à fin juin 2026 » (04/09/2026 ; S1 2025 : 221 M ; PNB +37 % à 2,91 Md ; coût du risque : charge nette 93 M -> reprise nette 261 M)
+  https://kivia.finance/actualites/article/alios-finance-ci-le-benefice-bondit-de-231-a-731-millions-fcfa-a-fin-juin-2026--6a9a92ac9bcf712020565d06
+- Sikafinance, « NEI-CEDA CI : Baisse de 94 % du résultat net à fin septembre 2026 » (résultat net redevenu positif à fin sept. après un S1 déficitaire)
+  https://www.sikafinance.com/premium/nei-ceda-ci-baisse-de-94-du-resultat-net-a-fin-septembre-2026_65441
+- Le Jecos, « La société NEI-CEDA réalise un résultat net déficitaire de 864 millions FCFA au premier semestre 2026 » (24/11/2026)
+  https://www.lejecos.com/La-societe-NEI-CEDA-realise-un-resultat-net-deficitaire-de-864-millions-FCFA-au-premier-semestre-2026_a31894.html
+
+Calculs (Python) : 468,75/453,34-1 = +3,40 % ; 468,75/492,89-1 = -4,90 % ; 18 381,905-17 883,062 = +498,8 Md FCFA (≈ 499).
+Valeur des transactions non citée (brvm.org 3,04 Md vs BOC 1,16 Md : périmètres différents).
+Coris Bank International (1re hausse les 2 jours) volontairement non citée (consignes : OPV Coris Bank CI en cours).
+Aucun lien de cause affirmé entre les publications et les variations de cours.
+Cible : salarié qui construit son patrimoine (cible 1) · motivation : sécurité · déclencheur : confiance · fonctionnalité : alerte de plafond prudentiel 35 % (Mon portefeuille) + comptes 5 exercices officiels. Visuel preuve produit : 12_tableau_de_bord (1re utilisation).

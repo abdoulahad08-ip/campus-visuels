@@ -1,0 +1,49 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "foret",
+   "tag": "Bilan mi-semaine BRVM",
+   "title": "+3,4 % en 2 séances : ce que ça change pour ton *épargne*",
+   "body": "Séances des 30 nov. et 1er déc. Tu as acheté, vendu ou rien touché ?"
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "L'indice · 1er déc.",
+   "title": "BRVM Composite : rebond sur *2 séances*",
+   "big": "468,75 pts",
+   "body": "+0,59 % lundi, +2,79 % mardi. Mardi : 35 hausses, 6 baisses, 5 inchangées."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Le recul",
+   "title": "Toujours sous le niveau du *20 novembre*",
+   "big": "−4,9 %",
+   "body": "492,89 points le 20 nov., 468,75 le 1er déc. Deux séances ne font pas une tendance."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "Côté comptes",
+   "title": "Le cours bouge vite, les *comptes* moins",
+   "body": "SAFCA (hausse) : bénéfice S1 2026 de 731 M FCFA. NEI-CEDA (baisse) : bénéfice à fin sept. en recul de 94 %."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Pour ton épargne",
+   "title": "3 réflexes quand le marché *rebondit*",
+   "body": "Ne pas courir après la hausse. Lire les comptes société par société. Vérifier le poids de chaque secteur."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Suis les *fondamentaux*, pas seulement le cours",
+   "body": "Comptes de 5 exercices officiels et alerte de concentration sectorielle. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
