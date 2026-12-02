@@ -1,0 +1,26 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "marque",
+   "theme": "turquoise",
+   "tag": "Démo Campus Bourse",
+   "title": "La BRVM rebondit : tu *cours* après le prix ?",
+   "body": "Ou tu fixes ton prix d'achat à l'avance ?\nTu as déjà passé un ordre à cours limité ? OUI ou NON\nRéponds en commentaire."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Démo Campus Bourse",
+   "title": "La liste de suivi des *points d'entrée*",
+   "body": "1. Tu ajoutes les sociétés cotées que tu suis.\n2. Campus Bourse calcule pour chacune un cours d'achat avec marge de sécurité.\n3. Tu prépares ton ordre à cours limité, à froid.\nExemple fictif : cours 5 000 FCFA, ordre limité à 4 600 FCFA. Il ne s'exécute qu'à 4 600 FCFA ou moins."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Ton prix, *décidé à froid*",
+   "body": "Liste de suivi, marge de sécurité et comptes de 5 exercices. Essai gratuit 7 jours, sans carte bancaire.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
