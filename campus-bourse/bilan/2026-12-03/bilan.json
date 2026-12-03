@@ -1,0 +1,90 @@
+{
+ "date_txt": "Jeudi 3 décembre 2026",
+ "titre": "Une hausse, pas pour tous",
+ "indice": {
+  "niveau": 485.62,
+  "var_pct": 1.08,
+  "var_pts": 5.19,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62
+  ]
+ },
+ "hausses": 25,
+ "stables": 10,
+ "baisses": 13,
+ "capitaux": "2,04 Md FCFA",
+ "hausses_top": [
+  {
+   "sym": "STAC",
+   "nom": "SETAO CI",
+   "var": 6.24,
+   "detail": "Clôture 2 300 F · −7,28 % la veille"
+  },
+  {
+   "sym": "CFAC",
+   "nom": "CFAO CI",
+   "var": 5.75,
+   "detail": "Clôture 1 195 F"
+  },
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": 5.7,
+   "detail": "Clôture 1 390 F"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "NTLC",
+   "nom": "Nestlé CI",
+   "var": -5.94,
+   "detail": "Clôture 12 040 F"
+  },
+  {
+   "sym": "TTLC",
+   "nom": "TotalEnergies CI",
+   "var": -4.75,
+   "detail": "Clôture 2 810 F"
+  },
+  {
+   "sym": "SDSC",
+   "nom": "AGL CI",
+   "var": -3.6,
+   "detail": "Clôture 2 410 F"
+  }
+ ],
+ "lecture": "L'indice monte de 1,08 %, mais 23 titres sur 48 n'ont pas progressé. Et SETAO CI reprend 6,24 % après −7,28 % la veille : un jour ne dit rien d'une entreprise.",
+ "solution": "Sur Campus Bourse, le baromètre et la fiche société te montrent ce que l'indice cache.",
+ "focus": {
+  "titre": "LES POIDS LOURDS DE LA COTE",
+  "note": "variation du jour",
+  "unite": " %",
+  "lignes": [
+   {
+    "sym": "SNTS",
+    "nom": "Sonatel",
+    "val": 3.29
+   },
+   {
+    "sym": "ORAC",
+    "nom": "Orange CI",
+    "val": 2.16
+   },
+   {
+    "sym": "SGBC",
+    "nom": "SGBCI",
+    "val": 1.05
+   },
+   {
+    "sym": "ECOC",
+    "nom": "Ecobank CI",
+    "val": 0.0
+   }
+  ]
+ }
+}

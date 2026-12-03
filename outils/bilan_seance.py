@@ -8,6 +8,7 @@ bilan.json = {
  "contributions": [{"sym":"SNTS","nom":"Sonatel","pts":6.9}, ...] (optionnel, 3 à 4 lignes),
  "hausses_top": [{"sym":"SLBC","nom":"Solibra CI","var":7.50,"detail":"38 700 F · 22 MF échangés"}, x3],
  "baisses_top": [ idem x3 ],
+ "focus": {"titre":"LES POIDS LOURDS DE LA COTE","note":"variation du jour","unite":" %","lignes":[{"sym","nom","val"}]} (optionnel, si pas de contributions),
  "lecture": "Le point d'attention : ... (≤ 220 caractères)",
  "solution": "Sur Campus Bourse : ... (≤ 120 caractères)"
 }
@@ -42,7 +43,7 @@ def tri(d, x, y, s, up, col):
 
 def carte(d, x0, y0, x1, y1): d.rounded_rectangle((x0, y0, x1, y1), 26, fill=CARTE, outline=BORD, width=2)
 
-def render(c, out):
+def render(c, out, g=16):
     W, H = 1080, 1350; m = 54
     im = Image.new("RGB", (W, H), NUIT); d = ImageDraw.Draw(im, "RGBA")
     d.text((m, 50), "BILAN DE SÉANCE · BRVM", font=F(B, 22), fill=OR)
@@ -80,19 +81,22 @@ def render(c, out):
     d.text((752, by - 12), "CAPITAUX ÉCHANGÉS", font=F(B, 17), fill=GRIS)
     d.text((752, by + 10), c["capitaux"], font=F(MB, 30), fill=IV)
     if c.get("capitaux_note"): d.text((752, by + 48), c["capitaux_note"], font=F(M, 16), fill=GRIS)
-    y = y1 + 16
+    y = y1 + g
     # contributions
+    if not c.get("contributions") and c.get("focus"):
+        f_ = c["focus"]; c = dict(c, contributions=[{"sym": r["sym"], "nom": r["nom"], "pts": r["val"]} for r in f_["lignes"]],
+                               _titre=f_["titre"], _note=f_.get("note", ""), _unite=f_.get("unite", ""), _dec=2)
     if c.get("contributions"):
         ct = c["contributions"][:4]; h = 62 + 40 * len(ct); carte(d, m, y, W - m, y + h)
-        d.text((m + 30, y + 24), "QUI A FAIT BOUGER L'INDICE ?", font=F(B, 21), fill=GRIS)
-        d.text((W - m - 30, y + 26), "contribution estimée, en points", font=F(M, 17), fill=GRIS, anchor="ra")
+        d.text((m + 30, y + 24), c.get("_titre", "QUI A FAIT BOUGER L'INDICE ?"), font=F(B, 21), fill=GRIS)
+        d.text((W - m - 30, y + 26), c.get("_note", "contribution estimée, en points"), font=F(M, 17), fill=GRIS, anchor="ra")
         mx = max(abs(r["pts"]) for r in ct) or 1; yy = y + 62
         for r in ct:
             d.text((m + 30, yy), r["sym"], font=F(B, 24), fill=IV); d.text((m + 170, yy + 2), r["nom"], font=F(M, 22), fill=GRIS)
-            bw = 260 * abs(r["pts"]) / mx; cc = VERT if r["pts"] >= 0 else ROUGE
+            bw = 220 * abs(r["pts"]) / mx; cc = VERT if r["pts"] >= 0 else ROUGE
             d.rounded_rectangle((640, yy + 6, 640 + bw, yy + 28), 6, fill=cc)
-            d.text((W - m - 30, yy), fr(r["pts"], 1, True), font=F(B, 24), fill=cc, anchor="ra"); yy += 40
-        y += h + 16
+            d.text((W - m - 30, yy), fr(r["pts"], c.get("_dec", 1), True) + c.get("_unite", ""), font=F(B, 24), fill=cc, anchor="ra"); yy += 40
+        y += h + g
     # hausses / baisses
     cw = (W - 2 * m - 22) // 2; h = 58 + 3 * 72
     for k, (cle, lab, cc) in enumerate((("hausses_top", "PLUS FORTES HAUSSES", VERT), ("baisses_top", "PLUS FORTES BAISSES", ROUGE))):
@@ -104,7 +108,7 @@ def render(c, out):
             d.text((x0 + cw - 24, yy), f"{fr(r['var'], 2, True)} %", font=F(B, 28), fill=cc, anchor="ra")
             if r.get("detail"): d.text((x0 + 24, yy + 34), r["detail"], font=F(M, 17), fill=GRIS)
             yy += 72
-    y += h + 16
+    y += h + g
     # lecture + solution
     fl, fs = F(M, 24), F(B, 22)
     L = wrap(d, c["lecture"], fl, W - 2 * m - 60)[:3]; S = wrap(d, c["solution"], fs, W - 2 * m - 60)[:2]
@@ -114,11 +118,19 @@ def render(c, out):
     for ln in L: d.text((m + 30, yy), ln, font=fl, fill=IV); yy += 33
     yy += 12
     for ln in S: d.text((m + 30, yy), ln, font=fs, fill=OR); yy += 30
+    fin = y + h
     if y + h > H - 72: print("ATTENTION : contenu trop long, raccourcis la lecture ou la solution", file=sys.stderr)
     # pied
     d.text((m, H - 50), "Information et éducation financière. Pas un conseil en investissement.", font=F(M, 18), fill=GRIS)
     d.text((W - m, H - 52), "campusbourse.com", font=F(B, 22), fill=IV, anchor="ra")
     im.save(out, optimize=True)
+    return fin
 
 if __name__ == "__main__":
-    render(json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]); print("ok")
+    c = json.load(open(sys.argv[1], encoding="utf-8"))
+    fin = render(c, sys.argv[2])
+    reste = 1350 - 90 - fin
+    if reste > 30:  # répartit l'espace libre entre les blocs
+        n = 3 if (c.get("contributions") or c.get("focus")) else 2
+        render(c, sys.argv[2], 16 + reste // n)
+    print("ok")

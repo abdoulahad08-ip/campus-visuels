@@ -15,6 +15,10 @@ chaque bilan explique la séance (valeur d'abord) puis montre en quoi Campus Bou
   actions » si l'URL n'est pas connue). Contribution estimée d'un titre (points) = niveau Composite de la veille × (capitalisation de la veille du titre
   ÷ capitalisation totale de la veille) × variation du titre. Capitalisation de la veille = capitalisation du jour ÷ (1 + variation). Contrôle :
   la somme des contributions doit approcher la variation en points de l'indice (± 15 %) ; sinon N'AFFICHE PAS le bloc contributions.
+- Si les contributions ne sont pas calculables : bloc « focus » à la place (titre « LES POIDS LOURDS DE LA COTE », variation du jour de
+  SNTS Sonatel, ORAC Orange CI, SGBC SGBCI, ECOC Ecobank CI), pour que le visuel reste complet.
+- Les tableaux brvm.org peuvent mélanger cours et variations : la VARIATION officielle fait foi, le cours retenu = classeur v8 (ligne 8),
+  et chaque variation recalculée doit égaler la variation officielle (± 0,06). Exemple vérifié : campus-bourse/bilan/2026-12-03/.
 - Historique local (pour les moyennes 20 séances) : ajoute chaque jour une ligne à campus-bourse/bilan/historique.csv
   (date,composite,var_pct,valeur_transactions_fcfa,hausses,baisses,stables) et les volumes/valeurs par titre à campus-bourse/bilan/volumes.csv
   (date,symbole,volume,valeur_fcfa). « ×N la moyenne 20 séances » (total ou par titre) seulement quand 20 séances sont enregistrées ; avant, ne l'écris pas.
