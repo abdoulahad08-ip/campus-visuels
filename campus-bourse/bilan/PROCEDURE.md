@@ -1,0 +1,68 @@
+# Bilan de séance BRVM — Campus Bourse (jours ouvrables, Facebook + LinkedIn à 17h30 Dakar)
+Créé le 3 déc 2026 à la demande de l'utilisateur. Format inspiré des bilans de séance de la place, mais AU SERVICE DE CAMPUS BOURSE :
+chaque bilan explique la séance (valeur d'abord) puis montre en quoi Campus Bourse aide à la lire (solution). Tout en français.
+
+## 1. Données (officielles uniquement, vérifiées)
+- Cours et variations de toutes les actions : pages brvm.org « cours-actions » (officiel, puis investisseurs ; fr, puis en, puis pt), la première
+  dont la date affichée = aujourd'hui et séance close. Prends le tableau Actions COMPLET : symbole, nom, cours clôture, variation %, et si présents
+  volume (titres) et valeur échangée (FCFA). Recoupe avec le classeur v8 (Google Sheets 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8,
+  'Portefeuille Titres'!B8:AU8 = clôtures du jour écrites à 16h15) : écart > 0,5 % sur un titre = relis la page, sinon écarte ce titre et signale-le.
+- BRVM Composite : niveau et variation du jour = 'Historique indices' (colonne B, dernière ligne = aujourd'hui, saisie à 16h35 et contrôlée) ;
+  si la ligne du jour manque, page brvm.org « indices ». Variation en points = niveau − niveau de la veille. Série du graphique = les 20 dernières
+  clôtures de la colonne B (ou toutes s'il y en a moins).
+- Valeur totale des transactions du jour : bloc « Activités du marché » de brvm.org (« Valeur des transactions »).
+- Capitalisations par société (pour les contributions) : page brvm.org des capitalisations (cherche-la avec WebSearch « brvm.org capitalisation
+  actions » si l'URL n'est pas connue). Contribution estimée d'un titre (points) = niveau Composite de la veille × (capitalisation de la veille du titre
+  ÷ capitalisation totale de la veille) × variation du titre. Capitalisation de la veille = capitalisation du jour ÷ (1 + variation). Contrôle :
+  la somme des contributions doit approcher la variation en points de l'indice (± 15 %) ; sinon N'AFFICHE PAS le bloc contributions.
+- Historique local (pour les moyennes 20 séances) : ajoute chaque jour une ligne à campus-bourse/bilan/historique.csv
+  (date,composite,var_pct,valeur_transactions_fcfa,hausses,baisses,stables) et les volumes/valeurs par titre à campus-bourse/bilan/volumes.csv
+  (date,symbole,volume,valeur_fcfa). « ×N la moyenne 20 séances » (total ou par titre) seulement quand 20 séances sont enregistrées ; avant, ne l'écris pas.
+- Tous les calculs en Python. Aucun chiffre estimé à la main, aucun chiffre d'un autre site.
+
+## 2. Contenu
+- Hausses / baisses / stables : comptage sur tous les titres du tableau. 3 plus fortes hausses et 3 plus fortes baisses (cours, valeur échangée si connue).
+- Titre de l'image (≤ 6 mots) et ACCROCHE du texte (en MAJUSCULES, 1–2 lignes) = le fait marquant de la séance, formulé comme un résultat
+  (ex. « BRVM : +2,49 % EN UNE SÉANCE ! MAIS UNE SEULE VALEUR EXPLIQUE PLUS DE LA MOITIÉ DU REBOND. »).
+- LA LECTURE CAMPUS BOURSE : 1 ou 2 constats pédagogiques tirés des chiffres (concentration de la hausse sur un titre, hausse/baisse sur volume
+  inhabituel, écart entre l'indice et la majorité des titres, titres peu liquides…) + « La leçon : … ». Jamais de prévision, jamais d'achat/vente.
+- LA SOLUTION CAMPUS BOURSE : relie le constat à UNE fonctionnalité réelle (campus-bourse/programme.md) :
+  baromètre du marché (titres en survente, près du plus bas / plus haut), analyse technique (RSI, Bollinger, volatilité, supports/résistances),
+  fiche société (ROE, PER, taux de distribution, 5 exercices), comparateur, alerte de concentration 35 %, liste de suivi.
+  Puis le CTA : « Commence gratuitement : ouvre la fiche d'une société que tu suis → https://campusbourse.com » (LinkedIn : vouvoiement).
+- Conformité (bloquant) : aucune source citée (ni brvm.org, ni autre site, ni « Données : … ») ; aucun statut (Acheter/Surveiller/Attendre/Éviter),
+  score, note, badge, prix sécurisé ou projection pour une société nommée ; aucune performance passée de la méthode ; pas de « temps réel » ;
+  pas de performance depuis le 1er janvier ; pas de téléphone. Les sociétés sont citées pour des FAITS de séance uniquement.
+
+## 3. Textes
+facebook.txt (tutoiement, 900–1 500 caractères, 1 seul lien) et linkedin.txt (vouvoiement), même structure :
+ACCROCHE EN MAJUSCULES
+Paragraphe : la séance en 2 phrases (Composite, %, points ; fait marquant).
+UNE SÉANCE À DOMINANTE HAUSSIÈRE / BAISSIÈRE / ÉQUILIBRÉE
+Sur les N valeurs cotées : X hausses ; Y baisses ; Z stables.
+Les principales hausses : 3 lignes « Nom : +x,xx % ». Les principales baisses : 3 lignes.
+Les transactions atteignent … FCFA (« soit N fois la moyenne des 20 dernières séances » seulement si disponible).
+LA LECTURE CAMPUS BOURSE : <titre court>
+1–2 paragraphes de constats + « La leçon : … ».
+LA SOLUTION CAMPUS BOURSE
+2–3 phrases sur la fonctionnalité qui aide à faire cette lecture soi-même, puis le CTA.
+Campus Bourse — Comprendre. Analyser. Décider.
+Information et éducation financière. Ceci n'est pas un conseil en investissement.
+#BRVM #Bourse #AnalyseBoursière #EducationFinanciere #InvestirEnAfrique #CampusBourse
+
+## 4. Visuel
+campus-bourse/bilan/AAAA-MM-JJ/bilan.json (schéma : docstring de outils/bilan_seance.py ; « lecture » ≤ 200 caractères, « solution » ≤ 110
+caractères commençant par « Sur Campus Bourse, … ») → `python3 -I outils/bilan_seance.py <bilan.json> <dossier>/bilan.png`.
+Vérifie avec Read : rien ne déborde (le script affiche « ATTENTION » sinon), chiffres identiques au texte.
+Exemple de référence : campus-bourse/bilan/exemple-2026-12-02/ (chiffres d'exemple, ne pas republier).
+
+## 5. Publication (Buffer, organisation 6638d32f44a7f39c6aca3fc7)
+- Anti-doublon : list_posts du jour sur Facebook (6b0708a98541f09ecb9f4370) et LinkedIn (6b022cbaece6dfde5f4d7f8b) ; si un post commençant par
+  la même accroche existe, ne le recrée pas.
+- git add/commit/push (git -c user.name="Campus des Bâtisseurs" -c user.email="noreply@anthropic.com" commit -m "Bilan de séance AAAA-MM-JJ") ;
+  vérifie que l'URL raw de bilan.png (?v=1) répond 200.
+- create_post Facebook : schedulingType « automatic », mode « customScheduled », dueAt « AAAA-MM-JJT17:30:00+00:00 » (si déjà passé : « shareNow »),
+  text = facebook.txt, metadata {"facebook":{"type":"post"}}, assets = [image bilan.png, altText = accroche sans emoji].
+- create_post LinkedIn : même heure, text = linkedin.txt, assets = même image. Pas de firstComment.
+- Limite de 10 posts programmés atteinte : attends 17h30 puis « shareNow ». Autre erreur : n'invente pas de contournement, envoie textes + image + erreur.
+- journal.csv : 2 lignes (date, theme « EDU-bilan-seance », sujet = accroche + réseau + [soncas: S], id Buffer) ; commit/push.
