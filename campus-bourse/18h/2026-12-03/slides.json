@@ -1,0 +1,26 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "marque",
+   "theme": "or",
+   "tag": "Vrai ou faux ?",
+   "title": "Un dividende de 500 FCFA = *500 FCFA de plus* ?",
+   "body": "Ton action BRVM verse son dividende : tu es plus riche d'autant ?\nRéponds VRAI ou FAUX en commentaire."
+  },
+  {
+   "type": "resultat",
+   "tag": "La réponse : FAUX",
+   "title": "Au détachement, le *cours baisse*",
+   "big": "9 500 + 500",
+   "body": "Exemple fictif : action à 10 000 FCFA, dividende brut de 500 FCFA.\nLe jour du détachement, le cours baisse en principe d'environ 500 FCFA.\nTu as 9 500 FCFA en action + 500 FCFA de dividende : 10 000 FCFA, avant impôt."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Le vrai gain : *des bénéfices* qui grandissent",
+   "body": "Un dividende durable vient des bénéfices.\nCalendrier des dividendes et comptes de 5 exercices officiels des sociétés cotées à la BRVM.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
