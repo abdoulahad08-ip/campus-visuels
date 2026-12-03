@@ -1,0 +1,69 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 3 décembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 3 décembre",
+   "title": "BRVM : +6 % en 3 séances. *Ce que ça change* pour ton épargne.",
+   "body": "Tu as acheté pendant ce rebond ? OUI / NON\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Wall Street : le Nasdaq gagne *1,3 %*, le S&P 500 0,8 %",
+   "body": "Séance du 1er décembre"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite gagne *2,49 %* à 480,43 points",
+   "body": "Séance du 2 décembre · 3e hausse d'affilée",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Accélérateur Visa : plus de *150 M$* levés par 125 startups africaines",
+   "body": "Depuis 2023 · 6e cohorte avec le Niger et le Togo"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Canada : jusqu'à *125 000 documents* compromis",
+   "body": "Affaires mondiales Canada · annonce du 2 décembre",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Nvidia et SpaceX : du calcul IA *dans l'espace*",
+   "body": "Plateforme annoncée le 1er décembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "OTAN : Marco Rubio *met en garde* contre une extension de la guerre",
+   "body": "Réunion des ministres à Bruxelles, 2 décembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Trois séances ne font pas *une tendance.*",
+   "body": "La vraie question : est-ce que je paie un prix raisonnable pour ce que l'entreprise produit ?"
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
