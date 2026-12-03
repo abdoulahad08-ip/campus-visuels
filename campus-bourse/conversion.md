@@ -149,3 +149,39 @@ Les 4 formats :
 Floutage stratégique : environ 80 % d'information visible (valeur éducative) et 20 % masquée.
 RÈGLES BLOQUANTES pour toute capture montrant une société NOMMÉE : le statut (Acheter / Surveiller / Attendre / À éviter), la note sur 100 et les piliers notés, les badges, le prix sécurisé et les projections 5-10 ans sont TOUJOURS masqués (« Réservé Premium »), jamais visibles. Pas de titre du type « Faut-il acheter ou attendre ? » sur une société nommée : préférer « Sonatel : 3 chiffres à lire avant de décider ». Pas de « Score Campus » dans un duel public. Le cours cité doit être daté et sourcé. CTA : le site seulement (pas de numéro de téléphone, décision du 22 nov).
 Sans capture disponible, on reste sur les carrousels pédagogiques et on demande des captures dans le rapport.
+
+## LEVIERS DE VENTE TERRAIN (3 déc 2026 — d'après « Les 112 secrets des as de la vente » (F. Canevet) et « Les 10 secrets des top vendeurs » (J.-P. Giraud), fournis par l'utilisateur)
+Principe : la personne décide de nous faire confiance bien avant de regarder le prix. Chaque post est une étape d'un tunnel sans « trou » : accroche → diagnostic du problème → preuve → réduction du risque → appel.
+
+1. Ouvrir sur le RÉSULTAT dès la 1re ligne (Giraud n°5), jamais sur l'historique ou la technique.
+   Ex. : « Évite de surpayer une action de la BRVM. » « Sache en un coup d'œil si ton portefeuille est trop concentré. »
+2. Partir du PROBLÈME du prospect (80 % écoute) : une perte à éviter, du temps perdu, une peur. Le post fait formuler l'enjeu
+   (question en fin de post : « Combien de secteurs dans ton portefeuille ? »). Une seule fonctionnalité par post, celle qui répond
+   au problème n°1 du post. Jamais la liste de toutes les fonctionnalités d'un coup.
+3. Achat émotionnel, justification rationnelle : alterner les angles SONCAS selon la cible, en le notant dans journal.csv
+   ([soncas: S/O/N/C/A/S]) :
+   - Sécurité : ne pas surpayer, alerte de concentration 35 %, marge de sécurité.
+   - Orgueil : investir « avec la rigueur d'un analyste », décider par soi-même.
+   - Nouveauté : baromètre du marché, verdict du jour, lecture 5/10 ans.
+   - Confort : tout sur un écran, sur téléphone, sans Excel ni rapports de 100 pages.
+   - Argent : coût de l'outil vs coût d'une erreur (sans chiffre de perte inventé ; exemple pédagogique fictif annoncé comme tel).
+   - Sympathie : ton chaleureux, « bâti au Sénégal pour l'UEMOA », réponses aux commentaires.
+4. Vendre un enrichissement, pas une dépense : quand le prix apparaît (posts « prix / offre » seulement), le ramener à l'usage :
+   « 5 000 FCFA/mois, moins qu'une erreur de quelques titres achetés trop cher » (formulation générale, aucun chiffre de gain promis).
+5. Faire « toucher » le produit et réduire le risque (Canevet n°24 et 97) : CTA vers l'action gratuite la plus parlante
+   (« ouvre la fiche d'une société que tu suis »), l'essai Premium 7 jours sans carte, le paiement unique sans renouvellement auto.
+6. MIX ÉDITORIAL HEBDOMADAIRE 60 / 20 / 20 (Canevet n°74), par réseau (remplace l'ancien 80/20, la règle « valeur d'abord » reste) :
+   - 60 % éducation pure (concepts, pièges, décryptages du marché, leçons) : 1 ligne de promotion max.
+   - 20 % coulisses / cas pratiques de l'outil : démos avec captures RÉELLES (masquages habituels), « comment on calcule ».
+     Études de cas d'utilisateurs : uniquement réelles, chiffrées par l'utilisateur, avec son accord écrit. Jamais inventées.
+   - 20 % offres directes : essai gratuit 7 jours, Premium, parrainage (si actif sur le site). Toujours vraies et vérifiables.
+   Le rapport hebdo vérifie ce mix dans journal.csv (colonne theme : prefix EDU / DEMO / OFFRE).
+7. Ne jamais brader : aucun « on peut s'arranger », aucune remise improvisée dans un post ou un message. Un geste commercial
+   seulement en échange d'un engagement (abonnement annuel, témoignage réel), et décidé par l'utilisateur.
+8. La vente continue après le paiement (Customer Success) : contenus d'usage pour les abonnés (tutoriels, « comment lire le verdict
+   du jour », rappel des alertes), pour réduire le désabonnement et créer des prescripteurs.
+9. Les premiers clients se gagnent au corps-à-corps : messages personnels de l'utilisateur sur WhatsApp/LinkedIn (voir
+   vente-whatsapp.md, section RELANCES). Les tâches automatiques ne contactent jamais personne en privé.
+
+Interdits maintenus : aucune promesse de rendement, aucun chiffre non sourcé (« 80 % perdent… »), aucun statut/score/prix sécurisé
+pour une société nommée, aucun faux témoignage, aucune fausse urgence ou fausse rareté (« plus que 3 places »).

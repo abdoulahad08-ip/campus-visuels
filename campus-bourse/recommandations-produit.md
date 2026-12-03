@@ -9,3 +9,10 @@ Sources : documents de l'utilisateur du 25 nov 2026 (plateforme de marque, psych
 6. Frictions : inscription courte, paiement Wave / Orange Money / carte, parfait sur mobile, bouton WhatsApp sur les points de blocage.
 7. Fiche entreprise en 8 sections et 3 niveaux de lecture ; distinguer données observées et estimations ; expliquer les limites de la valorisation.
 8. Rétention : rituel hebdomadaire réservé aux membres.
+
+## Recommandations tirées des livres de vente (3 déc 2026) — DÉCISIONS DE L'UTILISATEUR, rien n'est modifié automatiquement
+- Échantillon à forte valeur : débloquer gratuitement UNE analyse complète (une fiche au choix, toutes sections) plutôt qu'un accès large mais superficiel.
+- Paliers : 2 à 3 maximum (Découverte / Premium mensuel / Premium annuel : déjà conforme). Ancrage : afficher l'annuel en premier avec l'économie (« 2 mois offerts » = 50 000 vs 60 000). Prix non ronds (ex. 4 900 / 49 000 FCFA) : à tester seulement si tu le décides (boutique Chariow et site à modifier par toi).
+- Parrainage gagnant-gagnant : 1 mois offert au parrain et au filleul (à créer dans le site / Chariow).
+- Nurturing automatique des inscrits : e-mail ou WhatsApp de bienvenue, tutoriel J+1, bilan hebdo du marché, relance prioritaire de ceux qui cliquent sur l'offre.
+- Études de cas : recueillir 2 ou 3 témoignages réels d'abonnés (accord écrit) pour la preuve sociale.
