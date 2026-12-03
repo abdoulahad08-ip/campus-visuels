@@ -1,0 +1,52 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Solution cyber",
+   "title": "Un faux agent n'a pas besoin de *pirater* ton téléphone",
+   "body": "Tu le lui tends. Même code pour Wave et Orange Money ? OUI ou NON."
+  },
+  {
+   "type": "probleme",
+   "tag": "Ça existe vraiment",
+   "title": "Saint-Louis, août 2026 : un faux *agent Orange* arrêté",
+   "body": "Un gilet d'agent, l'offre d'installer Max it et de déplafonner. Près de 37 millions FCFA retracés sur son compte."
+  },
+  {
+   "type": "probleme",
+   "theme": "turquoise",
+   "tag": "Le scénario",
+   "title": "Il prend ton téléphone, ton *code* et ta pièce d'identité",
+   "body": "Puis il tente le même code sur ton autre application d'argent, retire les fonds et change le code."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Les signaux d'alerte",
+   "title": "Ces 4 signaux : tu *refuses*",
+   "body": "Démarchage sans rendez-vous. On veut ton téléphone. On demande ton code. On promet un avantage immédiat."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La solution : 3 réflexes",
+   "title": "Ton code ne quitte *jamais* ta tête",
+   "body": "Un code différent par application. Aucun agent n'a besoin de ton code. Une démarche ? Fais-la toi-même ou en agence."
+  },
+  {
+   "type": "solution",
+   "theme": "foret",
+   "tag": "C'est déjà arrivé ?",
+   "title": "Agis *tout de suite*",
+   "body": "Appelle les services clients pour bloquer, change tes codes, note heures et montants, porte plainte à la police."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Protège ton argent, puis fais-le *travailler.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
