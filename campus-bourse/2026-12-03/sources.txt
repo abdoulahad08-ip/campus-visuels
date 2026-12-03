@@ -1,0 +1,6 @@
+Financial Afrik, « En 2025, le Groupe Orange Côte d'Ivoire enregistre une croissance à deux chiffres… » (19/02/2026) : https://www.financialafrik.com/2026/02/19/en-2025-le-groupe-orange-cote-divoire-enregistre-une-croissance-a-deux-chiffres-atteignant-ainsi-lensemble-de-ses-objectifs-operationnels-et-financiers
+AllAfrica / Le Soleil, « Le Groupe Orange Côte d'Ivoire annonce une hausse de 6,1 % de son résultat net consolidé en 2025 » (19/02/2026, chiffres 2024 et 2025) : https://fr.allafrica.com/stories/202602190451.html
+Daba Finance, « Orange CI releases 2025 results » (18/02/2026, capex 184,2 Md vs 159,5 Md, dividende 800 FCFA brut) : https://dabafinance.com/en/news/orange-ci-releases-2025-results-brvm-dividend-fr
+BRVM, fiche ORAC (nombre de titres 150 655 350, cohérent avec 120,5 Md / 800 FCFA) : https://www.brvm.org/fr/orac
+Calculs (Python) : marge nette 167,8/1 197,1 = 14,0 % (2024 : 158,2/1 084,1 = 14,6 %) ; capex/CA = 15,4 % ; distribution 120,5/167,8 = 71,8 %.
+Cours non cité (clôture du 02/12 non confirmée : page brvm.org en séance ouverte, BOC non accessible).

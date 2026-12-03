@@ -1,0 +1,27 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type": "curiosite", "theme": "foret", "tag": "L'audit fondamental",
+   "title": "Orange CI : ses comptes 2025 en *4 chiffres*",
+   "body": "Tu lis les comptes d'une société avant d'acheter ? OUI ou NON. Exercice clos au 31 décembre 2025."},
+  {"type": "resultat", "theme": "corail", "tag": "1. Chiffre d'affaires 2025",
+   "title": "Une activité en *croissance*", "big": "1 197,1 Md FCFA",
+   "body": "+10,4 % sur un an. Comptes consolidés publiés par la société."},
+  {"type": "resultat", "theme": "turquoise", "tag": "2. Résultat net 2025",
+   "title": "Le bénéfice progresse *moins vite*", "big": "167,8 Md FCFA",
+   "body": "+6,1 %, contre +10,4 % pour les ventes. La société cite des amendes douanières au Burkina Faso."},
+  {"type": "resultat", "theme": "or", "tag": "3. Marge nette",
+   "title": "Sur 100 FCFA de ventes, *14 FCFA* de bénéfice", "big": "14,0 %",
+   "body": "14,6 % en 2024 : la marge recule quand le bénéfice croît moins vite que les ventes."},
+  {"type": "resultat", "theme": "ivoire", "tag": "4. Dividende 2025",
+   "title": "Environ *72 %* du bénéfice distribué", "big": "800 FCFA brut",
+   "body": "Par action. 120,5 Md FCFA au total, rapportés au résultat net consolidé de 167,8 Md."},
+  {"type": "solution", "theme": "corail", "tag": "Dans la fiche valeur",
+   "title": "8 sections, *3 niveaux* de lecture",
+   "body": "Comptes de 5 exercices, PER, ROE, PEG, dividendes. Projections 5 et 10 ans en Premium."},
+  {"type": "cta", "tag": "Campus Bourse",
+   "title": "Débloque l'analyse *complète*",
+   "body": "Analyse complète et projections avec Premium. Essai gratuit 7 jours, sans carte bancaire.",
+   "big": "campusbourse.com"}
+ ]
+}
