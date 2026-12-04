@@ -1,0 +1,57 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "foret",
+   "tag": "Bilan hebdo & dividendes",
+   "title": "4 hausses d'affilée : ce que ça change pour ton *épargne*",
+   "body": "Séances du 30 nov. au 3 déc. Tu as touché à ton épargne cette semaine ? OUI / NON"
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "L'indice · 3 déc.",
+   "title": "BRVM Composite : *+7,1 %* en 4 séances",
+   "big": "485,62 pts",
+   "body": "453,34 points le 27 nov. Puis +0,59 %, +2,79 %, +2,49 % et +1,08 %."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Le recul",
+   "title": "82 % de la chute de novembre *rattrapée*",
+   "big": "−1,5 %",
+   "body": "Encore sous les 492,89 points du 20 nov. La séance de vendredi n'est pas close."
+  },
+  {
+   "type": "probleme",
+   "theme": "turquoise",
+   "tag": "Le piège du dividende",
+   "title": "Quand le cours monte, le *rendement* baisse",
+   "body": "Rendement = dernier dividende ÷ cours. Le dividende est passé, le cours bouge chaque jour."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Exemple fictif",
+   "title": "Même dividende, rendement plus *faible*",
+   "big": "4,7 %",
+   "body": "Dividende 500 FCFA. Cours 10 000 FCFA : 5 %. Après +7 %, 10 700 FCFA : 4,7 %."
+  },
+  {
+   "type": "solution",
+   "theme": "foret",
+   "tag": "Pour ton épargne",
+   "title": "3 réflexes après une *semaine* de hausse",
+   "body": "Ne pas courir après le cours. Recalculer le rendement au prix du jour. Vérifier le calendrier des dividendes."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Prépare ton analyse avec *méthode*",
+   "body": "Dividendes, calendrier et comptes de 5 exercices au même endroit. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
