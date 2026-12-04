@@ -79,7 +79,7 @@ def main(out):
     rond(790, "www", fnt(MB, 20)); d.text((882, cy), "campusbourse.com", font=fc, fill=IVOIRE, anchor="lm")
     xp = 882 + d.textlength("campusbourse.com", font=fc) + 90
     rond(xp, "☎", fnt("DejaVuSans-Bold.ttf", 40)); d.text((xp + 92, cy), "+221 76 760 22 22", font=fc, fill=OR2, anchor="lm")
-    d.text((W - 40, H - 22), "Outil d'aide à l'analyse. Pas un conseil en investissement.", font=fnt(PM, 20), fill=IVOIRE + (150,), anchor="rs")
+    d.text((W - 40, H - 22), "Campus Bourse | La référence de l'analyse fondamentale à la BRVM · Pas un conseil en investissement.", font=fnt(PM, 20), fill=IVOIRE + (150,), anchor="rs")
     # vraies captures
     tdb = src("tableau-de-bord.png", (112, 128, 1748, 862), ([150, 365, 505, 440], [556, 362, 910, 412]))
     carte(im, tdb, 1850, 300, 690, nav=True)

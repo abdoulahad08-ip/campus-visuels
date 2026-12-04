@@ -117,7 +117,8 @@ def render(c, W, H, out):
     d.line((ax, cy + 42, ax + 26, cy + 42), fill=FORET, width=5)
     d.polygon([(ax + 30, cy + 42), (ax + 16, cy + 31), (ax + 16, cy + 53)], fill=FORET)
     d.text((W - m, cy + 42), "campusbourse.com", font=F(B, 32), fill=IVOIRE, anchor="rm")
-    d.text((m, H - 62), "Outil d'aide à l'analyse. Pas un conseil en investissement.", font=F(M, 22), fill=(246, 241, 228, 150))
+    d.text((m, H - 84), "Campus Bourse | La référence de l'analyse fondamentale à la BRVM", font=F(B, 22), fill=(246, 241, 228, 220))
+    d.text((m, H - 52), "Pas un conseil en investissement.", font=F(M, 18), fill=(246, 241, 228, 140))
     bg.save(out, quality=93) if out.endswith(".jpg") else bg.save(out, optimize=True)
 
 if __name__ == "__main__":

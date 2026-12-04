@@ -74,7 +74,7 @@ def texte(im, x, y, s, logo_h, maxw, sous=True, site=True):
 
 def legal(im, W, H, s, x=None, anchor="rs"):
     d = ImageDraw.Draw(im, "RGBA")
-    d.text((x if x else W - int(s*1.5), H - int(s*.9)), "Outil d'aide à l'analyse. Pas un conseil en investissement.", font=fnt(M, s), fill=IVOIRE + (140,), anchor=anchor)
+    d.text((x if x else W - int(s*1.5), H - int(s*.9)), "Campus Bourse | La référence de l'analyse fondamentale à la BRVM · Pas un conseil en investissement.", font=fnt(M, s), fill=IVOIRE + (140,), anchor=anchor)
 
 def main(out):
     os.makedirs(out, exist_ok=True); shot = capture()

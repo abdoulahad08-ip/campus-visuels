@@ -118,7 +118,8 @@ def render(cfg, shot, W, H, out):
     # pied
     lg = badge(66); bg.paste(lg, (m, H - 136), lg); d = ImageDraw.Draw(bg, "RGBA")
     d.text((W - m, H - 118), "campusbourse.com", font=F(B, 30), fill=IVOIRE, anchor="ra")
-    d.text((W // 2, H - 38), "Outil d'aide à l'analyse. Pas un conseil en investissement.", font=F(M, 20), fill=(244, 238, 223, 160), anchor="mm")
+    d.text((W // 2, H - 50), "Campus Bourse | La référence de l'analyse fondamentale à la BRVM", font=F(B, 19), fill=(244, 238, 223, 220), anchor="mm")
+    d.text((W // 2, H - 24), "Pas un conseil en investissement.", font=F(M, 15), fill=(244, 238, 223, 140), anchor="mm")
     bg.save(out, quality=92) if out.endswith(".jpg") else bg.save(out, optimize=True)
 
 def main():

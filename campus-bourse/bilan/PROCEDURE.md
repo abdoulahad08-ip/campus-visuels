@@ -50,8 +50,8 @@ LA LECTURE CAMPUS BOURSE : <titre court>
 1–2 paragraphes de constats + « La leçon : … ».
 LA SOLUTION CAMPUS BOURSE
 2–3 phrases sur la fonctionnalité qui aide à faire cette lecture soi-même, puis le CTA.
-Campus Bourse — Comprendre. Analyser. Décider.
-Information et éducation financière. Ceci n'est pas un conseil en investissement.
+Campus Bourse | La référence de l'analyse fondamentale à la BRVM
+Information et éducation financière. Pas un conseil en investissement.
 #BRVM #Bourse #AnalyseBoursière #EducationFinanciere #InvestirEnAfrique #CampusBourse
 
 ## 4. Visuel

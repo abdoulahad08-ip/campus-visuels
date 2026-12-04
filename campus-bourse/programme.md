@@ -14,6 +14,15 @@ Le 19 nov 2026, l'utilisateur a ARRÊTÉ tout le contenu Campus des Bâtisseurs 
 
 **PUBLICATION VIA BUFFER depuis le 22 nov 2026** (procédure : outils/buffer.md). Metricool n'est plus utilisé. X est maintenant publié automatiquement via Buffer ; WhatsApp reste manuel. Premier commentaire LinkedIn impossible sur le forfait gratuit Buffer : il est envoyé à l'utilisateur pour qu'il le poste à la main.
 
+## MENTION FINALE OBLIGATOIRE (4 déc 2026, choix de l'utilisateur — PRIORITAIRE sur toute autre formulation du disclaimer)
+Tout post Facebook / LinkedIn / X / WhatsApp qui parle de finance se termine par ces DEUX lignes (avant site/hashtags) :
+Campus Bourse | La référence de l'analyse fondamentale à la BRVM
+Pas un conseil en investissement.
+(Variante bilan de séance : « Information et éducation financière. Pas un conseil en investissement. » en 2e ligne.)
+Elles REMPLACENT « Outil d'aide à l'analyse. Ceci n'est pas un conseil en investissement. » partout dans ce fichier, conversion.md et les procédures.
+TikTok (pas de signature) : seulement « Pas un conseil en investissement. » avant les hashtags. Visuels : les outils (visuel_choc, capture_cadre,
+visuel_x, bilan_seance) affichent déjà ces deux lignes en pied ; ne pas les réécrire dans l'image.
+
 ## VISUELS : JAMAIS DE « JOUR 1 », « JOUR 2 »… (4 déc 2026)
 Le sur-titre d'un visuel nomme le thème (« Le piège », « Le risque »…), jamais un numéro de jour ou de série.
 

@@ -119,9 +119,10 @@ def render(c, out, g=16):
     yy += 12
     for ln in S: d.text((m + 30, yy), ln, font=fs, fill=OR); yy += 30
     fin = y + h
-    if y + h > H - 72: print("ATTENTION : contenu trop long, raccourcis la lecture ou la solution", file=sys.stderr)
+    if y + h > H - 88: print("ATTENTION : contenu trop long, raccourcis la lecture ou la solution", file=sys.stderr)
     # pied
-    d.text((m, H - 50), "Information et éducation financière. Pas un conseil en investissement.", font=F(M, 18), fill=GRIS)
+    d.text((m, H - 66), "Campus Bourse | La référence de l'analyse fondamentale à la BRVM", font=F(B, 18), fill=IV)
+    d.text((m, H - 40), "Information et éducation financière. Pas un conseil en investissement.", font=F(M, 15), fill=GRIS)
     d.text((W - m, H - 52), "campusbourse.com", font=F(B, 22), fill=IV, anchor="ra")
     im.save(out, optimize=True)
     return fin
@@ -129,7 +130,7 @@ def render(c, out, g=16):
 if __name__ == "__main__":
     c = json.load(open(sys.argv[1], encoding="utf-8"))
     fin = render(c, sys.argv[2])
-    reste = 1350 - 90 - fin
+    reste = 1350 - 104 - fin
     if reste > 30:  # répartit l'espace libre entre les blocs
         n = 3 if (c.get("contributions") or c.get("focus")) else 2
         render(c, sys.argv[2], 16 + reste // n)
