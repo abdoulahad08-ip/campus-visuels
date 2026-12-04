@@ -14,6 +14,9 @@ Le 19 nov 2026, l'utilisateur a ARRÊTÉ tout le contenu Campus des Bâtisseurs 
 
 **PUBLICATION VIA BUFFER depuis le 22 nov 2026** (procédure : outils/buffer.md). Metricool n'est plus utilisé. X est maintenant publié automatiquement via Buffer ; WhatsApp reste manuel. Premier commentaire LinkedIn impossible sur le forfait gratuit Buffer : il est envoyé à l'utilisateur pour qu'il le poste à la main.
 
+## VISUELS : JAMAIS DE « JOUR 1 », « JOUR 2 »… (4 déc 2026)
+Le sur-titre d'un visuel nomme le thème (« Le piège », « Le risque »…), jamais un numéro de jour ou de série.
+
 ## BILAN DE SÉANCE BRVM (3 déc 2026)
 Jours ouvrables, 17h30 Dakar, Facebook + LinkedIn : bilan chiffré de la séance du jour + « La lecture Campus Bourse » + « La solution Campus Bourse ».
 Procédure complète : campus-bourse/bilan/PROCEDURE.md ; visuel : outils/bilan_seance.py. Les autres tâches ne traitent pas ce créneau.
