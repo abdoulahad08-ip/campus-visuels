@@ -1,0 +1,53 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Leçon de bâtisseur",
+   "title": "Tu ne manques pas d'informations. Tu manques de *règles écrites.*",
+   "body": "Tes règles d'argent sont écrites quelque part ? OUI ou NON, puis glisse."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Décider *sur le moment*, sous l'émotion.",
+   "body": "Une promo, une rumeur, un cours qui monte : sans règle, c'est l'humeur du jour qui choisit."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "La leçon",
+   "title": "Une règle se décide *à froid.* Elle s'applique à chaud.",
+   "body": "Calme, tu fixes la règle. Quand la tentation arrive, tu n'as plus qu'à la suivre."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Exemple de règle",
+   "title": "Je n'achète jamais le jour où j'en entends parler.",
+   "big": "24 h",
+   "body": "L'idée est notée, les comptes sont lus, la décision vient le lendemain."
+  },
+  {
+   "type": "solution",
+   "theme": "foret",
+   "tag": "3 actions cette semaine",
+   "title": "Cette semaine, *3 actions.*",
+   "body": "1. Écris 3 règles d'argent. 2. Attends 24 h avant tout achat important. 3. Note chaque décision et pourquoi."
+  },
+  {
+   "type": "promesse",
+   "tag": "Le lien avec la bourse",
+   "title": "Investir avec méthode, c'est suivre *des critères*, pas une humeur.",
+   "body": "Avant une action : ses comptes sur plusieurs années, sa dette, son prix. Toujours les mêmes questions."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Bâtir, puis investir avec *méthode.*",
+   "big": "campusbourse.com",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours."
+  }
+ ]
+}
