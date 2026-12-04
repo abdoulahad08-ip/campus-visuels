@@ -1,9 +1,77 @@
 [
-{"nom":"j1_instinct","kicker":"Jour 1 · Le piège","titre":"Acheter *à l'instinct* coûte cher.","texte":"Une marque célèbre n'est pas forcément une action rentable.","puces":["« Un ami a dit que ça va monter »","« C'est une marque connue »","« Tout le monde en achète »"]},
-{"nom":"j2_prix","kicker":"Jour 2 · La règle d'or","titre":"Bonne entreprise ≠ *bon prix.*","puces":["La qualité dit QUOI regarder","Le prix dit QUAND acheter","Trop cher = rendement bloqué"]},
-{"nom":"j3_banques","kicker":"Jour 3 · Le risque","titre":"5 banques = *1 seul pari.*","texte":"La diversification se compte en secteurs, pas en nombre de titres.","puces":["Compte tes secteurs","Fixe un plafond par secteur","Fixe un plafond par ligne"]},
-{"nom":"j4_change","kicker":"Jour 4 · Zone FCFA","titre":"Le risque de change *caché.*","texte":"Toutes les sociétés cotées ne gagnent pas tout en FCFA.","puces":["Où fait-elle son chiffre ?","Dans quelle monnaie ?","Et si cette monnaie baisse ?"]},
-{"nom":"j5_long_terme","kicker":"Jour 5 · Long terme","titre":"La bourse n'est pas *un casino.*","puces":["Régularité","Réinvestissement des dividendes","Patience : 5 à 10 ans"]},
-{"nom":"j6_temps","kicker":"Jour 6 · Le temps","titre":"Des centaines de pages *de rapports.*","texte":"C'est pour ça que tant d'épargnants suivent les rumeurs.","puces":["Bilans","Comptes de résultat","Plusieurs exercices par société"]},
-{"nom":"j7_questions","kicker":"Jour 7 · Avant d'acheter","titre":"3 questions *à te poser.*","texte":"Sans les 3 réponses, attends.","puces":["Rentable et solvable ?","Une marge de sécurité sur le prix ?","Quel poids dans mon portefeuille ?"]}
+ {
+  "nom": "j1_instinct",
+  "kicker": "Le piège",
+  "titre": "Acheter *à l'instinct* coûte cher.",
+  "texte": "Une marque célèbre n'est pas forcément une action rentable.",
+  "puces": [
+   "« Un ami a dit que ça va monter »",
+   "« C'est une marque connue »",
+   "« Tout le monde en achète »"
+  ]
+ },
+ {
+  "nom": "j2_prix",
+  "kicker": "La règle d'or",
+  "titre": "Bonne entreprise ≠ *bon prix.*",
+  "puces": [
+   "La qualité dit QUOI regarder",
+   "Le prix dit QUAND acheter",
+   "Trop cher = rendement bloqué"
+  ]
+ },
+ {
+  "nom": "j3_banques",
+  "kicker": "Le risque",
+  "titre": "5 banques = *1 seul pari.*",
+  "texte": "La diversification se compte en secteurs, pas en nombre de titres.",
+  "puces": [
+   "Compte tes secteurs",
+   "Fixe un plafond par secteur",
+   "Fixe un plafond par ligne"
+  ]
+ },
+ {
+  "nom": "j4_change",
+  "kicker": "Zone FCFA",
+  "titre": "Le risque de change *caché.*",
+  "texte": "Toutes les sociétés cotées ne gagnent pas tout en FCFA.",
+  "puces": [
+   "Où fait-elle son chiffre ?",
+   "Dans quelle monnaie ?",
+   "Et si cette monnaie baisse ?"
+  ]
+ },
+ {
+  "nom": "j5_long_terme",
+  "kicker": "Long terme",
+  "titre": "La bourse n'est pas *un casino.*",
+  "puces": [
+   "Régularité",
+   "Réinvestissement des dividendes",
+   "Patience : 5 à 10 ans"
+  ]
+ },
+ {
+  "nom": "j6_temps",
+  "kicker": "Le temps",
+  "titre": "Des centaines de pages *de rapports.*",
+  "texte": "C'est pour ça que tant d'épargnants suivent les rumeurs.",
+  "puces": [
+   "Bilans",
+   "Comptes de résultat",
+   "Plusieurs exercices par société"
+  ]
+ },
+ {
+  "nom": "j7_questions",
+  "kicker": "Avant d'acheter",
+  "titre": "3 questions *à te poser.*",
+  "texte": "Sans les 3 réponses, attends.",
+  "puces": [
+   "Rentable et solvable ?",
+   "Une marge de sécurité sur le prix ?",
+   "Quel poids dans mon portefeuille ?"
+  ]
+ }
 ]
