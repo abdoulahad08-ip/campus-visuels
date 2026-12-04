@@ -14,6 +14,17 @@ Le 19 nov 2026, l'utilisateur a ARRÊTÉ tout le contenu Campus des Bâtisseurs 
 
 **PUBLICATION VIA BUFFER depuis le 22 nov 2026** (procédure : outils/buffer.md). Metricool n'est plus utilisé. X est maintenant publié automatiquement via Buffer ; WhatsApp reste manuel. Premier commentaire LinkedIn impossible sur le forfait gratuit Buffer : il est envoyé à l'utilisateur pour qu'il le poste à la main.
 
+## GRILLE HORAIRE FACEBOOK + LINKEDIN (4 déc 2026, choix de l'utilisateur — PRIORITAIRE sur toute heure FB/LinkedIn indiquée ailleurs)
+Heure de Dakar / Abidjan (GMT). TikTok garde ses horaires (10h, 12h, 16h, 18h).
+| Créneau | Heure | Format idéal | Qui publie |
+| 1. Réveil & trajet | 07h45 | Post court, accroche directe : chiffre clé du jour, ouverture de marché, prise de position | Semaine type jusqu'au 10 déc ; ensuite « chiffre clé » de la veille (jours ouvrables, bilan/PROCEDURE.md §6) |
+| 2. Pause matinée | 10h30 | Contenu éducatif (60 %) : décryptage, règle d'allocation (plafond 35 %), erreur d'investisseur | Pilier du jour (FB lun→sam, LinkedIn lun/mar/mer/ven) |
+| 3. Pause déjeuner | 13h00 (13h30) | Visuel / carrousel / mini-comparatif | Flash infos 13h00 ; semaine type « Démontrer » 13h30 jusqu'au 10 déc |
+| 4. Fin de journée | 17h00 | Preuve produit / coulisses (20 %) | Bilan de séance + « la solution Campus Bourse » (jours ouvrables) |
+| 5. Soirée | 20h15 | Vidéo courte (45 s) ou appel à l'action (20 %) : démo, lien Master Liste / site | Semaine type « Orienter / Fidéliser » jusqu'au 10 déc ; ensuite à définir avec l'utilisateur |
+Ne jamais programmer deux posts Facebook (ou LinkedIn) à moins de 30 minutes d'intervalle. Interdits maintenus : pas de « capture de score sur 100 » ni de
+« Prix Sécurisé » d'une société nommée ; une capture de score ou de prix sécurisé n'est montrée que floutée ou sans nom de société (conversion.md).
+
 ## MENTION FINALE OBLIGATOIRE (4 déc 2026, choix de l'utilisateur — PRIORITAIRE sur toute autre formulation du disclaimer)
 Tout post Facebook / LinkedIn / X / WhatsApp qui parle de finance se termine par ces DEUX lignes (avant site/hashtags) :
 Campus Bourse | La référence de l'analyse fondamentale à la BRVM

@@ -1,4 +1,4 @@
-# Bilan de séance BRVM — Campus Bourse (jours ouvrables, Facebook + LinkedIn à 17h30 Dakar)
+# Bilan de séance BRVM — Campus Bourse (jours ouvrables, Facebook + LinkedIn à 17h00 Dakar + « chiffre clé » le lendemain 07h45)
 Créé le 3 déc 2026 à la demande de l'utilisateur. Format inspiré des bilans de séance de la place, mais AU SERVICE DE CAMPUS BOURSE :
 chaque bilan explique la séance (valeur d'abord) puis montre en quoi Campus Bourse aide à la lire (solution). Tout en français.
 
@@ -65,8 +65,17 @@ Exemple de référence : campus-bourse/bilan/exemple-2026-12-02/ (chiffres d'exe
   la même accroche existe, ne le recrée pas.
 - git add/commit/push (git -c user.name="Campus des Bâtisseurs" -c user.email="noreply@anthropic.com" commit -m "Bilan de séance AAAA-MM-JJ") ;
   vérifie que l'URL raw de bilan.png (?v=1) répond 200.
-- create_post Facebook : schedulingType « automatic », mode « customScheduled », dueAt « AAAA-MM-JJT17:30:00+00:00 » (si déjà passé : « shareNow »),
+- create_post Facebook : schedulingType « automatic », mode « customScheduled », dueAt « AAAA-MM-JJT17:00:00+00:00 » (si déjà passé : « shareNow », jamais après 17h15 sans le signaler),
   text = facebook.txt, metadata {"facebook":{"type":"post"}}, assets = [image bilan.png, altText = accroche sans emoji].
 - create_post LinkedIn : même heure, text = linkedin.txt, assets = même image. Pas de firstComment.
-- Limite de 10 posts programmés atteinte : attends 17h30 puis « shareNow ». Autre erreur : n'invente pas de contournement, envoie textes + image + erreur.
+- Limite de 10 posts programmés atteinte : attends 17h00 puis « shareNow ». Autre erreur : n'invente pas de contournement, envoie textes + image + erreur.
 - journal.csv : 2 lignes (date, theme « EDU-bilan-seance », sujet = accroche + réseau + [soncas: S], id Buffer) ; commit/push.
+
+## 6. « Chiffre clé » du lendemain matin (créneau 1 de la grille, 07h45) — à partir du bilan du 10 déc 2026
+Après avoir programmé le bilan, programme pour le PROCHAIN JOUR OUVRABLE à 07h45 (vendredi → lundi) un post COURT Facebook + LinkedIn :
+- 300 à 500 caractères : 1 chiffre clé de la séance en accroche (ex. « 485,62 points : le BRVM Composite a gagné 1,08 % hier. »),
+  1 phrase de lecture (le fait marquant), 1 question courte, « Le bilan complet : https://campusbourse.com » ; puis les 2 lignes de mention finale
+  (« Campus Bourse | La référence de l'analyse fondamentale à la BRVM » / « Pas un conseil en investissement. ») et 3 hashtags (#BRVM #Bourse #CampusBourse).
+  Facebook tutoiement, LinkedIn vouvoiement. Image = le même bilan.png. Date de séance toujours écrite (« jeudi 3 décembre »), jamais « aujourd'hui ».
+- Pas de chiffre clé les jours où la semaine type occupe 07h45 (jusqu'au 10 déc inclus). Limite Buffer atteinte : ne programme pas, signale-le.
+- journal.csv : theme « EDU-chiffre-cle ».
