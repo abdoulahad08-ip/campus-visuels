@@ -14,6 +14,13 @@ Le 19 nov 2026, l'utilisateur a ARRÊTÉ tout le contenu Campus des Bâtisseurs 
 
 **PUBLICATION VIA BUFFER depuis le 22 nov 2026** (procédure : outils/buffer.md). Metricool n'est plus utilisé. X est maintenant publié automatiquement via Buffer ; WhatsApp reste manuel. Premier commentaire LinkedIn impossible sur le forfait gratuit Buffer : il est envoyé à l'utilisateur pour qu'il le poste à la main.
 
+## THÈME CLAIR « DE TEMPS EN TEMPS » (7 déc 2026, demande de l'utilisateur)
+Alterner les ambiances pour varier le fil : le MARDI, le JEUDI et le SAMEDI, les visuels du jour sont en thème clair (fond ivoire, texte vert forêt,
+accents or) ; les autres jours en thème sombre habituel.
+- outils/visuel_choc.py et outils/bilan_seance.py : ajouter "theme": "clair" dans le JSON.
+- outils/carousel.py : utiliser surtout "theme": "ivoire" sur les diapos (et "or"), garder 1 ou 2 diapos forêt pour le contraste.
+- outils/fiche_societe.py : toujours en thème clair (fiche du jeudi).
+
 ## FICHE SOCIÉTÉ DU JEUDI (7 déc 2026)
 Chaque jeudi 10h30, Facebook + LinkedIn : fiche société (procédure campus-bourse/fiches/PROCEDURE.md, tâche dédiée du mercredi soir).
 Le jeudi, la tâche pilier ne publie PAS sur Facebook à 10h30 (TikTok 10h seulement).

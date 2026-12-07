@@ -43,7 +43,12 @@ def tri(d, x, y, s, up, col):
 
 def carte(d, x0, y0, x1, y1): d.rounded_rectangle((x0, y0, x1, y1), 26, fill=CARTE, outline=BORD, width=2)
 
+SOMBRE = (NUIT, CARTE, BORD, OR, IV, GRIS, VERT, ROUGE, NEUTRE)
+CLAIR = ((247, 243, 234), (255, 255, 255), (228, 221, 205), (196, 134, 28), (14, 42, 35), (112, 122, 116), (31, 138, 91), (214, 72, 59), (160, 168, 162))
+
 def render(c, out, g=16):
+    global NUIT, CARTE, BORD, OR, IV, GRIS, VERT, ROUGE, NEUTRE
+    NUIT, CARTE, BORD, OR, IV, GRIS, VERT, ROUGE, NEUTRE = CLAIR if c.get("theme") == "clair" else SOMBRE
     W, H = 1080, 1350; m = 54
     im = Image.new("RGB", (W, H), NUIT); d = ImageDraw.Draw(im, "RGBA")
     d.text((m, 50), "BILAN DE SÉANCE · BRVM", font=F(B, 22), fill=OR)
