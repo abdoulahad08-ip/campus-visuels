@@ -1,0 +1,26 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "marque",
+   "theme": "corail",
+   "tag": "Quiz BRVM",
+   "title": "Que mesure le *BRVM Composite* ?",
+   "body": "A. Le cours de la plus grosse société\nB. L'évolution de toutes les actions cotées\nC. Les dividendes versés dans l'année\nRéponds en commentaire."
+  },
+  {
+   "type": "resultat",
+   "tag": "La réponse : B",
+   "title": "Un indice, c'est une *moyenne*",
+   "big": "Toutes les actions",
+   "body": "Le BRVM Composite suit l'ensemble des actions cotées, et les plus grosses capitalisations pèsent plus lourd. L'indice peut monter pendant que ton action baisse : regarde aussi ta société."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Au-delà de l'indice, *la société*",
+   "body": "Fiches des sociétés cotées à la BRVM, comptes de 5 exercices, Académie BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
