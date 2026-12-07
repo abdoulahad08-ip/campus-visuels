@@ -71,6 +71,23 @@ Exemple de référence : campus-bourse/bilan/exemple-2026-12-02/ (chiffres d'exe
 - Limite de 10 posts programmés atteinte : attends 17h00 puis « shareNow ». Autre erreur : n'invente pas de contournement, envoie textes + image + erreur.
 - journal.csv : 2 lignes (date, theme « EDU-bilan-seance », sujet = accroche + réseau + [soncas: S], id Buffer) ; commit/push.
 
+## 5 bis. Vidéo du bilan (TikTok + Reel Facebook, chaque jour ouvrable, avec le bilan de 17h00) — validée le 7 déc 2026
+- Rendu : `python3 -I outils/video_bilan.py <dossier>/bilan.json <dossier>/bilan_video.mp4` (1080×1920, 27 s, 30 i/s, sans son).
+  Prérequis : ffmpeg, Pillow, numpy (installe-les s'ils manquent : apt-get install -y ffmpeg ; pip install --break-system-packages pillow numpy).
+  Contrôle : `python3 -I outils/video_bilan.py <bilan.json> /tmp/apercu --images` puis Read des images clés : rien ne déborde, aucun nombre coupé,
+  chiffres identiques au bilan.png et aux textes. Vérifie avec ffprobe : durée ≈ 27 s, 1080×1920. En cas d'échec du rendu : publie le bilan
+  image quand même, ne publie pas de vidéo et signale l'erreur.
+- git add/commit/push de bilan_video.mp4 ; l'URL raw (?v=1) doit répondre 200.
+- Anti-doublon : list_posts du jour sur TikTok (6b022cf8ece6dfde5f4d8545) et Facebook (vidéo reel déjà présente ?).
+- create_post TikTok : channelId 6b022cf8ece6dfde5f4d8545, schedulingType « automatic », même mode/dueAt que le bilan (17h00, ou « shareNow »),
+  assets [{"video":{"url": <raw bilan_video.mp4?v=1>}}], metadata {"tiktok":{"title":"Bilan BRVM du <J> <mois>"}},
+  text = 2 phrases (variation du Composite + fait marquant de la lecture) + ligne vide + « Pas un conseil en investissement. » + ligne vide
+  + #BRVM #Bourse #AnalyseBoursière #EducationFinanciere #InvestirEnAfrique #CampusBourse. Pas de site, pas de signature (règle TikTok).
+- create_post Facebook Reel : channelId 6b0708a98541f09ecb9f4370, metadata {"facebook":{"type":"reel"}}, même vidéo, dueAt = 17h00 + 5 min
+  (ou « shareNow »), text COURT en tutoiement (modèle validé le 7 déc) : accroche en 1 ligne ; Composite + hausses/baisses/stables + capitaux ;
+  « La leçon : … » ; « 👉 Commence gratuitement sur https://campusbourse.com » ; les 2 lignes de mention finale du bilan ; les 6 hashtags.
+- Limite de 10 posts programmés : attends l'heure puis « shareNow ». journal.csv : theme « EDU-bilan-video », 2 lignes (TikTok, Facebook Reel).
+
 ## 6. « Chiffre clé » du lendemain matin (créneau 1 de la grille, 07h45) — à partir du bilan du 10 déc 2026
 Après avoir programmé le bilan, programme pour le PROCHAIN JOUR OUVRABLE à 07h45 (vendredi → lundi) un post COURT Facebook + LinkedIn :
 - 300 à 500 caractères : 1 chiffre clé de la séance en accroche (ex. « 485,62 points : le BRVM Composite a gagné 1,08 % hier. »),
