@@ -1,0 +1,55 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "La solution de la semaine",
+   "title": "Un PER de *5* n'est pas forcément une affaire",
+   "body": "PER = cours ÷ bénéfice par action. Bas, il peut cacher un bénéfice exceptionnel. Exemple fictif."
+  },
+  {
+   "type": "resultat",
+   "tag": "Exemple fictif · Société A · en FCFA",
+   "title": "Cours 6 000, bénéfice par action 1 200",
+   "big": "PER 5",
+   "body": "Tu paies 5 années de bénéfice. Sur le papier, l'action paraît bon marché."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Un bénéfice gonflé par une vente *exceptionnelle*",
+   "big": "800 sur 1 200",
+   "body": "Un terrain vendu une seule fois. Le bénéfice courant n'est que de 400 FCFA par action."
+  },
+  {
+   "type": "resultat",
+   "theme": "turquoise",
+   "tag": "Le vrai PER",
+   "title": "6 000 ÷ 400 = un PER de *15*",
+   "big": "PER 15",
+   "body": "Sans l'exceptionnel, l'action est trois fois plus chère qu'elle ne le paraissait."
+  },
+  {
+   "type": "solution",
+   "tag": "La méthode",
+   "title": "Lis le PER avec le *ROE* et 5 exercices",
+   "body": "Bénéfice régulier ? Rentabilité solide ? Sans les deux, un PER bas peut signaler un problème."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "À vérifier en 3 questions",
+   "title": "D'où vient le *bénéfice* de l'année ?",
+   "big": "3 questions",
+   "body": "Courant ou exceptionnel ? Stable sur 5 ans ? ROE solide ? Puis seulement le PER."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Lis le PER sur *5 exercices*",
+   "body": "Les ratios des sociétés cotées à la BRVM, déjà calculés. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

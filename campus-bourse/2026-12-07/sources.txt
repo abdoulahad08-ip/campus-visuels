@@ -1,0 +1,2 @@
+Aucune source externe : exemple pédagogique fictif (cours 6 000 FCFA, BPA 1 200 dont 800 exceptionnels, PER 5 -> 15), calculs en Python.
+Fonctionnalités : campus-bourse/programme.md (Fonctionnalités réelles) et conversion.md (banque des 8).
