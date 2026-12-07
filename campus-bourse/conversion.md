@@ -1,5 +1,8 @@
 # Méthode de conversion Campus Bourse (décision du 23 nov 2026)
 
+> **VIRALITÉ (7 déc 2026, demande de l'utilisateur) : applique dans CHAQUE post la section « VIRALITÉ — RÈGLES POUR TOUTES LES PLATEFORMES » en tête de campus-bourse/programme.md** (accroche ≤ 12 mots avec un fait vérifié qui surprend, une seule idée, fin = question à réponse en un mot ou appel au partage / à l'enregistrement, titre TikTok = l'accroche). Dans les gabarits imposés par ta tâche, c'est l'accroche, la 1re diapo et la question qui portent ces règles. L'exactitude et les interdits restent prioritaires.
+
+
 ## Positionnement (à respecter dans chaque post)
 Campus Bourse est **un outil d'analyse et d'aide à la décision** : ni une simple formation, ni un service de recommandations d'achat.
 Phrases de référence :

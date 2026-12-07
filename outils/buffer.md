@@ -1,5 +1,8 @@
 # Publication via Buffer (depuis le 22 nov 2026, remplace Metricool)
 
+> **VIRALITÉ (7 déc 2026, demande de l'utilisateur) : applique dans CHAQUE post la section « VIRALITÉ — RÈGLES POUR TOUTES LES PLATEFORMES » en tête de campus-bourse/programme.md** (accroche ≤ 12 mots avec un fait vérifié qui surprend, une seule idée, fin = question à réponse en un mot ou appel au partage / à l'enregistrement, titre TikTok = l'accroche). Dans les gabarits imposés par ta tâche, c'est l'accroche, la 1re diapo et la question qui portent ces règles. L'exactitude et les interdits restent prioritaires.
+
+
 Organisation Buffer : « My Organization » — organizationId `6638d32f44a7f39c6aca3fc7` (forfait gratuit).
 Fuseau du compte Buffer : Europe/Paris. Toujours écrire `dueAt` en UTC explicite (= heure de Dakar), ex. `2026-11-22T10:00:00+00:00`, et vérifier dans la réponse que `dueAt` correspond bien à cette heure UTC.
 
