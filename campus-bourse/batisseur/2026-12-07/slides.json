@@ -1,0 +1,53 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Leçon de bâtisseur",
+   "title": "Une prime ne t'enrichit pas. *Ton plan, oui.*",
+   "body": "Ta prime de fin d'année a déjà un plan ? OUI ou NON, puis glisse."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "L'argent sans mission *trouve vite une dépense.*",
+   "body": "Fêtes, invitations, promos : une somme arrivée sans plan est dépensée avant d'être pensée."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "La leçon",
+   "title": "Donne une mission *à chaque franc* avant qu'il arrive.",
+   "body": "Le partage se décide à froid, avant le virement. Le jour J, tu exécutes."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Exemple fictif",
+   "title": "Prime de 300 000 FCFA : le partage écrit d'avance.",
+   "big": "20 % · 80 %",
+   "body": "60 000 pour les fêtes, sans culpabilité. 240 000 pour ta réserve d'urgence, puis le long terme."
+  },
+  {
+   "type": "solution",
+   "theme": "foret",
+   "tag": "3 actions cette semaine",
+   "title": "Cette semaine, *3 actions.*",
+   "body": "1. Écris ton partage en pourcentages. 2. Choisis un compte à part. 3. Vire l'épargne le jour même."
+  },
+  {
+   "type": "promesse",
+   "tag": "Le lien avec la bourse",
+   "title": "Investir une prime, c'est *une décision*, pas une réaction.",
+   "body": "Réserve d'urgence d'abord. Ensuite, des sociétés analysées sur plusieurs années, réparties entre plusieurs secteurs."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Un plan pour ta prime, *une méthode* pour investir.",
+   "big": "campusbourse.com",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours."
+  }
+ ]
+}
