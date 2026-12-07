@@ -1,92 +1,93 @@
 {
- "date_txt": "Lundi 7 décembre 2026",
- "titre": "L'indice recule, Sonatel pèse",
- "indice": {
-  "niveau": 485.85,
-  "var_pct": -0.55,
-  "var_pts": -2.68,
-  "serie": [
-   453.57,
-   453.34,
-   456.03,
-   468.75,
-   480.43,
-   485.62,
-   488.53,
-   485.85
-  ]
- },
- "hausses": 16,
- "stables": 7,
- "baisses": 25,
- "capitaux": "3,67 Md FCFA",
- "hausses_top": [
-  {
-   "sym": "UNLC",
-   "nom": "Unilever CI",
-   "var": 7.5,
-   "detail": "Clôture 43 000 F · 6 titres échangés"
+  "date_txt": "Lundi 7 décembre 2026",
+  "titre": "L'indice recule, Sonatel pèse",
+  "indice": {
+    "niveau": 485.85,
+    "var_pct": -0.55,
+    "var_pts": -2.68,
+    "serie": [
+      453.57,
+      453.34,
+      456.03,
+      468.75,
+      480.43,
+      485.62,
+      488.53,
+      485.85
+    ]
   },
-  {
-   "sym": "ORGT",
-   "nom": "Oragroup",
-   "var": 7.46,
-   "detail": "Clôture 2 665 F"
+  "hausses": 16,
+  "stables": 7,
+  "baisses": 25,
+  "capitaux": "3,67 Md FCFA",
+  "hausses_top": [
+    {
+      "sym": "UNLC",
+      "nom": "Unilever CI",
+      "var": 7.5,
+      "detail": "Clôture 43 000 F · 6 titres échangés"
+    },
+    {
+      "sym": "ORGT",
+      "nom": "Oragroup",
+      "var": 7.46,
+      "detail": "Clôture 2 665 F"
+    },
+    {
+      "sym": "FTSC",
+      "nom": "Filtisac CI",
+      "var": 4.9,
+      "detail": "Clôture 1 500 F"
+    }
+  ],
+  "baisses_top": [
+    {
+      "sym": "BNBC",
+      "nom": "Bernabé CI",
+      "var": -6.38,
+      "detail": "Clôture 1 760 F"
+    },
+    {
+      "sym": "SDSC",
+      "nom": "AGL CI",
+      "var": -4.08,
+      "detail": "Clôture 2 350 F"
+    },
+    {
+      "sym": "CIEC",
+      "nom": "CIE CI",
+      "var": -3.12,
+      "detail": "Clôture 4 505 F"
+    }
+  ],
+  "focus": {
+    "titre": "LES POIDS LOURDS DE LA COTE",
+    "note": "variation du jour",
+    "unite": " %",
+    "lignes": [
+      {
+        "sym": "SNTS",
+        "nom": "Sonatel",
+        "val": -2.44
+      },
+      {
+        "sym": "ORAC",
+        "nom": "Orange CI",
+        "val": 1.29
+      },
+      {
+        "sym": "SGBC",
+        "nom": "SGBCI",
+        "val": -0.79
+      },
+      {
+        "sym": "ECOC",
+        "nom": "Ecobank CI",
+        "val": 0.0
+      }
+    ]
   },
-  {
-   "sym": "FTSC",
-   "nom": "Filtisac CI",
-   "var": 4.9,
-   "detail": "Clôture 1 500 F"
-  }
- ],
- "baisses_top": [
-  {
-   "sym": "BNBC",
-   "nom": "Bernabé CI",
-   "var": -6.38,
-   "detail": "Clôture 1 760 F"
-  },
-  {
-   "sym": "SDSC",
-   "nom": "AGL CI",
-   "var": -4.08,
-   "detail": "Clôture 2 350 F"
-  },
-  {
-   "sym": "CIEC",
-   "nom": "CIE CI",
-   "var": -3.12,
-   "detail": "Clôture 4 505 F"
-  }
- ],
- "focus": {
-  "titre": "LES POIDS LOURDS DE LA COTE",
-  "note": "variation du jour",
-  "unite": " %",
-  "lignes": [
-   {
-    "sym": "SNTS",
-    "nom": "Sonatel",
-    "val": -2.44
-   },
-   {
-    "sym": "ORAC",
-    "nom": "Orange CI",
-    "val": 1.29
-   },
-   {
-    "sym": "SGBC",
-    "nom": "SGBCI",
-    "val": -0.79
-   },
-   {
-    "sym": "ECOC",
-    "nom": "Ecobank CI",
-    "val": 0.0
-   }
-  ]
- },
- "lecture": "Unilever CI prend 7,50 % sur 6 titres échangés seulement. Sonatel recule de 2,44 % sur 73 053 titres. Le volume dit si un mouvement compte.",
- "solution": "Sur Campus Bourse, la fiche société t'aide à lire ces mouvements."
+  "lecture": "Unilever CI prend 7,50 % sur 6 titres échangés seulement. Sonatel recule de 2,44 % sur 73 053 titres. Le volume dit si un mouvement compte.",
+  "solution": "Sur Campus Bourse, la fiche société t'aide à lire ces mouvements.",
+  "accroche_video": "+7,50 % en une séance… sur 6 titres échangés"
 }

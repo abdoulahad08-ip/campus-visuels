@@ -14,6 +14,25 @@ Le 19 nov 2026, l'utilisateur a ARRÊTÉ tout le contenu Campus des Bâtisseurs 
 
 **PUBLICATION VIA BUFFER depuis le 22 nov 2026** (procédure : outils/buffer.md). Metricool n'est plus utilisé. X est maintenant publié automatiquement via Buffer ; WhatsApp reste manuel. Premier commentaire LinkedIn impossible sur le forfait gratuit Buffer : il est envoyé à l'utilisateur pour qu'il le poste à la main.
 
+## VIRALITÉ — RÈGLES POUR TOUTES LES PLATEFORMES (7 déc 2026, demande de l'utilisateur : « sois viral sur toutes les plateformes » — PRIORITAIRE sur la forme, JAMAIS sur l'exactitude ni sur les interdits)
+La viralité vient de l'accroche, de la clarté et de l'envie de partager, jamais d'un chiffre gonflé, d'une promesse de gain ou d'une peur inventée.
+1. ACCROCHE (1re ligne du texte, 1re diapo, 1re seconde de vidéo) : ≤ 12 mots, un fait VÉRIFIÉ qui surprend, un contraste ou une question
+   directe. Jamais « Bonjour », jamais « Aujourd'hui nous allons… », jamais un titre neutre. Ex. : « +7,50 % en une séance… sur 6 titres échangés. »,
+   « Ce dividende coûte plus que ce que la société gagne. », « Même secteur, deux rentabilités opposées. »
+2. UNE seule idée par post. Phrases courtes, lignes aérées, chiffres en évidence. Le lecteur doit comprendre en 5 secondes.
+3. FIN = une action : une question à réponse en un mot (« Tu regardes le volume avant d'acheter ? Oui ou non en commentaire. ») OU un appel
+   au partage / à l'enregistrement (« Enregistre ce post pour ta prochaine analyse. », « Envoie-le à quelqu'un qui investit à la BRVM. »),
+   puis le CTA campusbourse.com et la mention finale. Pas plus d'une question par post.
+4. FACEBOOK : les 2 premières lignes avant « Voir plus » portent l'accroche ; Reels et carrousels privilégiés. LINKEDIN : 2 premières lignes =
+   accroche (vouvoiement), paragraphes d'une phrase, une leçon professionnelle. TIKTOK : texte de la 1re diapo GRAND et lisible en 1 s ;
+   metadata.tiktok.title = l'accroche ; légende = accroche + question + « Pas un conseil en investissement. » + 5 à 6 hashtags
+   (#BRVM #Bourse #InvestirEnAfrique #EducationFinanciere #Argent #CampusBourse).
+5. SÉRIES reconnaissables (Bilan BRVM du jour, Fiche société du jeudi, Duel du mardi…) : même nom, même format, chaque jour.
+6. Interdits viraux : « devenir riche », « gagner X % », « ne ratez pas », urgence artificielle, faux suspense, émojis en excès (2 max),
+   mention de concurrents, chiffre non vérifié. Toutes les règles plus bas restent bloquantes.
+7. À faire à la main par l'utilisateur (le rappeler dans les rapports si utile) : répondre aux commentaires dans la 1re heure, épingler
+   le meilleur commentaire, ajouter un son tendance sur TikTok si souhaité.
+
 ## 6 FORMATS À FORTE VALEUR (7 déc 2026, stratégie de l'utilisateur — PRIORITAIRE sur le tableau « Les 7 piliers »)
 Objectif : publier ce que l'investisseur UEMOA ne trouve nulle part ailleurs (pédagogie chiffrée, filtres anti-pièges, aide à la décision),
 pour transformer l'audience en abonnés. Répartition dans la semaine (pilier de 10h30, + TikTok 10h) :

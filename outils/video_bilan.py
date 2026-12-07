@@ -49,6 +49,22 @@ def pied(d, a=1.0):
 def tri(d, x, y, s, up, col):
     d.polygon([(x, y + s), (x + s, y + s), (x + s / 2, y)] if up else [(x, y), (x + s, y), (x + s / 2, y + s)], fill=col)
 
+def scene_accroche(c, t, T):
+    """Accroche des 2 premières secondes (rétention TikTok/Reels) : visible dès la 1re image, sans fondu d'entrée.
+    Texte = c["accroche_video"] (≤ 60 caractères, un fait VÉRIFIÉ et surprenant de la séance) ; à défaut, le titre."""
+    im = fond(); d = ImageDraw.Draw(im, "RGBA")
+    d.text((W // 2, 520), f"BILAN BRVM · {c['date_txt'].upper()}", font=F(B, 34), fill=OR, anchor="mm")
+    txt = c.get("accroche_video") or c["titre"]; sc = 1 + .04 * ease(t / T)
+    f = F(MB, int(104 * sc)); lines = wrap(d, txt, f, W - 120)
+    while len(lines) > 4: f = F(MB, f.size - 8); lines = wrap(d, txt, f, W - 120)
+    y = 960 - len(lines) * (f.size + 18) / 2
+    for ln in lines:
+        d.text((W // 2, y), ln, font=f, fill=IV, anchor="mt"); y += f.size + 18
+    d.rounded_rectangle((W // 2 - 70, y + 40, W // 2 + 70, y + 48), 4, fill=OR)
+    if t > .6:
+        d.text((W // 2, 1440), "La leçon du jour à la fin", font=F(M, 36), fill=GRIS + (int(255 * ease((t - .6) / .4)),), anchor="mm")
+    pied(d); return im
+
 def scene_titre(c, t, T):
     im = fond(); d = ImageDraw.Draw(im, "RGBA"); i = c["indice"]; up = i["var_pct"] >= 0; col = VERT if up else ROUGE
     a = ease(t / .6)
@@ -155,7 +171,8 @@ MUSIQUE = True
 
 def main(src, out):
     c = insecables(json.load(open(src, encoding="utf-8"))); tmpd = tempfile.mkdtemp()
-    scenes = [(lambda t, T: scene_titre(c, t, T), 5.0),
+    scenes = [(lambda t, T: scene_accroche(c, t, T), 2.2),
+              (lambda t, T: scene_titre(c, t, T), 4.5),
               (lambda t, T: scene_largeur(c, t, T), 4.5),
               (lambda t, T: scene_top(c, t, T, "hausses_top", "PLUS FORTES HAUSSES", VERT, True), 4.0),
               (lambda t, T: scene_top(c, t, T, "baisses_top", "PLUS FORTES BAISSES", ROUGE, False), 4.0),
@@ -183,7 +200,7 @@ def main(src, out):
 if __name__ == "__main__":
     if len(sys.argv) > 3 and sys.argv[3] == "--images":   # aperçu : images clés
         c = insecables(json.load(open(sys.argv[1], encoding="utf-8")))
-        for nom, im in (("titre", scene_titre(c, 4, 5)), ("largeur", scene_largeur(c, 4, 4.5)), ("hausses", scene_top(c, 3.5, 4, "hausses_top", "PLUS FORTES HAUSSES", VERT, True)), ("lecture", scene_lecture(c, 5, 6)), ("cta", scene_cta(c, 3, 3.5))):
+        for nom, im in (("accroche", scene_accroche(c, .05, 2.2)), ("titre", scene_titre(c, 4, 5)), ("largeur", scene_largeur(c, 4, 4.5)), ("hausses", scene_top(c, 3.5, 4, "hausses_top", "PLUS FORTES HAUSSES", VERT, True)), ("lecture", scene_lecture(c, 5, 6)), ("cta", scene_cta(c, 3, 3.5))):
             im.convert("RGB").save(f"{sys.argv[2]}_{nom}.jpg", quality=88)
         print("ok")
     else:
