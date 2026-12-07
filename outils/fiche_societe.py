@@ -18,8 +18,10 @@ def F(n, s):
         p = os.path.join(d, n)
         if os.path.exists(p): return ImageFont.truetype(p, s)
 B, M, MB = "Poppins-Bold.ttf", "Poppins-Medium.ttf", "Montserrat-Bold.ttf"
-NUIT, CARTE, BORD = (8, 26, 21), (15, 40, 32), (40, 74, 60)
-OR, IV, GRIS, VERT, ROUGE = (232, 168, 62), (246, 241, 228), (170, 186, 178), (56, 196, 128), (240, 96, 84)
+# Thème clair (7 déc 2026) : fond ivoire, cartes blanches, texte vert forêt, accents or
+NUIT, CARTE, BORD = (247, 243, 234), (255, 255, 255), (228, 221, 205)
+OR, IV, GRIS, VERT, ROUGE = (196, 134, 28), (14, 42, 35), (112, 122, 116), (31, 138, 91), (214, 72, 59)
+BARRE_CA, FORET = (24, 78, 60), (14, 42, 35)
 TAG = "Campus Bourse | La référence de l'analyse fondamentale à la BRVM"
 
 def fr(x, d=1, signe=False):
@@ -34,17 +36,20 @@ def wrap(d, t, f, mw):
         else: cur = (cur + " " + w).strip()
     return L + [cur]
 
-def carte(d, x0, y0, x1, y1): d.rounded_rectangle((x0, y0, x1, y1), 24, fill=CARTE, outline=BORD, width=2)
+def carte(d, x0, y0, x1, y1):
+    d.rounded_rectangle((x0 + 2, y0 + 5, x1 + 2, y1 + 6), 24, fill=(14, 42, 35, 14))
+    d.rounded_rectangle((x0, y0, x1, y1), 24, fill=CARTE, outline=BORD, width=2)
 
 def render(c, out):
     W, H, m = 1080, 1350, 50
     im = Image.new("RGB", (W, H), NUIT); d = ImageDraw.Draw(im, "RGBA")
+    d.rectangle((0, 0, W, 12), fill=FORET); d.rectangle((0, 12, W, 16), fill=OR)
     # en-tête
     tag = f"FICHE SOCIÉTÉ · BRVM · {c['symbole']}"
-    tw = d.textlength(tag, font=F(B, 20)); d.rounded_rectangle((m, 40, m + tw + 28, 76), 10, fill=OR)
-    d.text((m + 14, 58), tag, font=F(B, 20), fill=NUIT, anchor="lm")
+    tw = d.textlength(tag, font=F(B, 20)); d.rounded_rectangle((m, 40, m + tw + 28, 76), 10, fill=FORET)
+    d.text((m + 14, 58), tag, font=F(B, 20), fill=(247, 243, 234), anchor="lm")
     d.text((m + tw + 44, 58), c["secteur"].upper(), font=F(B, 20), fill=GRIS, anchor="lm")
-    lg = badge(72); im.paste(lg, (W - m - lg.width, 34), lg); d = ImageDraw.Draw(im, "RGBA")
+    lg = badge(80); im.paste(lg, (W - m - lg.width, 30), lg); d = ImageDraw.Draw(im, "RGBA")
     fn = 70
     while d.textlength(c["nom"], font=F(MB, fn)) > W - 2 * m: fn -= 2
     d.text((m, 92), c["nom"], font=F(MB, fn), fill=IV)
@@ -83,18 +88,20 @@ def render(c, out):
     d.text((x2 + d.textlength(fr(vrn, 1, True) + " %  ", font=F(MB, 30)), y + 66), f"Résultat net {a0}-{a1}", font=F(M, 17), fill=GRIS)
     # légende
     lx = W - m - 26
-    for lab, col in (("Résultat net", OR), ("Chiffre d'affaires", (120, 140, 132))):
+    for lab, col in (("Résultat net", OR), ("Chiffre d'affaires", BARRE_CA)):
         tl = d.textlength(lab, font=F(M, 16)); d.text((lx, y + 26), lab, font=F(M, 16), fill=GRIS, anchor="ra")
         d.rectangle((lx - tl - 22, y + 30, lx - tl - 8, y + 44), fill=col); lx -= tl + 44
     gx0, gx1, gy0, gy1 = m + 40, W - m - 30, y + 120, y + h - 50
     mx = max(c["ca"]) * 1.12; n = len(c["annees"]); slot = (gx1 - gx0) / n; bw = slot * 0.3
+    for q in (0.25, 0.5, 0.75):
+        yq = gy1 - (gy1 - gy0) * q; d.line((gx0, yq, gx1, yq), fill=(238, 233, 222), width=1)
     d.line((gx0, gy1, gx1, gy1), fill=BORD, width=2)
     for i, an in enumerate(c["annees"]):
         cx = gx0 + slot * (i + .5)
-        for k, (v, col) in enumerate(((c["ca"][i], (120, 140, 132)), (c["rn"][i], OR))):
+        for k, (v, col) in enumerate(((c["ca"][i], BARRE_CA), (c["rn"][i], OR))):
             bx = cx - bw - 3 + k * (bw + 6); top = gy1 - (gy1 - gy0) * max(v, 0) / mx
-            d.rectangle((bx, top, bx + bw, gy1), fill=col)
-            d.text((bx + bw / 2, top - 6), fr(v, 1), font=F(B, 16), fill=IV if k == 0 else OR, anchor="ms")
+            d.rounded_rectangle((bx, top, bx + bw, gy1), 6 if gy1 - top > 12 else 0, fill=col)
+            d.text((bx + bw / 2, top - 6), fr(v, 1), font=F(B, 16), fill=FORET if k == 0 else OR, anchor="ms")
         d.text((cx, gy1 + 14), str(an), font=F(B, 18), fill=GRIS, anchor="ma")
     y += h + 18
     # deux mini-panneaux : dividende vs BNPA ; ROE
@@ -108,12 +115,12 @@ def render(c, out):
             gx0_, gx1_, gy0_, gy1_ = x0 + 26, x0 + pw - 20, y + 100, y + ph - 44; sl = (gx1_ - gx0_) / n; bw_ = sl * .32
             for i, (dv, bp) in enumerate(vals):
                 cx = gx0_ + sl * (i + .5)
-                for j, (v, col) in enumerate(((bp, (120, 140, 132)), (dv, OR))):
+                for j, (v, col) in enumerate(((bp, BARRE_CA), (dv, OR))):
                     bx = cx - bw_ - 2 + j * (bw_ + 4); top = gy1_ - (gy1_ - gy0_) * max(v, 0) / mxv
-                    d.rectangle((bx, top, bx + bw_, gy1_), fill=col)
+                    d.rounded_rectangle((bx, top, bx + bw_, gy1_), 4 if gy1_ - top > 8 else 0, fill=col)
                     if j == 1: d.text((bx + bw_ / 2, top - 4), fr(v, 0), font=F(B, 13), fill=OR, anchor="ms")
                 d.text((cx, gy1_ + 10), str(c["annees"][i]), font=F(B, 14), fill=GRIS, anchor="ma")
-            for jj, (lab, col) in enumerate((("dividende", OR), ("bénéfice / action", (120, 140, 132)))):
+            for jj, (lab, col) in enumerate((("dividende", OR), ("bénéfice / action", BARRE_CA))):
                 tl = d.textlength(lab, font=F(M, 14)); yy_ = y + 50 + jj * 20
                 d.text((x0 + pw - 20, yy_), lab, font=F(M, 14), fill=GRIS, anchor="ra")
                 d.rectangle((x0 + pw - 20 - tl - 18, yy_ + 4, x0 + pw - 20 - tl - 6, yy_ + 16), fill=col)
@@ -122,18 +129,19 @@ def render(c, out):
             r = c["roe"]; d.text((x0 + 22, y + 44), f"{fr(r[0],1)} % en {a0}, {fr(r[-1],1)} % en {a1}", font=F(M, 15), fill=GRIS)
             gx0_, gx1_, gy0_, gy1_ = x0 + 40, x0 + pw - 40, y + 96, y + ph - 50; mxr = max(r) * 1.15
             pts = [(gx0_ + (gx1_ - gx0_) * i / (n - 1), gy1_ - (gy1_ - gy0_) * max(v, 0) / mxr) for i, v in enumerate(r)]
+            d.polygon(pts + [(pts[-1][0], gy1_), (pts[0][0], gy1_)], fill=(196, 134, 28, 38))
             d.line(pts, fill=OR, width=4, joint="curve")
             for i, (px, py) in enumerate(pts):
                 d.ellipse((px - 6, py - 6, px + 6, py + 6), fill=OR)
-                d.text((px, py - 12), fr(r[i], 1), font=F(B, 14), fill=IV, anchor="ms")
+                d.text((px, py - 12), fr(r[i], 1), font=F(B, 15), fill=FORET, anchor="ms")
                 d.text((px, gy1_ + 18), str(c["annees"][i]), font=F(B, 14), fill=GRIS, anchor="ma")
     y += ph + 18
     # lecture
     fl = F(M, 21); L = wrap(d, c["lecture"], fl, W - 2 * m - 56)[:4]
     h = 52 + 29 * len(L) + 18
-    d.rounded_rectangle((m, y, W - m, y + h), 24, fill=(232, 168, 62, 26), outline=OR, width=2)
-    d.text((m + 28, y + 18), "LA LECTURE CAMPUS BOURSE", font=F(B, 18), fill=OR); yy = y + 50
-    for ln in L: d.text((m + 28, yy), ln, font=fl, fill=IV); yy += 29
+    d.rounded_rectangle((m, y, W - m, y + h), 24, fill=FORET)
+    d.text((m + 28, y + 18), "LA LECTURE CAMPUS BOURSE", font=F(B, 18), fill=(232, 168, 62)); yy = y + 50
+    for ln in L: d.text((m + 28, yy), ln, font=fl, fill=(247, 243, 234)); yy += 29
     # pied
     d.text((m, H - 64), TAG, font=F(B, 18), fill=IV)
     d.text((m, H - 38), "Données publiées par la société. Pas un conseil en investissement.", font=F(M, 15), fill=GRIS)

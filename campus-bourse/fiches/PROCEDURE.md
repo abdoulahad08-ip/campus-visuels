@@ -1,0 +1,28 @@
+# Fiche société hebdomadaire — Campus Bourse (jeudi 10h30, Facebook + LinkedIn)
+Décidé le 7 déc 2026 : une fiche par semaine pour les 50 sociétés du classeur, dans l'ordre de campus-bourse/fiches/ordre.csv
+(AGL le 10 déc 2026, puis une par jeudi). Le jeudi, la fiche REMPLACE le pilier Facebook de 10h30 (la tâche pilier ne fait que TikTok ce jour-là).
+Style : THÈME CLAIR (fond ivoire, cartes blanches, texte vert forêt, accents or) — outil outils/fiche_societe.py. Exemple validé : fiches/SDSC/.
+
+## 1. Données (classeur v8 UNIQUEMENT, spreadsheetId 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8)
+- 'Données historiques' : bloc de la société (colonne A = nom classeur), les 5 derniers exercices complets (ligne avec CA et RN renseignés) :
+  B année, C CA/PNB (Md), D résultat net (Md), E BNPA, F dividende/action, G capitaux propres (Md), K nb d'actions, L ROE (%).
+  Banques : C = PNB → écrire « Produit net bancaire » au lieu de « Chiffre d'affaires » (adapter les libellés dans fiche.json : champ "libelle_ca").
+- Cours : 'Portefeuille Titres' ligne 8 (« Cours actuel »), colonne de la société (ligne 1) ; date = dernière séance saisie (Historique indices A3).
+- Capitalisation = cours × nb d'actions. PER = capitalisation ÷ RN du dernier exercice (si RN ≤ 0 : « n.s. »). Rendement = dernier dividende ÷ cours.
+- Calculs en Python ; aucun chiffre hors classeur, sauf la DESCRIPTION de la société (activité, actionnaire principal, flottant, date d'introduction) vérifiée
+  sur la fiche émetteur brvm.org ou un rapport de la société (jamais affichée comme source).
+- Contrôles : 5 exercices présents (sinon fiche sur les exercices disponibles, au moins 3, sinon reporter la société et prendre la suivante) ;
+  signaler à l'utilisateur toute valeur suspecte (dividende > BNPA, saut > 80 % d'une année à l'autre, nb d'actions qui change sans raison).
+
+## 2. Contenu
+- fiche.json (schéma : docstring de outils/fiche_societe.py) ; « lecture » ≤ 230 caractères : 1 ou 2 constats pédagogiques tirés des chiffres + 1 leçon
+  de lecture (jamais acheter/vendre, jamais de prévision). Interdits : statut, score, note, badge, prix sécurisé, valeur intrinsèque, projection, source.
+- facebook.txt (tutoiement, 700–1 000 caractères) : accroche résultat/problème (« AGL : un chiffre d'affaires stable… et un bénéfice divisé par 18. »),
+  3 à 4 lignes de faits clés, la leçon, « 👉 Retrouve la fiche complète de chaque société cotée sur https://campusbourse.com », une question,
+  puis « Campus Bourse | La référence de l'analyse fondamentale à la BRVM » / « Pas un conseil en investissement. » puis signature.txt.
+- linkedin.txt : même contenu en vouvoiement, puis les 2 lignes de mention et signature.txt.
+- Visuel : `python3 -I outils/fiche_societe.py fiches/<SYMBOLE>/fiche.json fiches/<SYMBOLE>/fiche_fb.png` ; vérifier avec Read (rien ne déborde).
+
+## 3. Publication
+- Programmation le jeudi 10h30 (dueAt AAAA-MM-JJT10:30:00+00:00) : Facebook (image, type post) et LinkedIn (image). Anti-doublon list_posts.
+- Mettre à jour ordre.csv (statut « programmee » + ids Buffer) et journal.csv (theme « EDU-fiche-societe »).
