@@ -1,5 +1,6 @@
 """Vidéo verticale (1080x1920, 30 i/s, ~24 s) du bilan de séance BRVM, à partir du même bilan.json que outils/bilan_seance.py.
-Usage : python3 -I outils/video_bilan.py <bilan.json> <sortie.mp4>
+Usage : python3 -I outils/video_bilan.py <bilan.json> <sortie.mp4> [--sans-musique]
+(par défaut : musique douce originale ajoutée, voir outils/musique_douce.py)
 Sans son (ajouter un son dans TikTok). Mêmes règles que le bilan : chiffres vérifiés, aucune source, aucun statut de société."""
 import json, os, sys, subprocess, math, tempfile, shutil
 from PIL import Image, ImageDraw, ImageFont
@@ -150,6 +151,8 @@ def insecables(c):  # « 73 053 » ou « 6,24 % » ne doivent jamais être coup�
         if c.get(k): c[k] = re.sub(r"(\d) (?=\d)", "\\1\u202f", re.sub(r"(\d) (%|F\b|points)", "\\1\u00a0\\2", c[k]))
     return c
 
+MUSIQUE = True
+
 def main(src, out):
     c = insecables(json.load(open(src, encoding="utf-8"))); tmpd = tempfile.mkdtemp()
     scenes = [(lambda t, T: scene_titre(c, t, T), 5.0),
@@ -164,6 +167,17 @@ def main(src, out):
     lst = os.path.join(tmpd, "l.txt"); open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
     tmp = out + ".tmp.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
+    if MUSIQUE:   # musique douce originale (outils/musique_douce.py), variante selon le jour
+        import datetime, musique_douce
+        wav = os.path.join(tmpd, "m.wav"); var = datetime.date.today().toordinal() % len(musique_douce.GRILLES)
+        import wave
+        with wave.open(wav, "wb") as w:
+            w.setnchannels(2); w.setsampwidth(2); w.setframerate(musique_douce.SR)
+            w.writeframes(musique_douce.compose(sum(T for _, T in scenes), var).tobytes())
+        tmp2 = out + ".son.tmp.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                        "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp2], check=True)
+        os.replace(tmp2, tmp)
     os.replace(tmp, out); shutil.rmtree(tmpd); print("ok", out)
 
 if __name__ == "__main__":
@@ -173,4 +187,5 @@ if __name__ == "__main__":
             im.convert("RGB").save(f"{sys.argv[2]}_{nom}.jpg", quality=88)
         print("ok")
     else:
+        MUSIQUE = "--sans-musique" not in sys.argv
         main(sys.argv[1], sys.argv[2])
