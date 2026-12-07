@@ -185,3 +185,9 @@ Principe : la personne décide de nous faire confiance bien avant de regarder le
 
 Interdits maintenus : aucune promesse de rendement, aucun chiffre non sourcé (« 80 % perdent… »), aucun statut/score/prix sécurisé
 pour une société nommée, aucun faux témoignage, aucune fausse urgence ou fausse rareté (« plus que 3 places »).
+
+## FONCTIONNALITÉS AJOUTÉES À LA BANQUE (7 déc 2026, vérifiées dans le code du site)
+- Score de Piotroski (qualité comptable, lexique public du site) — citable comme outil, jamais la note d'une société nommée.
+- Liquidité : « jours pour sortir » d'une position — citable comme outil ; un chiffre par société seulement s'il est factuel (pas un verdict).
+- ROIC : présent dans les données ; en parler comme notion pédagogique, ne pas promettre un écran ROIC sans l'avoir vu sur le site.
+- Pas de « score de soutenabilité » (n'existe pas).
