@@ -144,8 +144,14 @@ def encode(frames_fn, T, out, fade_in=True, fade_out=True):
     for k in range(n): p.stdin.write(frames_fn(k / FPS, T).convert("RGB").tobytes())
     p.stdin.close(); assert p.wait() == 0; os.replace(tmp, out)
 
+import re
+def insecables(c):  # « 73 053 » ou « 6,24 % » ne doivent jamais être coupés
+    for k in ("lecture", "solution", "titre"):
+        if c.get(k): c[k] = re.sub(r"(\d) (?=\d)", "\\1\u202f", re.sub(r"(\d) (%|F\b|points)", "\\1\u00a0\\2", c[k]))
+    return c
+
 def main(src, out):
-    c = json.load(open(src, encoding="utf-8")); tmpd = tempfile.mkdtemp()
+    c = insecables(json.load(open(src, encoding="utf-8"))); tmpd = tempfile.mkdtemp()
     scenes = [(lambda t, T: scene_titre(c, t, T), 5.0),
               (lambda t, T: scene_largeur(c, t, T), 4.5),
               (lambda t, T: scene_top(c, t, T, "hausses_top", "PLUS FORTES HAUSSES", VERT, True), 4.0),
@@ -162,7 +168,7 @@ def main(src, out):
 
 if __name__ == "__main__":
     if len(sys.argv) > 3 and sys.argv[3] == "--images":   # aperçu : images clés
-        c = json.load(open(sys.argv[1], encoding="utf-8"))
+        c = insecables(json.load(open(sys.argv[1], encoding="utf-8")))
         for nom, im in (("titre", scene_titre(c, 4, 5)), ("largeur", scene_largeur(c, 4, 4.5)), ("hausses", scene_top(c, 3.5, 4, "hausses_top", "PLUS FORTES HAUSSES", VERT, True)), ("lecture", scene_lecture(c, 5, 6)), ("cta", scene_cta(c, 3, 3.5))):
             im.convert("RGB").save(f"{sys.argv[2]}_{nom}.jpg", quality=88)
         print("ok")
