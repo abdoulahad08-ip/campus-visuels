@@ -2,7 +2,7 @@
 
 Mis à jour chaque lundi par le rapport hebdo. On n'invente aucun commentaire : une ligne n'apparaît qu'avec une preuve mesurée.
 
-Dernière mise à jour : 30 nov 2026 (semaine du 23 au 29 nov ; 3 commentaires sur 63 posts, textes non accessibles). **Le texte des commentaires n'est accessible ni via Buffer ni via Metricool** : les « preuves » sont des comptes de commentaires et de vues, pas les mots exacts. Pour avoir les mots, il faudrait que l'utilisateur copie les commentaires reçus (TikTok, LinkedIn, X, WhatsApp) dans ce fichier ou dans le rapport.
+Dernière mise à jour : 7 déc 2026 (semaine du 30 nov au 6 déc ; 1 commentaire sur 52 posts, texte non accessible). **Le texte des commentaires n'est accessible ni via Buffer ni via Metricool** : les « preuves » sont des comptes de commentaires et de vues, pas les mots exacts. Pour avoir les mots, il faudrait que l'utilisateur copie les commentaires reçus (TikTok, LinkedIn, X, WhatsApp) dans ce fichier ou dans le rapport.
 
 | Besoin (hypothèse tirée des sujets qui attirent) | Preuve (posts, dates, chiffres) | Fréquence | Réponse possible (post Campus Bourse) |
 |---|---|---|---|
@@ -15,3 +15,10 @@ Dernière mise à jour : 30 nov 2026 (semaine du 23 au 29 nov ; 3 commentaires s
 | Tenir son épargne dans la durée (ajouté le 30 nov) | « Épargne : ne pas y toucher, c'est ça la vraie discipline » 173 vues, 4,6 % (27 nov, top 3) ; « dépenses de cérémonies » 160 (23 nov) | 1 semaine (+ « salaire » les semaines précédentes) | Leçon de bâtisseur lun/ven : épargne de précaution avant la 1re action |
 
 Mise à jour du 30 nov sur les lignes existantes : arnaques — 1 commentaire (« 20 % par mois sur WhatsApp », 136 vues, 24 nov) ; vocabulaire anglais — « earnings / revenue » 141 vues, 3,8 % (25 nov), « since / for » 121 (28 nov) ; quoi regarder avant d'acheter — dividende-piège 135, audit Sonatel 131, « −30 % = bon marché ? » 122.
+
+Mise à jour du 7 déc (semaine du 30 nov au 6 déc ; 1 commentaire TikTok, 0 LinkedIn, 0 Facebook) :
+- **Savoir quoi faire de son épargne quand la BRVM bouge** (baisse OU hausse) : signal renforcé : « BRVM : 4 hausses d'affilée. Tu as touché à ton épargne cette semaine ? OUI / NON » 415 vues (4 déc, meilleur TikTok Campus Bourse) ; bilan mi-semaine LinkedIn (rebond +3,4 %) 44 impressions, meilleur LinkedIn (2 déc). 2 semaines de signal. Réponse : pilier mer/ven « tu as touché à ton épargne ? » + 18h démo liste de suivi.
+- **Comparer deux sociétés du même secteur** : « Huile de palme à la BRVM : 3 chiffres à lire avant le cours » 239 vues (1er déc). Réponse : duel du mardi titré par le secteur.
+- **Se protéger des arnaques Mobile Money** : « même code secret Wave / Orange Money ? » 137 vues, 19 s de visionnage moyen (record, 3 déc) ; arnaques aux IPO par WhatsApp 129 (1er déc). 5 semaines de signal.
+- **Que faire de son dividende** (nouveau) : seul commentaire de la semaine sur le débat « dividende reçu : A dépenser/épargner ou B réinvestir » (4 déc 18h, 117 vues) ; vrai/faux « 500 FCFA de dividende = 500 FCFA de plus ? » 141 vues, 11,8 s (3 déc). 1 semaine, 1 comm. Réponse : 18h concept « réinvestir son dividende » avec exemple fictif + démo calendrier des dividendes.
+- Vocabulaire anglais : signal en baisse (bull/bear market 119 vues, 0 réaction, 2 déc).
