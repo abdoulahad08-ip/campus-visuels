@@ -1,0 +1,69 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 7 décembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 7 décembre",
+   "title": "BRVM : +7,8 % en une semaine. *Ce que ça change* pour ton épargne.",
+   "body": "Tu as acheté cette semaine ? OUI / NON\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Fed : une hausse d'un *quart de point* attendue mercredi",
+   "body": "Dernière réunion de l'année, le 9 décembre · taux actuel : 3,75 % à 4 %"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite gagne *7,8 %* en une semaine",
+   "body": "488,53 points le 4 décembre, contre 453,34 le 27 novembre",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "LoftyInc boucle un fonds de plus de *60 M$*",
+   "body": "Fonds Alpha pour la tech africaine · bureaux à Lagos, Le Caire et Le Cap"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Woolworths : jusqu'à *14 millions* de fiches clients exposées",
+   "body": "Australie · annonce du 4 décembre · pas de données bancaires selon l'enseigne",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Six géants de l'IA nommeront des *auditeurs externes*",
+   "body": "Google, Meta, Nvidia, OpenAI, Anthropic, SpaceX · d'ici le 31 décembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "CEDEAO : près de *873 M$* d'arriérés de contributions",
+   "body": "Avant le sommet d'Abuja du 13 décembre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Plus le cours monte, plus tu *paies cher.*",
+   "body": "Avant d'acheter, compare le prix payé à ce que l'entreprise produit, pas seulement la tendance."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
