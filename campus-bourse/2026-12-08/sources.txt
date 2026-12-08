@@ -1,0 +1,4 @@
+Données sociétés : classeur v8 (Google Sheets 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8), onglet 'Données historiques' (TOTAL CI et VIVO, exercices 2021-2025 : RN, BNPA, dividende/action, ROE, taux de distribution, marge nette) et 'Portefeuille Titres' ligne 8 (cours TOTAL CI 2 850, VIVO 1 990).
+Cours de clôture TTLC 2 850 FCFA le 7/12/2026 confirmé sur brvm.org/fr/ttlc (Date Trading lundi 7 décembre 2026) ; SHEC : bandeau brvm.org 2 000 (-0,50 %), cohérent avec 1 990 au classeur.
+Calculs Python : PER 2850/144,33=19,75 ; 1990/95,71=20,79 ; rendement 140/2850=4,91 % ; 85,07/1990=4,27 % ; RN 11,14->9,08 = -18,5 % ; 2,36->6,03 = +155,5 %.
+Fonctionnalité : outil Comparer (comparateur face-à-face), programme.md / conversion.md.

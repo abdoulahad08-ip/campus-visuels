@@ -1,0 +1,59 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "foret",
+   "tag": "Le duel sectoriel",
+   "title": "Carburant à la BRVM : même PER, *bénéfices opposés*",
+   "body": "TotalEnergies Marketing CI et Vivo Energy CI, comptes 2025. Tu regardes quel chiffre en premier ?"
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Chiffre 1 · PER",
+   "title": "Cours du 7 déc. ÷ bénéfice par *action* 2025",
+   "big": "19,7 vs 20,8",
+   "body": "TotalEnergies vs Vivo Energy. Les deux cotent environ 20 années de bénéfice 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Chiffre 2 · ROE 2025",
+   "title": "Bénéfice ÷ capitaux *propres*",
+   "big": "25,1 % vs 22,2 %",
+   "body": "Deux rentabilités élevées, avec des marges nettes faibles : 1,5 % et 1,0 % du chiffre d'affaires."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Chiffre 3 · Rendement du dividende",
+   "title": "Dividende 2025 ÷ cours du *7 déc.*",
+   "big": "4,9 % vs 4,3 %",
+   "body": "140 FCFA contre 85 FCFA par action, avant impôt."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Chiffre 4 · Taux de distribution",
+   "title": "Part du bénéfice versée en *dividende*",
+   "big": "97 % vs 89 %",
+   "body": "TotalEnergies a versé plus que son bénéfice en 2023 et 2024 : 145 % puis 131 %."
+  },
+  {
+   "type": "resultat",
+   "theme": "foret",
+   "tag": "Chiffre 5 · Résultat net",
+   "title": "2021 à 2025 : deux *trajectoires*",
+   "big": "−18 % vs +155 %",
+   "body": "TotalEnergies : de 11,1 à 9,1 Md FCFA. Vivo Energy : de 2,4 à 6,0 Md FCFA."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Aucun gagnant : à toi de *comparer*",
+   "body": "Fais tes propres duels avec l'outil Comparer. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
