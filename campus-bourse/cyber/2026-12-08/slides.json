@@ -1,0 +1,53 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Solution cyber",
+   "title": "503 plaintes pour un *faux cadeau* de 37 000 FCFA",
+   "body": "Les fêtes arrivent, ce SMS aussi. Tu l'as déjà reçu ? OUI ou NON."
+  },
+  {
+   "type": "probleme",
+   "theme": "ivoire",
+   "tag": "Le scénario",
+   "title": "Un SMS, un lien, un *formulaire*",
+   "body": "On t'annonce un cadeau, parfois au nom de Wave. Le formulaire demande ton numéro et ton code secret."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Ton code saisi, ton compte est *ouvert*",
+   "body": "Les escrocs transfèrent ton solde. Côte d'Ivoire, septembre 2026 : plus de 231 millions FCFA de préjudice estimé."
+  },
+  {
+   "type": "probleme",
+   "theme": "or",
+   "tag": "Les signaux d'alerte",
+   "title": "3 signaux : tu *fermes* le message",
+   "body": "Un cadeau jamais demandé. Un lien à ouvrir. Un formulaire qui veut ton code secret."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "La solution : 3 réflexes",
+   "title": "Ton code ne se tape que dans *l'appli officielle*",
+   "body": "Ne clique pas. Vérifie l'offre dans l'appli ou au service client. Aucune appli hors Play Store ou App Store."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "C'est déjà arrivé ?",
+   "title": "Chaque minute *compte*",
+   "body": "Appelle le service client pour bloquer, change ton code, garde le SMS en preuve, porte plainte à la police."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Protège ton argent, puis fais-le *travailler.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
