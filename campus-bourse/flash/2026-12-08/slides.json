@@ -1,0 +1,71 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 8 décembre",
+  "title": "Les dernières 24h en *une minute*…",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 8 décembre",
+   "title": "BRVM : −0,55 % après une semaine de hausse. *Tu vends ?*",
+   "body": "OUI / NON en commentaire\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Wall Street : le Nasdaq recule de *1,49 %*",
+   "body": "Lundi 7 décembre · le S&P 500 cède 1,02 %",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite cède *0,55 %*",
+   "body": "485,85 points le 7 décembre, contre 488,53 le 4 décembre",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Startups africaines : *212,88 M$* levés en novembre",
+   "body": "47 startups · en recul de 34 % par rapport à octobre"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "LG Energy Solution *à l'arrêt* après une cyberattaque",
+   "body": "Corée du Sud · production suspendue dans toutes ses usines, annonce du 7 décembre",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Actions américaines : *23 h sur 24* en semaine",
+   "body": "Nasdaq et NYSE Arca ouvrent une séance de nuit depuis le 6 décembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Ukraine : pas de *pourparlers à trois* acceptés avant le Nouvel An",
+   "body": "Déclaration du Kremlin, lundi 7 décembre",
+   "theme": "ivoire"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Une séance ne fait pas *une tendance.*",
+   "body": "Ni à la hausse, ni à la baisse. Regarde le prix payé par rapport à ce que l'entreprise gagne."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
