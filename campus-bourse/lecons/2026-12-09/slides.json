@@ -1,0 +1,52 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Leçon d'anglais",
+   "title": "*By* ou *to*, pas le même prix.",
+   "body": "« Rose by 2,000 » ou « rose to 2,000 » ? Une préposition change tout. 3 règles. Glisse."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "Règle n°1",
+   "title": "*By* = l'écart",
+   "body": "The share price fell by 5%.\n→ Le cours a baissé de 5 %.\nProfit rose by 2 billion.\n→ Le bénéfice a augmenté de 2 milliards."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "Règle n°2",
+   "title": "*To* = le nouveau niveau",
+   "body": "The share rose to 2,000 francs.\n→ L'action est montée à 2 000 FCFA.\nProfit rose from 10 to 12 billion.\n→ Le bénéfice est passé de 10 à 12 milliards."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Erreur fréquente",
+   "title": "« Fell *of* 5% » : le piège du français",
+   "body": "Après un verbe : by. Après un nom : of.\nFaux : It fell of 5%.\nJuste : It fell by 5%.\nJuste : a fall of 5%."
+  },
+  {
+   "type": "promesse",
+   "tag": "Exercice",
+   "title": "À toi : *by, to, from* ou *of* ?",
+   "body": "1. The index fell ___ 2%.\n2. The dividend rose ___ 500 ___ 550 francs.\n3. Sales saw a rise ___ 8%."
+  },
+  {
+   "type": "resultat",
+   "tag": "Correction",
+   "title": "Alors, *trois* sur trois ?",
+   "big": "by · from…to · of",
+   "body": "Verbe + by : l'écart. Verbe + to : le niveau. Nom + of : le chiffre."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Apprendre, une leçon à la *fois.*",
+   "big": "campusbourse.com",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours."
+  }
+ ]
+}
