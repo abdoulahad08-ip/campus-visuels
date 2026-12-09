@@ -46,6 +46,12 @@ La viralité vient de l'accroche, de la clarté et de l'envie de partager, jamai
      de façon générale (« sur Campus Bourse, chaque société reçoit un statut… »), mais JAMAIS attribué à une société nommée dans un post.
      De même le prix sécurisé : on explique la notion, jamais le chiffre d'une société nommée.
    - Les bilans de séance, La une et le Flash gardent leur gabarit, mais avec ces règles de style.
+10. LIENS PROFONDS (9 déc 2026, objectif : faire cliquer — voir campus-bourse/objectifs.md) : sur Facebook (et dans le premier commentaire
+   LinkedIn), le lien du CTA pointe vers la page du site qui correspond au sujet, pas seulement vers l'accueil. Pages réelles vérifiées
+   dans les statistiques du site : /titres/<societe> (ex. https://campusbourse.com/titres/sonatel ; pour une autre société, reprendre le slug exact
+   d'une page déjà vue sur le site ou vérifiée avec WebFetch), /dividendes, /marche, /analyse-technique, /top-brvm, /decider, /tableau-de-bord. Formulation : une action précise
+   (« Ouvre la fiche Sonatel et regarde son taux de distribution sur 5 ans : https://campusbourse.com/titres/sonatel »).
+   Si la page demande une connexion, l'écrire (« crée ton compte gratuit, puis… »). URL invérifiable = https://campusbourse.com.
 9. À faire à la main par l'utilisateur (le rappeler dans les rapports si utile) : répondre aux commentaires dans la 1re heure, épingler
    le meilleur commentaire, ajouter un son tendance sur TikTok si souhaité.
 
