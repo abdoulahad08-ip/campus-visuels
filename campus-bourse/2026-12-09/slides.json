@@ -1,0 +1,12 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type": "curiosite", "theme": "foret", "tag": "Le filtre anti-piège", "title": "4 sociétés ont versé *plus que leur bénéfice* en 2025", "body": "Dividende par action supérieur au bénéfice par action. Tu vérifies ce ratio avant d'acheter ?"},
+  {"type": "resultat", "theme": "or", "tag": "Le ratio à connaître", "title": "Taux de distribution = dividende ÷ *bénéfice*", "big": "> 100 %", "body": "Au-delà de 100 %, la société verse plus qu'elle n'a gagné sur l'exercice."},
+  {"type": "resultat", "theme": "ivoire", "tag": "Cas 1 · Servair Abidjan CI", "title": "Bénéfice par action 2025 : 123,78 F. Dividende : *201,52 F*", "big": "163 %", "body": "Déjà 168 % en 2023. Résultat net 2025 en recul de 10,5 % sur un an."},
+  {"type": "resultat", "theme": "or", "tag": "Cas 2 · BOA Bénin", "title": "Bénéfice par action 2025 : 495,73 F. Dividende : *585 F*", "big": "118 %", "body": "Le taux de distribution monte : 67 % en 2023, 97 % en 2024, 118 % en 2025."},
+  {"type": "resultat", "theme": "ivoire", "tag": "Cas 3 · CFAO Motors CI", "title": "Bénéfice par action 2025 : 46,40 F. Dividende : *55,44 F*", "big": "119 %", "body": "Ici, le résultat net a progressé de 79 % sur un an. Un même ratio, des histoires différentes."},
+  {"type": "probleme", "tag": "La leçon", "title": "Un dividende au-delà du bénéfice se paie sur les *réserves*", "body": "Possible une année. Sur la durée, le dividende dépend du bénéfice. Regarde la tendance sur 5 ans."},
+  {"type": "cta", "tag": "Campus Bourse", "title": "Avant un gros rendement, vérifie *le taux de distribution*", "body": "Taux de distribution et score de Piotroski sur chaque fiche. Essai gratuit 7 jours.", "big": "campusbourse.com"}
+ ]
+}
