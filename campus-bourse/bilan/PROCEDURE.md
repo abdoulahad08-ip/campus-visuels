@@ -91,11 +91,5 @@ Exemple de référence : campus-bourse/bilan/exemple-2026-12-02/ (chiffres d'exe
   « La leçon : … » ; 1 question à réponse en un mot ; « 👉 Commence gratuitement sur https://campusbourse.com » ; les 2 lignes de mention finale du bilan ; les 6 hashtags.
 - Limite de 10 posts programmés : attends l'heure puis « shareNow ». journal.csv : theme « EDU-bilan-video », 2 lignes (TikTok, Facebook Reel).
 
-## 6. « Chiffre clé » du lendemain matin (créneau 1 de la grille, 07h45) — à partir du bilan du 10 déc 2026
-Après avoir programmé le bilan, programme pour le PROCHAIN JOUR OUVRABLE à 07h45 (vendredi → lundi) un post COURT Facebook + LinkedIn :
-- 300 à 500 caractères : 1 chiffre clé de la séance en accroche (ex. « 485,62 points : le BRVM Composite a gagné 1,08 % hier. »),
-  1 phrase de lecture (le fait marquant), 1 question courte, « Le bilan complet : https://campusbourse.com » ; puis les 2 lignes de mention finale
-  (« Campus Bourse | La référence de l'analyse fondamentale à la BRVM » / « Pas un conseil en investissement. ») et 3 hashtags (#BRVM #Bourse #CampusBourse).
-  Facebook tutoiement, LinkedIn vouvoiement. Image = le même bilan.png. Date de séance toujours écrite (« jeudi 3 décembre »), jamais « aujourd'hui ».
-- Pas de chiffre clé les jours où la semaine type occupe 07h45 (jusqu'au 10 déc inclus). Limite Buffer atteinte : ne programme pas, signale-le.
-- journal.csv : theme « EDU-chiffre-cle ».
+## 6. « Chiffre clé » du lendemain 07h45 — SUPPRIMÉ le 9 déc 2026 (décision de l'utilisateur)
+Remplacé par « La une du jour » à 09h00 (campus-bourse/une/PROCEDURE.md, autre tâche). Ne programme plus rien à 07h45.

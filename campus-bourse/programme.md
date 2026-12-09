@@ -56,6 +56,10 @@ accents or) ; les autres jours en thème sombre habituel.
 Chaque jeudi 10h30, Facebook + LinkedIn : fiche société (procédure campus-bourse/fiches/PROCEDURE.md, tâche dédiée du mercredi soir).
 Le jeudi, la tâche pilier ne publie PAS sur Facebook à 10h30 (TikTok 10h seulement).
 
+## LA UNE DU JOUR À 09H00 (9 déc 2026, validée par l'utilisateur — PRIORITAIRE sur la grille ci-dessous pour 07h45)
+Jours ouvrables, 09h00 : TikTok + Facebook + LinkedIn, procédure campus-bourse/une/PROCEDURE.md (10 plus fortes variations de la
+dernière séance, constats chiffrés, JAMAIS de prévision). Le « chiffre clé » de 07h45 est supprimé : après le 10 déc, 07h45 reste vide.
+
 ## GRILLE HORAIRE FACEBOOK + LINKEDIN (4 déc 2026, choix de l'utilisateur — PRIORITAIRE sur toute heure FB/LinkedIn indiquée ailleurs)
 Heure de Dakar / Abidjan (GMT). TikTok garde ses horaires (10h, 12h, 16h, 18h).
 | Créneau | Heure | Format idéal | Qui publie |

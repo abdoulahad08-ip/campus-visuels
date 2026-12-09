@@ -1,0 +1,39 @@
+# La une du jour — Campus Bourse (jours ouvrables, 09h00 Dakar : TikTok + Facebook + LinkedIn)
+Validée par l'utilisateur le 9 déc 2026. Remplace le « chiffre clé » de 07h45. Exemple validé : campus-bourse/une/exemple-2026-12-08/.
+Principe : les 10 titres qui ont le plus bougé à la DERNIÈRE séance, en CONSTATS chiffrés. JAMAIS de prévision, de projection,
+d'objectif de cours, de « va monter / baisser », de signal, de statut ou de score. Toutes les règles de campus-bourse/programme.md
+(VIRALITÉ, MENTION FINALE, AUCUNE SOURCE CITÉE, Interdits) s'appliquent.
+
+## 1. Données (vérifiées)
+- Dernière séance = dernier jour ouvrable avant aujourd'hui avec des cours (lundi → séance du vendredi ; jour férié : la précédente).
+- Séries : classeur v8, onglet 'Analyse Technique' (ligne 5 = en-têtes ; une ligne par jour calendaire ; ignorer les lignes vides
+  = week-ends/fériés et les lignes identiques à la précédente sur TOUS les titres). Associer les colonnes par NOM d'en-tête.
+  Fenêtre « 1 mois » = les 19 dernières séances (20 cours). Si moins de 15 séances pour un titre : l'écarter.
+- Contrôle bloquant de la dernière séance : comparer les clôtures du classeur avec campus-bourse/bilan/<date>/donnees.json
+  (cours vérifiés sur brvm.org par la tâche bilan) ; à défaut, avec brvm.org (cours-actions/officiel, page de la date). Écart > 0,5 % :
+  prendre le cours officiel et le signaler. Rien de vérifiable : ne rien publier et le signaler.
+- Calculs en Python : var séance = clôture ÷ clôture précédente − 1 ; v1m = dernière ÷ première de la fenêtre − 1 ; haut/bas = max/min
+  de la fenêtre ; vol = moyenne des |variations quotidiennes| de la fenêtre (< 1,5 % calme ; 1,5–2,5 % normale ; > 2,5 % agitée).
+- Sélection : les 10 plus fortes variations ABSOLUES de la séance (règle fixe). Égalité : la plus grosse capitalisation d'abord.
+- Noms affichés : nom usuel (Bernabé CI, Oragroup, BIIC Bénin, BICI CI, Nestlé CI, Sonatel, Orange CI…), jamais le symbole seul.
+
+## 2. Visuel
+campus-bourse/une/AAAA-MM-JJ/une.json (schéma : docstring de outils/une_du_jour.py ; date_txt = « Séance du <jour> <J> <mois> <AAAA> »)
+→ `python3 -I outils/une_du_jour.py <une.json> <dossier>` → une_fb.png + une_tt.jpg. Vérifier avec Read : rien ne déborde.
+
+## 3. Textes (règles VIRALITÉ)
+- Accroche = UN constat vérifié et surprenant tiré du tableau (ex. validé : « AGL : +6,17 % mardi… mais −10,9 % sur un mois. »).
+- facebook.txt (tutoiement, 500–900 caractères) : accroche · « La une du jour : les 10 titres qui ont le plus bougé à la séance du … » ·
+  1 constat d'ensemble chiffré (ex. « 8 sur 10 restent en baisse sur un mois ») · « Ce sont des constats sur les cours, pas des
+  prévisions. Pour juger une société, il faut aussi ses comptes : la fiche de chaque société cotée est sur Campus Bourse. » · 1 question
+  · « Essaie Campus Bourse gratuitement pendant 7 jours : https://campusbourse.com » · mention finale (2 lignes) · 5 hashtags.
+- linkedin.txt : même contenu au vouvoiement, mention finale, puis le contenu de campus-bourse/signature.txt.
+- tiktok.txt : accroche + « Les 10 qui ont le plus bougé 👉 » + question + « Pas un conseil en investissement. » + 5–6 hashtags
+  (#BRVM #Bourse #InvestirEnAfrique #EducationFinanciere #CampusBourse #fyp). metadata.tiktok.title = l'accroche (sans emoji).
+
+## 4. Publication (Buffer, 09h00)
+git add/commit/push ; URL raw (?v=1) = 200. create_post (schedulingType « automatic », mode « customScheduled »,
+dueAt « AAAA-MM-JJT09:00:00+00:00 », ou « shareNow » si 09h00 est passé, jamais après 10h00 sans le signaler) :
+TikTok 6b022cf8ece6dfde5f4d8545 (image une_tt.jpg) · Facebook 6b0708a98541f09ecb9f4370 (metadata {"facebook":{"type":"post"}}, image une_fb.png)
+· LinkedIn 6b022cbaece6dfde5f4d7f8b (image une_fb.png). Anti-doublon par list_posts du jour (texte commençant pareil).
+Limite de 10 posts programmés : attendre 09h00 puis « shareNow ». journal.csv : theme « UNE-du-jour », ids Buffer séparés par « | ».
