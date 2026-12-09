@@ -1,0 +1,33 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Avant / Après",
+   "title": "Toute la cote. *Par où commencer* ?",
+   "body": "Le même investisseur, avant et après Campus Bourse."
+  },
+  {
+   "type": "probleme",
+   "tag": "Avant",
+   "title": "Choisir au *hasard*",
+   "body": "Le nom qu'on entend partout.\nLa rumeur du groupe WhatsApp.\nLes rapports annuels ouverts un par un, les calculs à la main."
+  },
+  {
+   "capture": "campus-bourse/captures/rendus/11_top_brvm/11_top_brvm_tt.jpg (copiée en tt_03.jpg / fb_03.png après génération)"
+  },
+  {
+   "type": "promesse",
+   "tag": "Après",
+   "title": "Tu sais *où regarder*",
+   "body": "Avec le Top BRVM, tu filtres par secteur, tu tries selon un critère, puis tu ouvres la fiche des sociétés qui t'intéressent.\nLa décision reste la tienne."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Commence *gratuitement*",
+   "body": "Essai gratuit 7 jours",
+   "big": "campusbourse.com"
+  }
+ ]
+}
