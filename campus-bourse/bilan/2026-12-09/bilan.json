@@ -1,0 +1,95 @@
+{
+ "date_txt": "Mercredi 9 décembre 2026",
+ "titre": "Trois titres font la séance",
+ "indice": {
+  "niveau": 486.28,
+  "var_pct": 0.01,
+  "var_pts": 0.07,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28
+  ]
+ },
+ "hausses": 17,
+ "stables": 18,
+ "baisses": 13,
+ "capitaux": "3,81 Md FCFA",
+ "hausses_top": [
+  {
+   "sym": "NTLC",
+   "nom": "Nestlé CI",
+   "var": 5.79,
+   "detail": "Clôture 12 700 F · 266 titres échangés"
+  },
+  {
+   "sym": "CABC",
+   "nom": "Sicable CI",
+   "var": 4.17,
+   "detail": "Clôture 2 500 F"
+  },
+  {
+   "sym": "BOABF",
+   "nom": "BOA Burkina Faso",
+   "var": 3.82,
+   "detail": "Clôture 7 890 F"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "CFAC",
+   "nom": "CFAO Motors CI",
+   "var": -7.0,
+   "detail": "Clôture 1 195 F"
+  },
+  {
+   "sym": "BBGC",
+   "nom": "Bridge Bank CI",
+   "var": -3.73,
+   "detail": "Clôture 7 750 F"
+  },
+  {
+   "sym": "CBIBF",
+   "nom": "Coris Bank BF",
+   "var": -3.33,
+   "detail": "Clôture 29 000 F · 1,08 Md F échangés"
+  }
+ ],
+ "focus": {
+  "titre": "LES POIDS LOURDS DE LA COTE",
+  "note": "variation du jour",
+  "unite": " %",
+  "lignes": [
+   {
+    "sym": "SNTS",
+    "nom": "Sonatel",
+    "val": -0.13
+   },
+   {
+    "sym": "ORAC",
+    "nom": "Orange CI",
+    "val": 2.04
+   },
+   {
+    "sym": "SGBC",
+    "nom": "SGBCI",
+    "val": 0.0
+   },
+   {
+    "sym": "ECOC",
+    "nom": "Ecobank CI",
+    "val": 0.0
+   }
+  ]
+ },
+ "lecture": "3 titres font plus des 3/4 des 3,81 Md FCFA échangés ; 2 d'entre eux finissent stables. Gros volume ne veut pas dire forte variation.",
+ "solution": "Sur Campus Bourse, l'analyse technique t'aide à lire volume et volatilité.",
+ "accroche_video": "3 titres = plus des 3/4 des échanges du jour"
+}
