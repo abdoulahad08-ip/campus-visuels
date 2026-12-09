@@ -1,11 +1,59 @@
-{"symbole":"SDSC","secteur":"Industriels · Transport","nom":"AGL Côte d'Ivoire",
-"description":"Activités portuaires, maritimes, logistiques et ferroviaires en Côte d'Ivoire. Détenue à 74,8 % par Africa Global Logistics. Flottant : 25 %. Cotée depuis 1998.",
-"date_cours":"04/12/2026","cours":2450,"nb_actions":54435300,
-"annees":[2021,2022,2023,2024,2025],
-"ca":[88.720,87.000,82.620,85.640,92.004],
-"rn":[13.940,10.040,17.140,21.070,0.785],
-"bnpa":[256.13,184.51,314.84,387.05,14.42],
-"dividende":[130.00,82.80,92.00,92.00,92.00],
-"roe":[29.86,20.23,27.76,27.33,1.07],
-"capitaux_propres":[46.680,49.630,61.740,77.100,73.550],
-"lecture":"Le chiffre d'affaires tient, mais le résultat net 2025 s'effondre : il dépend largement des dividendes reçus des filiales. Le dividende de 92 F dépasse le bénéfice par action (14 F). Un PER calculé sur une année atypique se lit toujours avec les exercices précédents."}
+{
+"symbole": "SDSC",
+"secteur": "Industriels · Transport",
+"nom": "AGL Côte d'Ivoire",
+"description": "Activités portuaires, maritimes, logistiques et ferroviaires en Côte d'Ivoire. Détenue à 74,8 % par Africa Global Logistics. Flottant : 25 %. Cotée depuis 1998.",
+"date_cours": "09/12/2026",
+"cours": 2440,
+"nb_actions": 54435300,
+"annees": [
+2021,
+2022,
+2023,
+2024,
+2025
+],
+"ca": [
+88.72,
+87.0,
+82.62,
+85.64,
+92.004
+],
+"rn": [
+13.94,
+10.04,
+17.14,
+21.07,
+0.785
+],
+"bnpa": [
+256.13,
+184.51,
+314.84,
+387.05,
+14.42
+],
+"dividende": [
+130.0,
+82.8,
+92.0,
+92.0,
+92.0
+],
+"roe": [
+29.86,
+20.23,
+27.76,
+27.33,
+1.07
+],
+"capitaux_propres": [
+46.68,
+49.63,
+61.74,
+77.1,
+73.55
+],
+"lecture": "Le chiffre d'affaires tient, mais le résultat net 2025 s'effondre. Le dividende de 92 F dépasse le bénéfice par action (14 F). Un PER calculé sur une année atypique se lit toujours avec les exercices précédents."
+}
