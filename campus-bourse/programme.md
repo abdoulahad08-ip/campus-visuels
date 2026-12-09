@@ -30,7 +30,23 @@ La viralité vient de l'accroche, de la clarté et de l'envie de partager, jamai
 5. SÉRIES reconnaissables (Bilan BRVM du jour, Fiche société du jeudi, Duel du mardi…) : même nom, même format, chaque jour.
 6. Interdits viraux : « devenir riche », « gagner X % », « ne ratez pas », urgence artificielle, faux suspense, émojis en excès (2 max),
    mention de concurrents, chiffre non vérifié. Toutes les règles plus bas restent bloquantes.
-7. À faire à la main par l'utilisateur (le rappeler dans les rapports si utile) : répondre aux commentaires dans la 1re heure, épingler
+8. STYLE « ZÉRO LITTÉRATURE » (9 déc 2026, exigence de l'utilisateur — s'applique à TOUS les posts) : des posts de valeur, rares, utiles,
+   qui donnent envie de revenir. Le lecteur apprend quelque chose d'applicable en 30 secondes.
+   - Jamais d'introduction creuse (« Dans le monde de la finance… », « Il est important de savoir… », « Aujourd'hui, parlons de… »).
+     La 1re ligne est un chiffre réel de la BRVM, une erreur fréquente ou un paradoxe qui casse une idée reçue.
+   - Phrases de 10 à 18 mots. Un paragraphe = une idée ou un chiffre. Pas d'adjectifs vides (« incroyable », « essentiel », « crucial »).
+   - Structure : 1) ACCROCHE (1–2 lignes, chiffre ou paradoxe) · 2) LE MÉCANISME / LA PREUVE en 3 points numérotés ou à puces, avec
+     un exemple chiffré RÉEL de la cote (PER, ROE, taux de distribution, liquidité, marge nette, dette…) · 3) LA RÈGLE ACTIONNABLE en
+     1 phrase (ce qu'il faut vérifier avant le prochain ordre en SGI) · 4) CTA en 2 lignes max vers la fonctionnalité PRÉCISE de
+     campusbourse.com qui fait ce calcul + essai gratuit 7 jours · 5) mention finale obligatoire (inchangée, voir plus bas).
+   - Facebook et LinkedIn : 150 à 220 mots (hors mention, signature et hashtags). Facebook garde le lien dans le texte (forfait Buffer
+     gratuit : pas de premier commentaire automatique) ; LinkedIn : le lien va dans le premier commentaire posté à la main.
+   - TikTok : la 1re diapo porte une accroche de 6 mots maximum, lisible en 1 seconde ; la légende reste courte.
+   - Le vocabulaire des statuts Campus Bourse (Achetable, En attente du prix, À surveiller, Hors critères, Non évaluable) peut être EXPLIQUÉ
+     de façon générale (« sur Campus Bourse, chaque société reçoit un statut… »), mais JAMAIS attribué à une société nommée dans un post.
+     De même le prix sécurisé : on explique la notion, jamais le chiffre d'une société nommée.
+   - Les bilans de séance, La une et le Flash gardent leur gabarit, mais avec ces règles de style.
+9. À faire à la main par l'utilisateur (le rappeler dans les rapports si utile) : répondre aux commentaires dans la 1re heure, épingler
    le meilleur commentaire, ajouter un son tendance sur TikTok si souhaité.
 
 ## 6 FORMATS À FORTE VALEUR (7 déc 2026, stratégie de l'utilisateur — PRIORITAIRE sur le tableau « Les 7 piliers »)
@@ -43,6 +59,21 @@ pour transformer l'audience en abonnés. Répartition dans la semaine (pilier de
 | Jeudi | FICHE VÉRITÉ VALEUR | La fiche société (campus-bourse/fiches/PROCEDURE.md) : 5 ans de CA, résultat net, dividende. Le prix sécurisé, la valeur intrinsèque, le calcul détaillé (DCF, Graham, DDM) et la fourchette d'entrée NE SONT JAMAIS publiés : seulement le teaser « Le prix sécurisé et la fourchette d'entrée de <Société> sont calculés sur campusbourse.com (Premium). » |
 | Vendredi | TOP DIVIDENDES ; le 1er vendredi du mois : BAROMÈTRE MENSUEL DES DÉCOTES | Baromètre = chiffres AGRÉGÉS uniquement (ex. « 3 titres sur 42 cotent sous leur valeur centrale », répartition par secteur, évolution vs le mois précédent), JAMAIS de liste nominative de titres décotés ou surévalués. Pont : « La Master Liste complète et les seuils d'achat sécurisés sont sur campusbourse.com. » |
 | Samedi | ERREUR QUI COÛTE CHER ; un samedi sur deux : SIMULATION LONG TERME | Simulation 5–10 ans avec deux sociétés FICTIVES annoncées comme telles (« Société A » qui réinvestit à ROE élevé vs « Société B » qui distribue tout sans croître), calculée en Python, hypothèses affichées, « exemple pédagogique, pas une promesse ». Jamais de projection pour une société cotée nommée. Pont : « Les projections 5 et 10 ans par société sont dans l'onglet Décider de campusbourse.com. » |
+BANQUE DE SUJETS À FORTE VALEUR (9 déc 2026, validée par l'utilisateur ; piocher en priorité, ne jamais répéter un sujet de moins de 4 semaines) :
+- Lundi (mécanique) : la liquidité d'un titre, en « jours pour sortir » d'une position (fonction réelle du site) · PER normalisé vs PER d'une
+  seule année : le faux signal après une année exceptionnelle ou catastrophique (chiffres réels du classeur) · fiscalité IRVM par pays (taux
+  vérifiés sur texte officiel) · la division du nominal (ex. Sonatel) : pourquoi le cours « s'effondre » sans perte de valeur · les frais
+  d'un ordre en SGI (barèmes publiés seulement) · cours ajusté vs cours brut.
+- Mercredi (anti-piège) : dividende supérieur au bénéfice (fait le 9 déc) · bénéfice en chute avec dividende maintenu · rendement gonflé par
+  une baisse du cours · trésorerie nette vs dette financière.
+- Vendredi (en alternance avec le top dividendes) : la checklist en 4 filtres avant chaque ordre en SGI (qualité, solvabilité, avantage
+  concurrentiel, prix) expliquée de façon générale.
+- Samedi : construire un portefeuille diversifié sans surexposition à un secteur (chiffres de répartition de la cote, sans conseil) ·
+  lire un bilan simplifié en 3 lignes · « les 3 enseignements de la semaine sur la BRVM » (récap chiffré des séances, sans nom de valeur
+  « à surveiller »).
+Exclus de ce plan (contraires aux règles) : prix sécurisé ou score sur 100 d'une société nommée, baromètre nominatif des décotes,
+« valeurs à surveiller », numéro WhatsApp dans les posts, chiffres de rapidité non vérifiés.
+
 Pourquoi ces adaptations : publier un prix sécurisé, une valeur intrinsèque, un score ou un classement de « décotes » pour une société NOMMÉE revient à donner un signal d'achat ; on garde ces chiffres comme valeur réservée aux abonnés (curiosité → inscription), ce qui sert aussi la conversion.
 
 ## THÈME CLAIR « DE TEMPS EN TEMPS » (7 déc 2026, demande de l'utilisateur)
