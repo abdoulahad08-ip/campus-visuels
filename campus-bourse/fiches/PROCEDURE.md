@@ -1,9 +1,9 @@
-# Fiche société hebdomadaire — Campus Bourse (jeudi 10h30, Facebook + LinkedIn)
+# Fiche société hebdomadaire — Campus Bourse (jeudi 16h00, Facebook + LinkedIn)
 
 > **VIRALITÉ (7 déc 2026, demande de l'utilisateur) : applique dans CHAQUE post la section « VIRALITÉ — RÈGLES POUR TOUTES LES PLATEFORMES » en tête de campus-bourse/programme.md** (accroche ≤ 12 mots avec un fait vérifié qui surprend, une seule idée, fin = question à réponse en un mot ou appel au partage / à l'enregistrement, titre TikTok = l'accroche). Dans les gabarits imposés par ta tâche, c'est l'accroche, la 1re diapo et la question qui portent ces règles. L'exactitude et les interdits restent prioritaires.
 
 Décidé le 7 déc 2026 : une fiche par semaine pour les 50 sociétés du classeur, dans l'ordre de campus-bourse/fiches/ordre.csv
-(AGL le 10 déc 2026, puis une par jeudi). Le jeudi, la fiche REMPLACE le pilier Facebook de 10h30 (la tâche pilier ne fait que TikTok ce jour-là).
+(AGL le 10 déc 2026, puis une par jeudi). Le jeudi, la fiche REMPLACE le pilier Facebook + LinkedIn de 16h00 (grille du 9 déc) (la tâche pilier ne fait que TikTok ce jour-là).
 Style : THÈME CLAIR (fond ivoire, cartes blanches, texte vert forêt, accents or) — outil outils/fiche_societe.py. Exemple validé : fiches/SDSC/.
 
 ## 1. Données (classeur v8 UNIQUEMENT, spreadsheetId 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8)
@@ -27,5 +27,5 @@ Style : THÈME CLAIR (fond ivoire, cartes blanches, texte vert forêt, accents o
 - Visuel : `python3 -I outils/fiche_societe.py fiches/<SYMBOLE>/fiche.json fiches/<SYMBOLE>/fiche_fb.png` ; vérifier avec Read (rien ne déborde).
 
 ## 3. Publication
-- Programmation le jeudi 10h30 (dueAt AAAA-MM-JJT10:30:00+00:00) : Facebook (image, type post) et LinkedIn (image). Anti-doublon list_posts.
+- Programmation le jeudi 16h00 (dueAt AAAA-MM-JJT16:00:00+00:00, grille du 9 déc) : Facebook (image, type post) et LinkedIn (image). Anti-doublon list_posts.
 - Mettre à jour ordre.csv (statut « programmee » + ids Buffer) et journal.csv (theme « EDU-fiche-societe »).

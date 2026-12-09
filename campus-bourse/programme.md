@@ -56,6 +56,32 @@ accents or) ; les autres jours en thème sombre habituel.
 Chaque jeudi 10h30, Facebook + LinkedIn : fiche société (procédure campus-bourse/fiches/PROCEDURE.md, tâche dédiée du mercredi soir).
 Le jeudi, la tâche pilier ne publie PAS sur Facebook à 10h30 (TikTok 10h seulement).
 
+## GRILLE DU 9 DÉC 2026 (choix de l'utilisateur — PRIORITAIRE sur toute autre heure, y compris « GRILLE HORAIRE » plus bas)
+| Heure (Dakar) | Contenu | Réseaux |
+| 09h00 | La une du jour (campus-bourse/une/PROCEDURE.md) — jours ouvrables | TikTok, Facebook, LinkedIn |
+| 09h30 | Version TikTok du post du jour (format du jour, « 6 FORMATS ») | TikTok |
+| 13h00 | Flash infos | TikTok, Facebook (PLUS LinkedIn) |
+| 16h00 | Post du jour (« 6 FORMATS ») ; le jeudi : fiche société | Facebook, LinkedIn (lun–ven) ; Facebook le samedi |
+| 16h00 | Leçon bâtisseur / anglais / cyber (inchangée) | TikTok |
+| 17h30 | Bilan de séance (image) + vidéo ; Reel Facebook 17h35 — jours ouvrables | Facebook, LinkedIn, TikTok |
+| 20h00 | CAMPUS BOURSE : avantages, solutions offertes, incitation à s'abonner et à rester (section « 20H00 » ci-dessous) | Facebook, TikTok |
+LinkedIn : 3 posts maximum par jour (09h00, 16h00, 17h30). Semaine type : se termine le 10 déc (son dernier 20h15 remplace le 20h00 ce jour-là).
+
+## 20H00 — AVANTAGES, SOLUTIONS, FIDÉLISATION (9 déc 2026, demande de l'utilisateur)
+Objectif : convertir l'audience du jour en essais gratuits et en abonnés Premium, et donner aux abonnés des raisons de rester.
+Rotation (ne jamais répéter la même fonctionnalité 2 soirs de suite ; varier l'angle) :
+- lundi : UN PROBLÈME → LA SOLUTION Campus Bourse (ex. « Tu passes des heures sur les rapports annuels ? Les fiches société les résument. »)
+- mardi : UNE FONCTIONNALITÉ EN DÉMO (capture réelle de campus-bourse/captures/rendus ou modele/, jamais d'interface inventée)
+- mercredi : AVANT / APRÈS (sans Campus Bourse : rumeurs, calculs à la main ; avec : chiffres sur 5 exercices, comparateur…)
+- jeudi : « CE QUE TU OBTIENS » (gratuit vs Premium : uniquement ce qui existe vraiment, prix officiel 5 000 FCFA/mois ou 50 000 FCFA/an)
+- vendredi : FIDÉLISATION (pour les abonnés : une fonctionnalité qu'ils n'utilisent peut-être pas encore, comment en tirer plus, rappel de rester informé chaque jour avec La une et le bilan)
+- samedi : LA MÉTHODE (Comprendre · Analyser · Décider : comment Campus Bourse accompagne chaque étape)
+- dimanche : RÉCAP DE LA SEMAINE (ce que Campus Bourse a publié cette semaine + invitation à l'essai gratuit 7 jours)
+Règles : uniquement les fonctionnalités de « Fonctionnalités réelles » et de conversion.md (banque des fonctionnalités) ; jamais de témoignage,
+nombre d'utilisateurs, résultat ou performance inventés ; jamais de fausse urgence ni de promotion non décidée par l'utilisateur ; jamais de
+statut, score ou prix sécurisé d'une société nommée. CTA : « Essai gratuit de 7 jours » + https://campusbourse.com (Facebook) / « lien en bio » (TikTok).
+Mention finale obligatoire. Règles VIRALITÉ.
+
 ## LA UNE DU JOUR À 09H00 (9 déc 2026, validée par l'utilisateur — PRIORITAIRE sur la grille ci-dessous pour 07h45)
 Jours ouvrables, 09h00 : TikTok + Facebook + LinkedIn, procédure campus-bourse/une/PROCEDURE.md (10 plus fortes variations de la
 dernière séance, constats chiffrés, JAMAIS de prévision). Le « chiffre clé » de 07h45 est supprimé : après le 10 déc, 07h45 reste vide.
