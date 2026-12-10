@@ -112,7 +112,15 @@ Si un Reel échoue au rendu : publier à sa place l'image correspondante (une_fb
 | 16h00 | Leçon bâtisseur / anglais / cyber (inchangée) | TikTok |
 | 17h30 | Bilan de séance (image) + vidéo ; Reel Facebook 17h35 — jours ouvrables | Facebook, LinkedIn, TikTok |
 | 20h00 | CAMPUS BOURSE : avantages, solutions offertes, incitation à s'abonner et à rester (section « 20H00 » ci-dessous) | Facebook, TikTok |
-LinkedIn : 3 posts maximum par jour (09h00, 16h00, 17h30). Semaine type : se termine le 10 déc (son dernier 20h15 remplace le 20h00 ce jour-là).
+LinkedIn : 3 posts maximum par jour (09h00, 16h00, 17h30).
+Ajouts du 10 déc 2026 (validés) : le DIMANCHE, le Flash de 13h devient « Récap actualités de la semaine » (les 5 à 7 faits marquants
+de la semaine, BRVM d'abord) ; le VENDREDI, le bilan de 17h30 ajoute le bilan de la semaine (Composite du lundi au vendredi).
+TikTok 16h recentré sur la bourse : lundi/vendredi MÉCANIQUE & MENTALITÉ D'INVESTISSEUR, mercredi/samedi ANGLAIS FINANCIER sur un vrai
+rapport BRVM, mardi/jeudi/dimanche ANTI-ARNAQUES BOURSIÈRES (faux « signaux BRVM », faux courtiers, sécurité des dépôts en SGI).
+BOUCLE WHATSAPP : le jeudi (fiche société) et le vendredi (top dividendes / baromètre), la tâche concernée envoie à l'utilisateur, en
+plus, un texte WhatsApp court (≤ 400 caractères, une question simple qui donne envie de transférer, lien campusbourse.com) à publier
+À LA MAIN sur son statut / canal avec le visuel du jour. Le numéro de téléphone reste INTERDIT dans tout post automatique et sur les
+visuels publiés par Buffer. Semaine type : se termine le 10 déc (son dernier 20h15 remplace le 20h00 ce jour-là).
 
 ## 20H00 — AVANTAGES, SOLUTIONS, FIDÉLISATION (9 déc 2026, demande de l'utilisateur)
 Objectif : convertir l'audience du jour en essais gratuits et en abonnés Premium, et donner aux abonnés des raisons de rester.

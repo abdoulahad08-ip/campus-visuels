@@ -29,3 +29,8 @@ Style : THÈME CLAIR (fond ivoire, cartes blanches, texte vert forêt, accents o
 ## 3. Publication
 - Programmation le jeudi 16h00 (dueAt AAAA-MM-JJT16:00:00+00:00, grille du 9 déc) : Facebook (image, type post) et LinkedIn (image). Anti-doublon list_posts.
 - Mettre à jour ordre.csv (statut « programmee » + ids Buffer) et journal.csv (theme « EDU-fiche-societe »).
+
+## Boucle WhatsApp (10 déc 2026)
+En plus des posts, écrire whatsapp.txt (≤ 400 caractères : l'accroche de la fiche, UNE question simple qui donne envie de transférer
+à son club, https://campusbourse.com, « Pas un conseil en investissement. ») et l'envoyer à l'utilisateur dans le rapport avec
+fiche_fb.png : il le publie À LA MAIN sur son statut / canal WhatsApp. Jamais de numéro de téléphone sur la fiche ni dans les posts Buffer.

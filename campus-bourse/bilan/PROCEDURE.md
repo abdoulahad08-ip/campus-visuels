@@ -72,6 +72,11 @@ Exemple de référence : campus-bourse/bilan/exemple-2026-12-02/ (chiffres d'exe
 - Limite de 10 posts programmés atteinte : attends 17h30 puis « shareNow ». Autre erreur : n'invente pas de contournement, envoie textes + image + erreur.
 - journal.csv : 2 lignes (date, theme « EDU-bilan-seance », sujet = accroche + réseau + [soncas: S], id Buffer) ; commit/push.
 
+## 5 quater. VENDREDI : BILAN DE LA SEMAINE EN PLUS (10 déc 2026)
+Le vendredi, ajouter aux textes et à la scène « lecture » de la vidéo le bilan de la semaine : Composite du vendredi précédent → ce
+vendredi (variation en points et en %, depuis 'Historique indices' du classeur ou les bilans de la semaine), et la plus forte hausse
+et la plus forte baisse de la semaine si elles sont calculables à partir de historique.csv / Analyse Technique. Constats uniquement.
+
 ## 5 ter. FORMATS DU 10 DÉC 2026 (PRIORITAIRE sur §5 et §5 bis pour la publication)
 Facebook : UNIQUEMENT le Reel (vidéo bilan_video.mp4, metadata {"facebook":{"type":"reel"}}) à 17h30, avec le texte facebook.txt
 (plus de post image du bilan, plus de Reel séparé à 17h35). LinkedIn : la VIDÉO bilan_video.mp4 à 17h30 avec linkedin.txt (au lieu de
