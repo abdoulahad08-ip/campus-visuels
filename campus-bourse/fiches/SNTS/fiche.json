@@ -1,0 +1,59 @@
+{
+ "symbole": "SNTS",
+ "secteur": "Télécommunications",
+ "nom": "Sonatel",
+ "description": "Opérateur télécoms (mobile, fixe, internet, Orange Money) présent dans 5 pays dont le Sénégal. Actionnaires : Orange 42,3 %, État du Sénégal 27,2 %. Cotée depuis 1998.",
+ "date_cours": "10/12/2026",
+ "cours": 3905,
+ "nb_actions": 1000000000,
+ "annees": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ca": [
+  1334.87,
+  1455.04,
+  1620.7,
+  1776.44,
+  1923.12
+ ],
+ "rn": [
+  211.05,
+  235.97,
+  279.44,
+  328.75,
+  341.96
+ ],
+ "bnpa": [
+  211.05,
+  235.97,
+  279.45,
+  328.8,
+  342.0
+ ],
+ "dividende": [
+  140.0,
+  150.0,
+  157.5,
+  165.5,
+  174.0
+ ],
+ "roe": [
+  31.43,
+  31.72,
+  31.77,
+  31.3,
+  29.46
+ ],
+ "capitaux_propres": [
+  671.49,
+  743.94,
+  879.51,
+  1050.34,
+  1160.71
+ ],
+ "lecture": "Le dividende passe de 140 F à 174 F (+24 %) quand le bénéfice par action progresse de 62 %. La part distribuée recule de 66 % à 51 %. Un dividende se lit toujours avec le bénéfice qui le paie."
+}
