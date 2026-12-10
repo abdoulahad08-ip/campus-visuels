@@ -4,7 +4,8 @@ Usage : python3 -I outils/reel_une.py <une.json> <sortie.mp4> [--images <prefixe
 une.json = celui de outils/une_du_jour.py (date_txt, titres[nom, cours, var, v1m, bas, haut, vol, serie]).
 Constats uniquement (jamais de prévision). L'accroche est calculée : le titre dont la séance et le mois vont en sens
 inverse avec le plus gros écart sur un mois ; à défaut, la plus forte variation de la séance.
-Scènes : accroche (visible dès la 1re image) · titre · hausses · baisses · zoom sur le titre de l'accroche · lecture · fin.
+Scènes : accroche (visible dès la 1re image) · titre · hausses · baisses · zoom sur le titre de l'accroche · lecture ·
+[Thermomètre BRVM si une.json contient "thermo"] · fin.
 """
 import json, os, sys, math, subprocess, tempfile, shutil, datetime, wave
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -175,6 +176,28 @@ def s_fin(c, t, T):
     d.text((W // 2, H - 110), TAG, font=F(B, 22), fill=FORET, anchor="mm")
     mention(d); return im
 
+def s_thermo(c, t, T):
+    """Scène « Le Thermomètre BRVM » (si une.json contient "thermo", calculé par outils/thermometre.py --calcul)."""
+    import math
+    from thermometre import couleur, zone
+    th = c["thermo"]; im = fond(); d = ImageDraw.Draw(im, "RGBA")
+    d.text((W // 2, 300), "LE THERMOMÈTRE BRVM", font=F(B, 34), fill=OR, anchor="mm")
+    d.text((W // 2, 360), "L'ampleur du mouvement de la cote", font=F(M, 34), fill=GRIS, anchor="mm")
+    cx, cy, R, ep = W // 2, 820, 360, 56
+    for k in range(181): d.pieslice((cx - R, cy - R, cx + R, cy + R), 180 + k, 180 + k + 1.3, fill=couleur(k / 180 * 100))
+    d.ellipse((cx - R + ep, cy - R + ep, cx + R - ep, cy + R - ep), fill=FOND); d.rectangle((cx - R - 2, cy + 1, cx + R + 2, cy + 50), fill=FOND)
+    sc = th["score"] * ease(t / 1.6); a = math.radians(180 + sc * 1.8); perp = a + math.pi / 2
+    tip = (cx + (R - ep - 24) * math.cos(a), cy + (R - ep - 24) * math.sin(a))
+    d.polygon([tip, (cx + 16 * math.cos(perp), cy + 16 * math.sin(perp)), (cx - 16 * math.cos(perp), cy - 16 * math.sin(perp))], fill=FORET)
+    d.ellipse((cx - 28, cy - 28, cx + 28, cy + 28), fill=FORET)
+    d.text((cx, cy + 120), f"{int(round(sc))}/100", font=F(MB, 120), fill=FORET, anchor="mm")
+    b = ease((t - 1.6) / .5); lab, col = zone(th["score"])
+    d.rounded_rectangle((cx - 140, cy + 200, cx + 140, cy + 276), 38, fill=col + (int(255 * b),))
+    d.text((cx, cy + 238), lab, font=F(B, 44), fill=CARTE + (int(255 * b),), anchor="mm")
+    d.text((cx, cy + 360), f"{th['n_above']} sociétés sur {th['n']} au-dessus de leur moyenne du mois", font=F(M, 32), fill=FORET + (int(255 * b),), anchor="mm")
+    d.text((cx, cy + 410), f"{th['hausses']} hausses · {th['baisses']} baisses · {th['nh']} plus hauts · {th['nl']} plus bas du mois", font=F(M, 28), fill=GRIS + (int(255 * b),), anchor="mm")
+    mention(d); return im
+
 SCENES = [(s_accroche, 2.6), (s_titre, 2.6), (lambda c, t, T: s_liste(c, t, T, True), 4.6),
           (lambda c, t, T: s_liste(c, t, T, False), 4.0), (s_zoom, 4.4), (s_lecture, 4.4), (s_fin, 3.4)]
 
@@ -189,10 +212,16 @@ def encode(fn, T, out, fin, fout):
     for k in range(n): p.stdin.write(fn(k / FPS, T).convert("RGB").tobytes())
     p.stdin.close(); assert p.wait() == 0; os.replace(tmp, out)
 
+def scenes(c):
+    L = list(SCENES)
+    if c.get("thermo"): L.insert(len(L) - 1, (s_thermo, 3.6))
+    return L
+
 def main(src, out, musique=True):
     c = json.load(open(src, encoding="utf-8")); c["titres"] = c["titres"][:10]; tmpd = tempfile.mkdtemp(); files = []
-    for k, (f, T) in enumerate(SCENES):
-        o = os.path.join(tmpd, f"s{k}.mp4"); encode(lambda t, TT, f=f: f(c, t, TT), T, o, k > 0, k < len(SCENES) - 1); files.append(o)
+    SC = scenes(c)
+    for k, (f, T) in enumerate(SC):
+        o = os.path.join(tmpd, f"s{k}.mp4"); encode(lambda t, TT, f=f: f(c, t, TT), T, o, k > 0, k < len(SC) - 1); files.append(o)
     lst = os.path.join(tmpd, "l.txt"); open(lst, "w").write("".join(f"file '{x}'\n" for x in files))
     tmp = out + ".tmp.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
@@ -201,7 +230,7 @@ def main(src, out, musique=True):
         wav = os.path.join(tmpd, "m.wav"); var = (datetime.date.today().toordinal() + 1) % len(musique_douce.GRILLES)
         with wave.open(wav, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(musique_douce.SR)
-            w.writeframes(musique_douce.compose(sum(T for _, T in SCENES), var).tobytes())
+            w.writeframes(musique_douce.compose(sum(T for _, T in SC), var).tobytes())
         t2 = out + ".son.tmp.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", t2], check=True); os.replace(t2, tmp)
@@ -211,7 +240,7 @@ if __name__ == "__main__":
     a = sys.argv
     if "--images" in a:
         c = json.load(open(a[1], encoding="utf-8")); pre = a[a.index("--images") + 1]
-        for k, (f, T) in enumerate(SCENES): f(c, T - .05 if k else .02, T).convert("RGB").save(f"{pre}_{k}.jpg", quality=88)
+        for k, (f, T) in enumerate(scenes(c)): f(c, T - .05 if k else .02, T).convert("RGB").save(f"{pre}_{k}.jpg", quality=88)
         print("ok")
     else:
         main(a[1], a[2], "--sans-musique" not in a)

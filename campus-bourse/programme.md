@@ -131,6 +131,12 @@ PARCOURS DE CONVERSION visé par les CTA : découverte → intérêt (visite du 
 LINKEDIN (stratégie : 5 à 7 publications par semaine, crédibilité et acquisition qualifiée) : carrousel de 16h00 du lundi au vendredi
 + vidéo du bilan le vendredi 17h30 (bilan de la semaine) = 6 par semaine. Plus de La une ni de bilan quotidien sur LinkedIn.
 
+## LE THERMOMÈTRE BRVM (indice propriétaire Campus Bourse, validé le 10 déc 2026)
+Note de 0 à 100 de l'AMPLEUR du mouvement de la cote (méthode : campus-bourse/thermometre/METHODE.md ; historique :
+campus-bourse/thermometre/historique.csv). Zones FROID / TIÈDE / CHAUD. Calculé chaque jour ouvrable par la tâche La une (scène du Reel
+de 9h) ; le vendredi, visuel thermometre.png pour WhatsApp. Toujours présenté comme un CONSTAT, jamais comme un signal ou une prévision.
+Les autres contenus peuvent le citer (« le Thermomètre BRVM était à 51/100 mercredi ») à partir de historique.csv uniquement.
+
 ## FORMATS DU 10 DÉC 2026 (validés par l'utilisateur — PRIORITAIRES) : 3 REELS + 2 CARROUSELS PAR JOUR sur Facebook
 | 09h00 | REEL La une du jour (outils/reel_une.py) | Facebook Reel + TikTok + LinkedIn (vidéo) |
 | 13h00 | CARROUSEL Flash infos | Facebook + TikTok |

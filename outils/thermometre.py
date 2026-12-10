@@ -1,6 +1,9 @@
 """Le Thermomètre BRVM (indice de santé du marché, propriété Campus Bourse) — visuel 1080x1350, thème clair.
 
 Usage : python3 -I outils/thermometre.py <thermo.json> <sortie.png>
+        python3 -I outils/thermometre.py --calcul <series.json> > thermo.json
+series.json = {"date_txt": "...", "hausses": 17, "baisses": 13, "stables": 18,
+               "series": {"<société>": [20 derniers cours OFFICIELS, du plus ancien au dernier], ...}}  (toutes les sociétés suivies)
 thermo.json : date_txt, n (titres), score (0-100), above (% de titres au-dessus de leur moyenne du mois), n_above,
 largeur (100 × hausses / (hausses + baisses) de la séance), hausses, baisses, stables, position (position moyenne des cours
 dans leur fourchette plus bas – plus haut du mois, 0-100), nh / nl (titres à leur plus haut / plus bas du mois), hl (50 + 50 × (nh − nl) / n),
@@ -69,5 +72,22 @@ def render(c, out):
     d.text((W // 2, 1314), "Pas un conseil en investissement.", font=F(M, 19), fill=GRIS, anchor="mm")
     im.save(out)
 
+def calculer(x):
+    S = {k: [float(v) for v in s[-20:]] for k, s in x["series"].items() if len(s) >= 15}
+    n = len(S); above = pos = nh = nl = 0; vols = []
+    for s in S.values():
+        c, mm, hi, lo = s[-1], sum(s) / len(s), max(s), min(s)
+        above += c > mm; pos += (c - lo) / (hi - lo) if hi > lo else .5; nh += c >= hi; nl += c <= lo
+        vols.append(sum(abs(s[i] / s[i - 1] - 1) for i in range(1, len(s))) / (len(s) - 1) * 100)
+    r = dict(date_txt=x["date_txt"], n=n, n_above=above, above=100 * above / n,
+             largeur=100 * x["hausses"] / max(1, x["hausses"] + x["baisses"]), hausses=x["hausses"], baisses=x["baisses"],
+             stables=x.get("stables", 0), position=100 * pos / n, nh=nh, nl=nl, hl=50 + 50 * (nh - nl) / n, vol=sum(vols) / n)
+    r["score"] = (r["above"] + r["largeur"] + r["position"] + r["hl"]) / 4
+    r["zone"] = zone(r["score"])[0]
+    return r
+
 if __name__ == "__main__":
-    render(json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]); print("ok")
+    if sys.argv[1] == "--calcul":
+        print(json.dumps(calculer(json.load(open(sys.argv[2], encoding="utf-8"))), ensure_ascii=False, indent=1))
+    else:
+        render(json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]); print("ok")

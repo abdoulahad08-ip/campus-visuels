@@ -26,6 +26,18 @@ campus-bourse/une/AAAA-MM-JJ/une.json (schéma : docstring de outils/une_du_jour
 des 7 images (rien ne déborde, chiffres = une.json) ; ffprobe : ~26 s, une piste audio. L'accroche du Reel est calculée par l'outil :
 l'accroche des textes doit porter sur le MÊME titre et les mêmes chiffres. Échec du rendu : publier une_fb.png / une_tt.jpg à la place.
 
+## 2 ter. LE THERMOMÈTRE BRVM (validé le 10 déc 2026 ; méthode : campus-bourse/thermometre/METHODE.md)
+- series.json = {"date_txt", "hausses", "baisses", "stables" (de bilan/<séance>/donnees.json), "series": {<société>: 20 derniers cours
+  OFFICIELS}} pour TOUTES les sociétés suivies (mêmes séries corrigées que pour la sélection ; lignes du classeur fausses remplacées
+  par les cours officiels). `python3 -I outils/thermometre.py --calcul series.json > campus-bourse/thermometre/AAAA-MM-JJ/thermo.json`
+  (date = la séance), puis `python3 -I outils/thermometre.py <thermo.json> <même dossier>/thermometre.png` (Read : vérifier).
+- Ajouter "thermo" (le contenu de thermo.json) à une.json AVANT le rendu du Reel : la scène Thermomètre s'ajoute avant la fin.
+- Ajouter une ligne à campus-bourse/thermometre/historique.csv (créer l'en-tête si absent) :
+  seance,score,zone,above,largeur,position,hl,n_above,n,nh,nl,vol (2 décimales).
+- Textes : une phrase sur le Thermomètre dans facebook.txt (« Le Thermomètre BRVM est à 51/100 : tiède. »), jamais présenté comme un signal.
+- VENDREDI : envoyer en plus à l'utilisateur thermometre.png + les valeurs de la semaine (historique.csv) avec un texte WhatsApp
+  (≤ 400 caractères, une question qui donne envie de transférer, campusbourse.com, « Pas un conseil en investissement. ») à publier à la main.
+
 ## 3. Textes (règles VIRALITÉ)
 - Accroche = UN constat vérifié et surprenant tiré du tableau (ex. validé : « AGL : +6,17 % mardi… mais −10,9 % sur un mois. »).
 - facebook.txt (tutoiement, 500–900 caractères) : accroche · « La une du jour : les 10 titres qui ont le plus bougé à la séance du … » ·
