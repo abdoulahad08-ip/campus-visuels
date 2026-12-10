@@ -137,11 +137,12 @@ campus-bourse/thermometre/historique.csv). Zones FROID / TIÈDE / CHAUD. Calcul�
 de 9h) ; le vendredi, visuel thermometre.png pour WhatsApp. Toujours présenté comme un CONSTAT, jamais comme un signal ou une prévision.
 Les autres contenus peuvent le citer (« le Thermomètre BRVM était à 51/100 mercredi ») à partir de historique.csv uniquement.
 
-## FORMATS DU 10 DÉC 2026 (validés par l'utilisateur — PRIORITAIRES) : 3 REELS + 2 CARROUSELS PAR JOUR sur Facebook
+## FORMATS DU 10 DÉC 2026 (validés par l'utilisateur — PRIORITAIRES) : 4 REELS + 2 CARROUSELS PAR JOUR sur Facebook (carte de la cote à 18h30 depuis le 10 déc)
 | 09h00 | REEL La une du jour (outils/reel_une.py) | Facebook Reel + TikTok + LinkedIn (vidéo) |
 | 13h00 | CARROUSEL Flash infos | Facebook + TikTok |
 | 16h00 | CARROUSEL post du jour / fiche société le jeudi | Facebook + LinkedIn (+ TikTok 09h30) |
 | 17h30 | REEL bilan de séance (outils/video_bilan.py, thème clair) | Facebook Reel + TikTok + LinkedIn (vidéo) — plus de post image du bilan |
+| 18h30 | REEL La carte de la cote (outils/reel_carte.py, carte/PROCEDURE.md) — ajouté le 10 déc à côté du bilan | Facebook Reel + TikTok |
 | 20h00 | REEL Campus Bourse : avantages / solution / fidélisation (outils/reel_produit.py) | Facebook Reel + TikTok |
 LinkedIn : 3 posts par jour (09h00 vidéo, 16h00 carrousel, 17h30 vidéo). Identité commune des Reels : fond ivoire, vert forêt, or,
 accroche lisible dès la 1re image, chiffres animés, musique douce originale, fin logo + « Essai gratuit 7 jours » + campusbourse.com.

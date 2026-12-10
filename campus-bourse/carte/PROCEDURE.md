@@ -1,0 +1,38 @@
+# LA CARTE DE LA COTE — Reel quotidien à 18h30 (validé par l'utilisateur le 10 déc 2026 : « à côté » du bilan)
+
+Produite par la tâche du BILAN (après le Reel de 17h30), avec le MÊME donnees.json vérifié.
+Facebook (Reel) + TikTok, jours ouvrables, 18h30 (Africa/Dakar). Pas de LinkedIn.
+
+## 1. Données
+- Source unique : campus-bourse/bilan/<séance>/donnees.json (titres[sym, var, valeur], hausses, baisses, stables,
+  valeur_transactions_fcfa). Aucun autre chiffre.
+- noms.json (dans carte/<séance>/) : {"SYM": "Nom court"} pour les extrêmes (plus forte hausse, plus forte baisse) et
+  les 4 titres les plus échangés. Noms repris de bilan.json (hausses_top / baisses_top) ou de la ligne 1 de l'onglet
+  'Portefeuille Titres' du classeur, mis en forme courte (ex. « TOTAL SN » → « TotalEnergies SN », « BOA SN » →
+  « BOA Sénégal »). Nom incertain : n'en mets pas, le symbole officiel s'affiche.
+
+## 2. Rendu
+`python3 -I outils/reel_carte.py campus-bourse/bilan/<séance>/donnees.json campus-bourse/carte/<séance>/reel_carte.mp4 --noms campus-bourse/carte/<séance>/noms.json`
+(~22 s, ~30 s de rendu). Contrôles intégrés : somme des montants ≈ total de la séance (±1 %), hausses/baisses/stables
+recomptés. Aperçu : ajouter `--images /tmp/carte` puis vérifier avec Read les images 1 (carte) et 2 (capitaux) :
+rien ne déborde, noms corrects.
+
+## 3. Textes (carte/<séance>/facebook.txt et tiktok.txt)
+Constats uniquement, zéro littérature, jamais de prévision, de statut ou de score de société. Chiffres = ceux du Reel.
+Facebook (tutoiement) :
+  L1 accroche : « Toute la BRVM du <jour> en une image 🗺️ »
+  L2 : « <h> hausses, <s> stables, <b> baisses. »
+  L3 : « <N> titres ont reçu <x> % des <montant> échangés : <noms>. »
+  L4 : « Aux deux bouts de la carte : <nom> (<var>) et <nom> (<var>). »
+  L5 question : « Tu regardes d'abord la couleur ou la taille de la case ? »
+  CTA (parcours de conversion du jour) + campusbourse.com, puis la mention finale :
+  « Campus Bourse | La référence de l'analyse fondamentale à la BRVM » / « Pas un conseil en investissement. »
+TikTok : 1 phrase d'accroche + « Pas un conseil en investissement. » + hashtags (#BRVM #Bourse #InvestirEnAfrique
+#UEMOA #CampusBourse #FinanceTikTok), sans signature ni site.
+
+## 4. Publier
+create_post Facebook (6b0708a98541f09ecb9f4370, metadata {"facebook":{"type":"reel"}}) et TikTok
+(6b022cf8ece6dfde5f4d8545, metadata.tiktok.title = accroche ≤ 90 caractères), vidéo = URL raw GitHub de reel_carte.mp4
+(?v=1, réponse 200 vérifiée), dueAt <date>T18:30:00+00:00 (shareNow si passé). Anti-doublon par list_posts.
+Limite des 10 posts programmés : attendre 18h30 puis shareNow. Échec du rendu : rien à la place (le bilan est déjà
+publié), le signaler. journal.csv : theme « carte-de-la-cote ».
