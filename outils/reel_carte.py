@@ -178,10 +178,10 @@ def main(c, out, musique=True):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
     if musique:
         import musique_douce
-        wav = os.path.join(tmpd, "m.wav"); var = (datetime.date.today().toordinal() + 2) % len(musique_douce.GRILLES)
+        wav = os.path.join(tmpd, "m.wav"); var = None
         with wave.open(wav, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(musique_douce.SR)
-            w.writeframes(musique_douce.compose(sum(T for _, T in SCENES), var).tobytes())
+            w.writeframes(musique_douce.piste(sum(T for _, T in SCENES), "carte").tobytes())
         t2 = out + ".son.tmp.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", t2], check=True); os.replace(t2, tmp)

@@ -145,7 +145,7 @@ Les autres contenus peuvent le citer (« le Thermomètre BRVM était à 51/100 m
 | 18h30 | REEL La carte de la cote (outils/reel_carte.py, carte/PROCEDURE.md) — ajouté le 10 déc à côté du bilan | Facebook Reel + TikTok |
 | 20h00 | REEL Campus Bourse : avantages / solution / fidélisation (outils/reel_produit.py) | Facebook Reel + TikTok |
 LinkedIn : 3 posts par jour (09h00 vidéo, 16h00 carrousel, 17h30 vidéo). Identité commune des Reels : fond ivoire, vert forêt, or,
-accroche lisible dès la 1re image, chiffres animés, musique douce originale, fin logo + « Essai gratuit 7 jours » + campusbourse.com.
+accroche lisible dès la 1re image, chiffres animés, musique douce originale DIFFÉRENTE POUR CHAQUE REEL ET CHAQUE JOUR (outils/musique_douce.py, piste(durée, nom du Reel) ; demande du 10 déc), fin logo + « Essai gratuit 7 jours » + campusbourse.com.
 Si un Reel échoue au rendu : publier à sa place l'image correspondante (une_fb.png, bilan.png, ou un visuel de campus-bourse/choc/) et le signaler.
 
 ## GRILLE DU 9 DÉC 2026 (choix de l'utilisateur — PRIORITAIRE sur toute autre heure, y compris « GRILLE HORAIRE » plus bas)

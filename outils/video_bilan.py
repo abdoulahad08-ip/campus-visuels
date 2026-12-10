@@ -191,11 +191,11 @@ def main(src, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
     if MUSIQUE:   # musique douce originale (outils/musique_douce.py), variante selon le jour
         import datetime, musique_douce
-        wav = os.path.join(tmpd, "m.wav"); var = datetime.date.today().toordinal() % len(musique_douce.GRILLES)
+        wav = os.path.join(tmpd, "m.wav"); var = None
         import wave
         with wave.open(wav, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(musique_douce.SR)
-            w.writeframes(musique_douce.compose(sum(T for _, T in scenes), var).tobytes())
+            w.writeframes(musique_douce.piste(sum(T for _, T in scenes), "bilan").tobytes())
         tmp2 = out + ".son.tmp.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp2], check=True)
