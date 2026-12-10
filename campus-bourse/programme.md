@@ -93,6 +93,44 @@ accents or) ; les autres jours en thème sombre habituel.
 Chaque jeudi 10h30, Facebook + LinkedIn : fiche société (procédure campus-bourse/fiches/PROCEDURE.md, tâche dédiée du mercredi soir).
 Le jeudi, la tâche pilier ne publie PAS sur Facebook à 10h30 (TikTok 10h seulement).
 
+## STRATÉGIE DU 10 DÉC 2026 (décidée par l'utilisateur — PRIORITAIRE sur les thèmes et les CTA ; la grille Facebook de 5 posts par jour est maintenue)
+Positionnement : « Campus Bourse — La référence de l'analyse fondamentale à la BRVM ». SIGNATURE DE MARQUE : « Investissez avec méthode.
+Construisez avec vision. » (écrans de fin des Reels, diapo CTA des carrousels, bio des comptes ; la mention finale des posts reste inchangée).
+Vision : INFORMATION → ÉDUCATION → ANALYSE → UTILISATION → ABONNEMENT → FIDÉLISATION. On construit une machine à acquérir et fidéliser
+des investisseurs, pas une machine à publier.
+
+RÈGLE DES 5 QUESTIONS (bloquante pour chaque post) : ce contenu attire-t-il un nouvel investisseur ? lui apprend-il quelque chose ?
+renforce-t-il la confiance dans Campus Bourse ? donne-t-il envie d'utiliser la plateforme ? contribue-t-il à le fidéliser ?
+Aucune réponse positive → on ne publie pas ce contenu, on en choisit un autre.
+
+PILIERS (part du mois, suivie par le pilotage) : éducation financière et boursière 30 % (attirer) · actualités et données BRVM 25 %
+(fidéliser) · analyse fondamentale 20 % (autorité) · démonstrations Campus Bourse 15 % (convertir) · communauté et témoignages VÉRIFIÉS
+10 % (rassurer : uniquement de vrais retours d'utilisateurs, avec leur accord écrit transmis par l'utilisateur ; sinon questions de la
+communauté, réponses aux commentaires, coulisses ; JAMAIS de témoignage inventé).
+
+THÈME DU JOUR + ANGLE COMMERCIAL (post du jour de 16h, version TikTok 09h30, Reel de 20h) :
+| Lundi | Comprendre un mécanisme financier | Démo des fiches société |
+| Mardi | Duel entre deux sociétés cotées (aucun gagnant) | Présentation de Comparer |
+| Mercredi | Erreur fréquente des investisseurs (dont les filtres anti-pièges) | Présentation de Décider |
+| Jeudi | Analyse d'une société (fiche de la semaine) | Présentation de la lecture à 5 et 10 ans (la fonction, JAMAIS les chiffres d'une société nommée) |
+| Vendredi | Top BRVM et dividendes | Invitation à l'essai gratuit de 7 jours |
+| Samedi | Psychologie et discipline financière | Démo d'une fonctionnalité |
+| Dimanche | Bilan et enseignements de la semaine | Récapitulatif et conversion |
+Le Reel de 20h suit l'ANGLE COMMERCIAL du jour (et non plus l'ancienne rotation « 20H00 »).
+
+FONCTIONNALITÉ DE LA SEMAINE (mise en avant dans les CTA et le Reel de 20h ; semaine 1 = semaine du 14 déc 2026, puis cycle de 8) :
+1 Fiches société (comprendre une entreprise) · 2 Comparer (les différences entre sociétés) · 3 Décider (structurer sa décision) ·
+4 Top BRVM (repérer les valeurs à approfondir) · 5 Données historiques (comprendre les performances passées) · 6 Lecture à 5 et 10 ans
+(explorer les perspectives, « projections de modèle, non garanties ») · 7 Indicateurs financiers (qualité financière, Piotroski) ·
+8 Dividendes (rendement et soutenabilité). Puis recommencer avec d'autres angles. Uniquement des fonctions réellement disponibles.
+
+PARCOURS DE CONVERSION visé par les CTA : découverte → intérêt (visite du site) → INSCRIPTION (création du compte gratuit) → ACTIVATION
+(première utilisation d'une fonction) → essai gratuit de 7 jours → Premium → fidélisation. Les CTA poussent l'étape suivante concrète :
+« Crée ton compte gratuit et ouvre la fiche de … » plutôt qu'un simple lien.
+
+LINKEDIN (stratégie : 5 à 7 publications par semaine, crédibilité et acquisition qualifiée) : carrousel de 16h00 du lundi au vendredi
++ vidéo du bilan le vendredi 17h30 (bilan de la semaine) = 6 par semaine. Plus de La une ni de bilan quotidien sur LinkedIn.
+
 ## FORMATS DU 10 DÉC 2026 (validés par l'utilisateur — PRIORITAIRES) : 3 REELS + 2 CARROUSELS PAR JOUR sur Facebook
 | 09h00 | REEL La une du jour (outils/reel_une.py) | Facebook Reel + TikTok + LinkedIn (vidéo) |
 | 13h00 | CARROUSEL Flash infos | Facebook + TikTok |

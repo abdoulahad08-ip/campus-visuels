@@ -1,4 +1,19 @@
-# Objectifs Campus Bourse — horizon décembre 2027 (fixés le 9 déc 2026 par l'utilisateur)
+# Objectifs Campus Bourse
+
+## OBJECTIFS À 90 JOURS (fixés le 10 déc 2026 par l'utilisateur — PRIORITAIRES ; objectifs de pilotage, pas des prévisions)
+| Échéance | Inscrits cumulés | Abonnés Premium | Conversion inscription → Premium |
+| J30 = 9 janv. 2027 | 1 000 | 50 | 5 % |
+| J60 = 8 févr. 2027 | 3 000 | 200 | 7 % |
+| J90 = 10 mars 2027 | 5 000 | 500 | 10 % |
+Point de départ mesuré dans la base du site le 10 déc 2026 : 3 comptes au total (premier le 15 nov., dernier le 20 nov.), 3 essais
+démarrés, 0 abonné Premium payant, 0 utilisateur actif sur 7 jours, ~750 visiteurs sur 30 jours → taux d'inscription ≈ 0,4 %.
+PRIORITÉ N°1 : vérifier et fluidifier le parcours inscription → essai → paiement (aucune inscription depuis le 20 nov.).
+Indicateurs du dimanche : portée, vues vidéo, visites du site, inscriptions, utilisateurs actifs, essais, abonnements, renouvellements.
+Mesure de l'entonnoir : base du site (Lovable query_database, projet 936706b1-e714-4d18-852e-27d4ea276346, LECTURE SEULE, chiffres
+agrégés uniquement, jamais d'e-mail ni de nom) : auth.users (inscrits), activity_events (actifs), subscriptions (essais : trial_started_at ;
+Premium : paid_started_at et current_period_end > now()), purchases (paiements), site_visits (visiteurs).
+
+## Horizon décembre 2027 (fixé le 9 déc 2026)
 Référence : projection de l'utilisateur, scénario RÉALISTE (198 abonnés payants à M12, 1 800 inscrits, conversion 11 %, churn ≤ 4 %/mois).
 Paliers : P1 = 50–100 payants (MRR > 600 000 FCFA) · P2 = 180–250 payants, rétention 3 mois > 85 % · P3 = 500+ payants + partenariats SGI / clubs.
 

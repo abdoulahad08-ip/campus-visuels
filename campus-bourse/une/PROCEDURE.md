@@ -1,4 +1,4 @@
-# La une du jour — Campus Bourse (jours ouvrables, 09h00 Dakar : TikTok + Facebook + LinkedIn)
+# La une du jour — Campus Bourse (jours ouvrables, 09h00 Dakar : TikTok + Facebook ; plus LinkedIn depuis le 10 déc)
 Validée par l'utilisateur le 9 déc 2026. Remplace le « chiffre clé » de 07h45. Exemple validé : campus-bourse/une/exemple-2026-12-08/.
 Principe : les 10 titres qui ont le plus bougé à la DERNIÈRE séance, en CONSTATS chiffrés. JAMAIS de prévision, de projection,
 d'objectif de cours, de « va monter / baisser », de signal, de statut ou de score. Toutes les règles de campus-bourse/programme.md
@@ -40,6 +40,6 @@ l'accroche des textes doit porter sur le MÊME titre et les mêmes chiffres. Éc
 git add/commit/push ; URL raw (?v=1) = 200. create_post (schedulingType « automatic », mode « customScheduled »,
 dueAt « AAAA-MM-JJT09:00:00+00:00 », ou « shareNow » si 09h00 est passé, jamais après 10h00 sans le signaler) :
 TikTok 6b022cf8ece6dfde5f4d8545 (vidéo reel_une.mp4) · Facebook 6b0708a98541f09ecb9f4370 (metadata {"facebook":{"type":"reel"}},
-vidéo reel_une.mp4) · LinkedIn 6b022cbaece6dfde5f4d7f8b (vidéo reel_une.mp4). Asset : [{"video":{"url": <raw reel_une.mp4?v=1>}}].
+vidéo reel_une.mp4) (LinkedIn : plus de La une depuis le 10 déc 2026, stratégie 5 à 7 posts LinkedIn par semaine.) Asset : [{"video":{"url": <raw reel_une.mp4?v=1>}}].
 Repli si le Reel a échoué : images une_tt.jpg (TikTok) / une_fb.png (Facebook type « post », LinkedIn). Anti-doublon par list_posts du jour (texte commençant pareil).
 Limite de 10 posts programmés : attendre 09h00 puis « shareNow ». journal.csv : theme « UNE-du-jour », ids Buffer séparés par « | ».

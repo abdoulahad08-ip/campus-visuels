@@ -100,6 +100,7 @@ def s_fin(c, t, T):
     d.rounded_rectangle((W / 2 - w2, 990, W / 2 + w2, 1110), 60, fill=FORET + (int(255 * b),))
     d.text((W / 2, 1050), cta, font=F(B, int(50 * s)), fill=OR + (int(255 * b),), anchor="mm")
     d.text((W // 2, 1200), "campusbourse.com", font=F(MB, 54), fill=FORET + (int(255 * b),), anchor="mm")
+    d.text((W // 2, H - 150), "Investissez avec méthode. Construisez avec vision.", font=F(B, 30), fill=OR, anchor="mm")
     d.text((W // 2, H - 110), TAG, font=F(B, 22), fill=FORET, anchor="mm")
     mention(d, txt=MENT); return im
 

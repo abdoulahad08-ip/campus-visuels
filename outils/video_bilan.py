@@ -146,6 +146,7 @@ def scene_cta(c, t, T):
     lg = badge(220); im.paste(lg, ((W - lg.width) // 2, 520), lg); d = ImageDraw.Draw(im, "RGBA")
     d.text((W // 2, 880), "Comprendre. Analyser.", font=F(MB, 70), fill=IV + (int(255 * a),), anchor="mm")
     d.text((W // 2, 970), "Décider.", font=F(MB, 70), fill=OR + (int(255 * a),), anchor="mm")
+    d.text((W // 2, 1310), "Investissez avec méthode. Construisez avec vision.", font=F(B, 32), fill=OR + (int(255 * a),), anchor="mm")
     b = ease((t - .6) / .6); cta = "Commence gratuitement"
     tw = d.textlength(cta, font=F(B, 50)); x0 = W / 2 - tw / 2 - 60
     s = 1 + .03 * math.sin(t * 5) * (t > 1.2)

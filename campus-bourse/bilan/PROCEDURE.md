@@ -79,8 +79,8 @@ et la plus forte baisse de la semaine si elles sont calculables à partir de his
 
 ## 5 ter. FORMATS DU 10 DÉC 2026 (PRIORITAIRE sur §5 et §5 bis pour la publication)
 Facebook : UNIQUEMENT le Reel (vidéo bilan_video.mp4, metadata {"facebook":{"type":"reel"}}) à 17h30, avec le texte facebook.txt
-(plus de post image du bilan, plus de Reel séparé à 17h35). LinkedIn : la VIDÉO bilan_video.mp4 à 17h30 avec linkedin.txt (au lieu de
-l'image). TikTok : la vidéo à 17h30 (légende TikTok). bilan.png reste produit (rapport, repli) : si la vidéo échoue, publier bilan.png
+(plus de post image du bilan, plus de Reel séparé à 17h35). LinkedIn : UNIQUEMENT LE VENDREDI, la VIDÉO bilan_video.mp4 à 17h30 avec linkedin.txt
+(bilan de la semaine) ; les autres jours, rien sur LinkedIn (stratégie du 10 déc : 5 à 7 posts LinkedIn par semaine). TikTok : la vidéo à 17h30 (légende TikTok). bilan.png reste produit (rapport, repli) : si la vidéo échoue, publier bilan.png
 sur Facebook (type « post ») et LinkedIn à sa place et le signaler. Le Reel est en thème CLAIR par défaut (outils/video_bilan.py).
 
 ## 5 bis. Vidéo du bilan (TikTok + Reel Facebook, chaque jour ouvrable, avec le bilan de 17h30) — validée le 7 déc 2026
