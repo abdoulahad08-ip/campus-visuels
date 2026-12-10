@@ -1,0 +1,50 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "ivoire",
+   "tag": "Fiche société du jeudi",
+   "title": "AGL : un PER de *6 ou de 169* ?",
+   "body": "Même cours de 2 440 FCFA (9 déc.). Deux lectures opposées. Tu sais laquelle retenir ?"
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Le chiffre d'affaires",
+   "title": "Le chiffre d'affaires *tient*",
+   "big": "92 Md",
+   "body": "88,7 Md FCFA en 2021, 92,0 Md en 2025 : +3,7 % en cinq ans."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le résultat net",
+   "title": "Le bénéfice passe de 21,1 Md à *0,8 Md*",
+   "big": "−96 %",
+   "body": "Résultat net 2025 contre 2024. Rentabilité des fonds propres : 27,3 % puis 1,1 %."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Le paradoxe du PER",
+   "title": "Même cours, *deux PER* opposés",
+   "big": "169x / 6,3x",
+   "body": "169x sur le bénéfice 2025. 6,3x sur celui de 2024. Rien n'a changé, sauf l'année choisie."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La règle",
+   "title": "Un PER d'une seule année *ne se lit jamais seul*",
+   "body": "Compare au moins 3 exercices avant ton prochain ordre en SGI."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "La fiche complète de *chaque société cotée*",
+   "body": "5 exercices, PER, ROE et dividendes déjà calculés. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

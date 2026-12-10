@@ -1,0 +1,3 @@
+Classeur v8 (lu le 10/12/2026) : 'Données historiques' bloc AGL 2021-2025 (CA, RN, BNPA, dividende, ROE, nb d'actions 54 435 300) ; 'Portefeuille Titres' ligne 8 : cours AGL 2 440 FCFA (dernière séance saisie 09/12/2026).
+Calculs Python : capitalisation 132,8 Md ; PER 2025 = 169,2x ; PER 2024 = 6,3x ; RN 2025 vs 2024 = -96,3 % ; CA 2021-2025 = +3,7 %.
+Version courte TikTok de la fiche société du jeudi (fiches/SDSC). Réserve déjà notée le 09/12 : RN AGL 2025 (0,785 Md) issu du classeur, à confirmer sur publication officielle.
