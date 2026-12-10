@@ -93,6 +93,16 @@ accents or) ; les autres jours en thème sombre habituel.
 Chaque jeudi 10h30, Facebook + LinkedIn : fiche société (procédure campus-bourse/fiches/PROCEDURE.md, tâche dédiée du mercredi soir).
 Le jeudi, la tâche pilier ne publie PAS sur Facebook à 10h30 (TikTok 10h seulement).
 
+## FORMATS DU 10 DÉC 2026 (validés par l'utilisateur — PRIORITAIRES) : 3 REELS + 2 CARROUSELS PAR JOUR sur Facebook
+| 09h00 | REEL La une du jour (outils/reel_une.py) | Facebook Reel + TikTok + LinkedIn (vidéo) |
+| 13h00 | CARROUSEL Flash infos | Facebook + TikTok |
+| 16h00 | CARROUSEL post du jour / fiche société le jeudi | Facebook + LinkedIn (+ TikTok 09h30) |
+| 17h30 | REEL bilan de séance (outils/video_bilan.py, thème clair) | Facebook Reel + TikTok + LinkedIn (vidéo) — plus de post image du bilan |
+| 20h00 | REEL Campus Bourse : avantages / solution / fidélisation (outils/reel_produit.py) | Facebook Reel + TikTok |
+LinkedIn : 3 posts par jour (09h00 vidéo, 16h00 carrousel, 17h30 vidéo). Identité commune des Reels : fond ivoire, vert forêt, or,
+accroche lisible dès la 1re image, chiffres animés, musique douce originale, fin logo + « Essai gratuit 7 jours » + campusbourse.com.
+Si un Reel échoue au rendu : publier à sa place l'image correspondante (une_fb.png, bilan.png, ou un visuel de campus-bourse/choc/) et le signaler.
+
 ## GRILLE DU 9 DÉC 2026 (choix de l'utilisateur — PRIORITAIRE sur toute autre heure, y compris « GRILLE HORAIRE » plus bas)
 | Heure (Dakar) | Contenu | Réseaux |
 | 09h00 | La une du jour (campus-bourse/une/PROCEDURE.md) — jours ouvrables | TikTok, Facebook, LinkedIn |

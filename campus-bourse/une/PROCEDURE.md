@@ -21,6 +21,11 @@ d'objectif de cours, de « va monter / baisser », de signal, de statut ou de sc
 campus-bourse/une/AAAA-MM-JJ/une.json (schéma : docstring de outils/une_du_jour.py ; date_txt = « Séance du <jour> <J> <mois> <AAAA> »)
 → `python3 -I outils/une_du_jour.py <une.json> <dossier>` → une_fb.png + une_tt.jpg. Vérifier avec Read : rien ne déborde.
 
+## 2 bis. REEL (validé le 10 déc 2026 ; exemple : campus-bourse/une/2026-12-10/reel_une.mp4)
+`python3 -I outils/reel_une.py <une.json> <dossier>/reel_une.mp4` (~26 s, 1080x1920, musique). Contrôle : `--images /tmp/u` puis Read
+des 7 images (rien ne déborde, chiffres = une.json) ; ffprobe : ~26 s, une piste audio. L'accroche du Reel est calculée par l'outil :
+l'accroche des textes doit porter sur le MÊME titre et les mêmes chiffres. Échec du rendu : publier une_fb.png / une_tt.jpg à la place.
+
 ## 3. Textes (règles VIRALITÉ)
 - Accroche = UN constat vérifié et surprenant tiré du tableau (ex. validé : « AGL : +6,17 % mardi… mais −10,9 % sur un mois. »).
 - facebook.txt (tutoiement, 500–900 caractères) : accroche · « La une du jour : les 10 titres qui ont le plus bougé à la séance du … » ·
@@ -34,6 +39,7 @@ campus-bourse/une/AAAA-MM-JJ/une.json (schéma : docstring de outils/une_du_jour
 ## 4. Publication (Buffer, 09h00)
 git add/commit/push ; URL raw (?v=1) = 200. create_post (schedulingType « automatic », mode « customScheduled »,
 dueAt « AAAA-MM-JJT09:00:00+00:00 », ou « shareNow » si 09h00 est passé, jamais après 10h00 sans le signaler) :
-TikTok 6b022cf8ece6dfde5f4d8545 (image une_tt.jpg) · Facebook 6b0708a98541f09ecb9f4370 (metadata {"facebook":{"type":"post"}}, image une_fb.png)
-· LinkedIn 6b022cbaece6dfde5f4d7f8b (image une_fb.png). Anti-doublon par list_posts du jour (texte commençant pareil).
+TikTok 6b022cf8ece6dfde5f4d8545 (vidéo reel_une.mp4) · Facebook 6b0708a98541f09ecb9f4370 (metadata {"facebook":{"type":"reel"}},
+vidéo reel_une.mp4) · LinkedIn 6b022cbaece6dfde5f4d7f8b (vidéo reel_une.mp4). Asset : [{"video":{"url": <raw reel_une.mp4?v=1>}}].
+Repli si le Reel a échoué : images une_tt.jpg (TikTok) / une_fb.png (Facebook type « post », LinkedIn). Anti-doublon par list_posts du jour (texte commençant pareil).
 Limite de 10 posts programmés : attendre 09h00 puis « shareNow ». journal.csv : theme « UNE-du-jour », ids Buffer séparés par « | ».
