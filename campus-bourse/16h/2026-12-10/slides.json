@@ -1,0 +1,54 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Anti-arnaques bourse",
+   "title": "Ce *logo BRVM* ne prouve rien",
+   "body": "En juin, la BRVM a dénoncé des offres qui utilisent son nom et son logo sans autorisation."
+  },
+  {
+   "type": "probleme",
+   "theme": "ivoire",
+   "tag": "La menace",
+   "title": "Faux webinaires, fausses offres *au nom de la BRVM*",
+   "body": "Formations, webinaires, propositions d'investir en bourse : le logo est là, la BRVM n'y est pour rien."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Tout se joue en *moins de 30 minutes*",
+   "big": "52 %",
+   "body": "Au Sénégal, 63 % des victimes citent WhatsApp. Dans le monde, fraudes bouclées en moins de 30 minutes :"
+  },
+  {
+   "type": "probleme",
+   "theme": "or",
+   "tag": "Les signaux d'alerte",
+   "title": "3 signaux : tu *arrêtes* tout",
+   "body": "Le logo comme seule preuve. Un paiement à un particulier ou par Mobile Money. On te presse de décider."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "La parade pas à pas",
+   "title": "Vérifie *l'agrément* avant le moindre franc",
+   "body": "Cherche l'intermédiaire dans la liste des SGI agréées sur brvm.org et auprès de l'AMF-UMOA. Absent : tu arrêtes."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "C'est déjà arrivé ?",
+   "title": "Agis *dans l'heure*",
+   "body": "Appelle ta banque ou ton opérateur Mobile Money, garde les captures, porte plainte, signale l'offre à l'AMF-UMOA."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Une vraie action s'achète via une *SGI agréée.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
