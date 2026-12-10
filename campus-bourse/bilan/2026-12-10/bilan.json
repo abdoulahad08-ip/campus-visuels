@@ -1,0 +1,92 @@
+{
+ "date_txt": "Jeudi 10 décembre 2026",
+ "titre": "Deux géants font la baisse",
+ "theme": "clair",
+ "indice": {
+  "niveau": 483.73,
+  "var_pct": -0.52,
+  "var_pts": -2.55,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73
+  ]
+ },
+ "hausses": 14,
+ "stables": 17,
+ "baisses": 17,
+ "capitaux": "2,36 Md FCFA",
+ "contributions": [
+  {
+   "sym": "SNTS",
+   "nom": "Sonatel",
+   "pts": -2.17
+  },
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": -1.15
+  },
+  {
+   "sym": "ETIT",
+   "nom": "ETI",
+   "pts": 0.46
+  },
+  {
+   "sym": "SIBC",
+   "nom": "SIB",
+   "pts": 0.37
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "SDCC",
+   "nom": "SODECI",
+   "var": 7.13,
+   "detail": "Clôture 11 195 F · 83 MF échangés"
+  },
+  {
+   "sym": "CFAC",
+   "nom": "CFAO Motors CI",
+   "var": 4.6,
+   "detail": "Clôture 1 250 F"
+  },
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": 3.33,
+   "detail": "Clôture 1 550 F"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "ABJC",
+   "nom": "Servair Abidjan",
+   "var": -7.34,
+   "detail": "Clôture 2 400 F"
+  },
+  {
+   "sym": "NTLC",
+   "nom": "Nestlé CI",
+   "var": -4.33,
+   "detail": "Clôture 12 150 F · 209 titres échangés"
+  },
+  {
+   "sym": "PRSC",
+   "nom": "Tractafric Motors CI",
+   "var": -3.95,
+   "detail": "Clôture 3 650 F"
+  }
+ ],
+ "lecture": "Sonatel et Orange CI retirent environ 3,3 points estimés à l'indice, plus que sa baisse (−2,55). Pourtant 31 titres sur 48 finissent stables ou en hausse.",
+ "solution": "Sur Campus Bourse, l'alerte de concentration 35 % te dit si un seul secteur pèse trop dans ton portefeuille.",
+ "accroche_video": "−2,13 % sur Sonatel ≈ 85 % de la baisse du jour"
+}
