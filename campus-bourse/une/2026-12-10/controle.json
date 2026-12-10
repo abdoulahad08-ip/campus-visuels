@@ -1,0 +1,547 @@
+{
+ "seance": "2026-12-09",
+ "reference": "campus-bourse/bilan/2026-12-09/donnees.json (cours et variations officiels brvm.org)",
+ "cours_derniere_seance": "46/46 identiques au classeur (écart 0 %)",
+ "anomalie": "ligne du 08/12 du classeur différente de la clôture officielle de la veille pour 26 titres : remplacée par la veille officielle (variation séance = variation officielle) ; ligne 10/12 = copie du 09/12, ignorée",
+ "fenetre": "20 cours, du 12/11 au 09/12 (19 séances)",
+ "selection": [
+  "CFAC",
+  "NTLC",
+  "CABC",
+  "BOABF",
+  "BBGC",
+  "BOAM",
+  "SIVC",
+  "CBIBF",
+  "STBC",
+  "SMBC"
+ ],
+ "comparaison": [
+  {
+   "sym": "SNTS",
+   "nom_classeur": "SONATEL",
+   "cours_classeur_0912": 3990.0,
+   "cours_officiel_0912": 3990,
+   "ecart_pct": 0.0,
+   "var_officielle": -0.13,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 4000.0,
+    "officiel": 3995
+   }
+  },
+  {
+   "sym": "ORAC",
+   "nom_classeur": "ORANGE CI",
+   "cours_classeur_0912": 20000.0,
+   "cours_officiel_0912": 20000,
+   "ecart_pct": 0.0,
+   "var_officielle": 2.04,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 20000.0,
+    "officiel": 19600
+   }
+  },
+  {
+   "sym": "CBIBF",
+   "nom_classeur": "CORIS BF",
+   "cours_classeur_0912": 29000.0,
+   "cours_officiel_0912": 29000,
+   "ecart_pct": 0.0,
+   "var_officielle": -3.33,
+   "correction_veille": null
+  },
+  {
+   "sym": "SGBC",
+   "nom_classeur": "SGBCI",
+   "cours_classeur_0912": 37370.0,
+   "cours_officiel_0912": 37370,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 37075.0,
+    "officiel": 37370
+   }
+  },
+  {
+   "sym": "ECOC",
+   "nom_classeur": "ECONBANK CI",
+   "cours_classeur_0912": 13700.0,
+   "cours_officiel_0912": 13700,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "SIBC",
+   "nom_classeur": "SIB",
+   "cours_classeur_0912": 7450.0,
+   "cours_officiel_0912": 7450,
+   "ecart_pct": 0.0,
+   "var_officielle": -0.67,
+   "correction_veille": null
+  },
+  {
+   "sym": "BOAB",
+   "nom_classeur": "BOA BN",
+   "cours_classeur_0912": 8285.0,
+   "cours_officiel_0912": 8285,
+   "ecart_pct": 0.0,
+   "var_officielle": -2.47,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 8485.0,
+    "officiel": 8495
+   }
+  },
+  {
+   "sym": "ETIT",
+   "nom_classeur": "ETI",
+   "cours_classeur_0912": 50.0,
+   "cours_officiel_0912": 50,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 49.0,
+    "officiel": 50
+   }
+  },
+  {
+   "sym": "NEIC",
+   "nom_classeur": "NEI CEDA",
+   "cours_classeur_0912": 1600.0,
+   "cours_officiel_0912": 1600,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "NTLC",
+   "nom_classeur": "NESTLE",
+   "cours_classeur_0912": 12700.0,
+   "cours_officiel_0912": 12700,
+   "ecart_pct": 0.0,
+   "var_officielle": 5.79,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 12000.0,
+    "officiel": 12005
+   }
+  },
+  {
+   "sym": "SPHC",
+   "nom_classeur": "SAPH CI",
+   "cours_classeur_0912": 7650.0,
+   "cours_officiel_0912": 7650,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.66,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 7650.0,
+    "officiel": 7600
+   }
+  },
+  {
+   "sym": "CIEC",
+   "nom_classeur": "CIEC",
+   "cours_classeur_0912": 4600.0,
+   "cours_officiel_0912": 4600,
+   "ecart_pct": 0.0,
+   "var_officielle": 1.55,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 4550.0,
+    "officiel": 4530
+   }
+  },
+  {
+   "sym": "TTLS",
+   "nom_classeur": "TOTAL SN",
+   "cours_classeur_0912": 3500.0,
+   "cours_officiel_0912": 3500,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 3450.0,
+    "officiel": 3500
+   }
+  },
+  {
+   "sym": "TTLC",
+   "nom_classeur": "TOTAL CI",
+   "cours_classeur_0912": 2900.0,
+   "cours_officiel_0912": 2900,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "SHEC",
+   "nom_classeur": "VIVO",
+   "cours_classeur_0912": 1980.0,
+   "cours_officiel_0912": 1980,
+   "ecart_pct": 0.0,
+   "var_officielle": -2.22,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 2030.0,
+    "officiel": 2025
+   }
+  },
+  {
+   "sym": "SDSC",
+   "nom_classeur": "AGL",
+   "cours_classeur_0912": 2440.0,
+   "cours_officiel_0912": 2440,
+   "ecart_pct": 0.0,
+   "var_officielle": -2.01,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 2495.0,
+    "officiel": 2490
+   }
+  },
+  {
+   "sym": "SCRC",
+   "nom_classeur": "SUCRIV CI",
+   "cours_classeur_0912": 1360.0,
+   "cours_officiel_0912": 1360,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.37,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 1345.0,
+    "officiel": 1355
+   }
+  },
+  {
+   "sym": "SDCC",
+   "nom_classeur": "SODECI",
+   "cours_classeur_0912": 10450.0,
+   "cours_officiel_0912": 10450,
+   "ecart_pct": 0.0,
+   "var_officielle": 1.75,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 10395.0,
+    "officiel": 10270
+   }
+  },
+  {
+   "sym": "BOAC",
+   "nom_classeur": "BOA CI",
+   "cours_classeur_0912": 11650.0,
+   "cours_officiel_0912": 11650,
+   "ecart_pct": 0.0,
+   "var_officielle": -1.23,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 11650.0,
+    "officiel": 11795
+   }
+  },
+  {
+   "sym": "NSBC",
+   "nom_classeur": "NSIA",
+   "cours_classeur_0912": 16695.0,
+   "cours_officiel_0912": 16695,
+   "ecart_pct": 0.0,
+   "var_officielle": -1.77,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 16700.0,
+    "officiel": 16995
+   }
+  },
+  {
+   "sym": "BOAS",
+   "nom_classeur": "BOA SN",
+   "cours_classeur_0912": 7910.0,
+   "cours_officiel_0912": 7910,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 8000.0,
+    "officiel": 7910
+   }
+  },
+  {
+   "sym": "BICB",
+   "nom_classeur": "BIIC BN",
+   "cours_classeur_0912": 7200.0,
+   "cours_officiel_0912": 7200,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.42,
+   "correction_veille": null
+  },
+  {
+   "sym": "BOABF",
+   "nom_classeur": "BOA BF",
+   "cours_classeur_0912": 7890.0,
+   "cours_officiel_0912": 7890,
+   "ecart_pct": 0.0,
+   "var_officielle": 3.82,
+   "correction_veille": null
+  },
+  {
+   "sym": "ORGT",
+   "nom_classeur": "ORAGROUP",
+   "cours_classeur_0912": 2780.0,
+   "cours_officiel_0912": 2780,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 2820.0,
+    "officiel": 2780
+   }
+  },
+  {
+   "sym": "ONTBF",
+   "nom_classeur": "ONATEL BF",
+   "cours_classeur_0912": 2875.0,
+   "cours_officiel_0912": 2875,
+   "ecart_pct": 0.0,
+   "var_officielle": -0.17,
+   "correction_veille": null
+  },
+  {
+   "sym": "SOGC",
+   "nom_classeur": "SOGB",
+   "cours_classeur_0912": 7800.0,
+   "cours_officiel_0912": 7800,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 7845.0,
+    "officiel": 7800
+   }
+  },
+  {
+   "sym": "PALC",
+   "nom_classeur": "PALM CI",
+   "cours_classeur_0912": 7500.0,
+   "cours_officiel_0912": 7500,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.67,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 7315.0,
+    "officiel": 7450
+   }
+  },
+  {
+   "sym": "FTSC",
+   "nom_classeur": "FILTISAC",
+   "cours_classeur_0912": 1570.0,
+   "cours_officiel_0912": 1570,
+   "ecart_pct": 0.0,
+   "var_officielle": 2.61,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 1505.0,
+    "officiel": 1530
+   }
+  },
+  {
+   "sym": "BICC",
+   "nom_classeur": "BICICI",
+   "cours_classeur_0912": 28900.0,
+   "cours_officiel_0912": 28900,
+   "ecart_pct": 0.0,
+   "var_officielle": 1.39,
+   "correction_veille": null
+  },
+  {
+   "sym": "SLBC",
+   "nom_classeur": "SOLIBRA",
+   "cours_classeur_0912": 38000.0,
+   "cours_officiel_0912": 38000,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "SIVC",
+   "nom_classeur": "ERIUM CI",
+   "cours_classeur_0912": 1500.0,
+   "cours_officiel_0912": 1500,
+   "ecart_pct": 0.0,
+   "var_officielle": 3.45,
+   "correction_veille": null
+  },
+  {
+   "sym": "BOAM",
+   "nom_classeur": "BOA ML",
+   "cours_classeur_0912": 5695.0,
+   "cours_officiel_0912": 5695,
+   "ecart_pct": 0.0,
+   "var_officielle": 3.55,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 5595.0,
+    "officiel": 5500
+   }
+  },
+  {
+   "sym": "BOAN",
+   "nom_classeur": "BOA NG",
+   "cours_classeur_0912": 4495.0,
+   "cours_officiel_0912": 4495,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.78,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 4440.0,
+    "officiel": 4460
+   }
+  },
+  {
+   "sym": "BNBC",
+   "nom_classeur": "BERNABE CI",
+   "cours_classeur_0912": 1860.0,
+   "cours_officiel_0912": 1860,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 1880.0,
+    "officiel": 1860
+   }
+  },
+  {
+   "sym": "BBGC",
+   "nom_classeur": "BRIDGE BANK",
+   "cours_classeur_0912": 7750.0,
+   "cours_officiel_0912": 7750,
+   "ecart_pct": 0.0,
+   "var_officielle": -3.73,
+   "correction_veille": null
+  },
+  {
+   "sym": "CFAC",
+   "nom_classeur": "CFAO CI",
+   "cours_classeur_0912": 1195.0,
+   "cours_officiel_0912": 1195,
+   "ecart_pct": 0.0,
+   "var_officielle": -7.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "LNBB",
+   "nom_classeur": "LNB",
+   "cours_classeur_0912": 3775.0,
+   "cours_officiel_0912": 3775,
+   "ecart_pct": 0.0,
+   "var_officielle": -0.53,
+   "correction_veille": null
+  },
+  {
+   "sym": "SAFC",
+   "nom_classeur": "SAFCA CI",
+   "cours_classeur_0912": 3200.0,
+   "cours_officiel_0912": 3200,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 3220.0,
+    "officiel": 3200
+   }
+  },
+  {
+   "sym": "ABJC",
+   "nom_classeur": "SERVAIR CI",
+   "cours_classeur_0912": 2590.0,
+   "cours_officiel_0912": 2590,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "STAC",
+   "nom_classeur": "SETAO CI",
+   "cours_classeur_0912": 2150.0,
+   "cours_officiel_0912": 2150,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "CABC",
+   "nom_classeur": "SICABLE CI",
+   "cours_classeur_0912": 2500.0,
+   "cours_officiel_0912": 2500,
+   "ecart_pct": 0.0,
+   "var_officielle": 4.17,
+   "correction_veille": null
+  },
+  {
+   "sym": "STBC",
+   "nom_classeur": "SITAB",
+   "cours_classeur_0912": 20105.0,
+   "cours_officiel_0912": 20105,
+   "ecart_pct": 0.0,
+   "var_officielle": -3.16,
+   "correction_veille": null
+  },
+  {
+   "sym": "SMBC",
+   "nom_classeur": "SMB CI",
+   "cours_classeur_0912": 17800.0,
+   "cours_officiel_0912": 17800,
+   "ecart_pct": 0.0,
+   "var_officielle": 2.77,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 17500.0,
+    "officiel": 17320
+   }
+  },
+  {
+   "sym": "PRSC",
+   "nom_classeur": "TRACTAFRIC",
+   "cours_classeur_0912": 3800.0,
+   "cours_officiel_0912": 3800,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "UNLC",
+   "nom_classeur": "UNILEVER CI",
+   "cours_classeur_0912": 43000.0,
+   "cours_officiel_0912": 43000,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.0,
+   "correction_veille": null
+  },
+  {
+   "sym": "UNXC",
+   "nom_classeur": "UNIWAX CI",
+   "cours_classeur_0912": 1805.0,
+   "cours_officiel_0912": 1805,
+   "ecart_pct": 0.0,
+   "var_officielle": 0.28,
+   "correction_veille": {
+    "date": "08/12",
+    "classeur": 1830.0,
+    "officiel": 1800
+   }
+  }
+ ],
+ "textes_vs_image": {
+  "accroche": "SICABLE CI +4,17 % / -14,2 % 1 mois = une.json",
+  "constat": "10/10 en baisse sur 1 mois, 6 en hausse à la séance = une.json"
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB+LI ok, TikTok « Pas un conseil »",
+ "visuels_verifies_read": true
+}
