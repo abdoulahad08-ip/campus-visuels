@@ -140,7 +140,7 @@ Les autres contenus peuvent le citer (« le Thermomètre BRVM était à 51/100 m
 ## FORMATS DU 10 DÉC 2026 (validés par l'utilisateur — PRIORITAIRES) : 4 REELS + 2 CARROUSELS PAR JOUR sur Facebook (carte de la cote à 18h30 depuis le 10 déc)
 | 09h00 | REEL La une du jour (outils/reel_une.py) | Facebook Reel + TikTok + LinkedIn (vidéo) |
 | 13h00 | CARROUSEL Flash infos | Facebook + TikTok |
-| 16h00 | CARROUSEL post du jour / fiche société le jeudi | Facebook + LinkedIn (+ TikTok 09h30) |
+| 16h00 | FICHE SOCIÉTÉ DU JOUR du lundi au vendredi depuis le 11 déc (fiches/PROCEDURE.md) ; carrousel post du jour le samedi | Facebook + LinkedIn (lun–ven) ; TikTok 09h30 = version courte de la fiche |
 | 17h30 | REEL bilan de séance (outils/video_bilan.py, thème clair) | Facebook Reel + TikTok + LinkedIn (vidéo) — plus de post image du bilan |
 | 18h30 | REEL La carte de la cote (outils/reel_carte.py, carte/PROCEDURE.md) — ajouté le 10 déc à côté du bilan | Facebook Reel + TikTok |
 | 20h00 | REEL Campus Bourse : avantages / solution / fidélisation (outils/reel_produit.py) | Facebook Reel + TikTok |

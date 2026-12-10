@@ -1,4 +1,6 @@
-# Fiche société hebdomadaire — Campus Bourse (jeudi 16h00, Facebook + LinkedIn)
+# Fiche société QUOTIDIENNE — Campus Bourse (du lundi au vendredi 16h00, Facebook + LinkedIn)
+
+> **10 déc 2026, décision de l'utilisateur (« les fiches sont bien appréciées », « à partir de demain », « 6 posts par jour ») : UNE FICHE PAR JOUR OUVRABLE dès le vendredi 11 déc 2026, à 16h00 sur Facebook et LinkedIn, à la place du carrousel « post du jour ». Préparée la veille au soir (dimanche → jeudi, 18h07). Ordre et dates : fiches/ordre.csv (colonne date_publication). La version courte TikTok de la fiche du jour part à 09h30 (tâche du post du jour). Le samedi, le carrousel « post du jour » garde Facebook 16h00. Ce qui suit, quand il parle de « jeudi » ou de « semaine », s'entend désormais « chaque jour ouvrable ». Thème du jour : la leçon de la fiche suit le thème de la STRATÉGIE DU 10 DÉC (lundi indicateur expliqué, mardi comparaison, mercredi erreur fréquente, jeudi lecture long terme, vendredi dividendes) quand les chiffres s'y prêtent.**
 
 > **VIRALITÉ (7 déc 2026, demande de l'utilisateur) : applique dans CHAQUE post la section « VIRALITÉ — RÈGLES POUR TOUTES LES PLATEFORMES » en tête de campus-bourse/programme.md** (accroche ≤ 12 mots avec un fait vérifié qui surprend, une seule idée, fin = question à réponse en un mot ou appel au partage / à l'enregistrement, titre TikTok = l'accroche). Dans les gabarits imposés par ta tâche, c'est l'accroche, la 1re diapo et la question qui portent ces règles. L'exactitude et les interdits restent prioritaires.
 
