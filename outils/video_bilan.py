@@ -15,6 +15,10 @@ W, H, FPS = 1080, 1920, 30
 NUIT, EMER, CARTE, BORD = (7, 24, 19), (24, 96, 66), (15, 40, 32), (40, 74, 60)
 OR, IV, GRIS, VERT, ROUGE, NEUTRE = (232, 168, 62), (246, 241, 228), (170, 186, 178), (56, 196, 128), (240, 96, 84), (130, 146, 138)
 TAG = "Campus Bourse | La référence de l'analyse fondamentale à la BRVM"
+# Thème CLAIR par défaut depuis le 10 déc 2026 (identité commune des Reels : La une, bilan, 20h). « --sombre » = ancien thème.
+if "--sombre" not in sys.argv:
+    NUIT, EMER, CARTE, BORD = (247, 243, 234), (222, 230, 222), (255, 255, 255), (228, 221, 205)
+    OR, IV, GRIS, VERT, ROUGE, NEUTRE = (196, 134, 28), (14, 42, 35), (112, 122, 116), (31, 138, 91), (214, 72, 59), (150, 156, 150)
 
 def fr(x, d=2, signe=False):
     s = f"{abs(x):,.{d}f}".replace(",", " ").replace(".", ",").replace(" ", " ")

@@ -37,7 +37,7 @@ def wrap(d, t, f, mw):
     return L + [cur]
 
 _BG = None
-def fond(entete=True):
+def fond(entete=True, label="LA UNE DU JOUR"):
     global _BG
     if _BG is None:
         im = Image.new("RGB", (W, H), FOND); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
@@ -47,11 +47,11 @@ def fond(entete=True):
     im = _BG.copy()
     if entete:
         lg = badge(64); im.paste(lg, (56, 64), lg); d = ImageDraw.Draw(im)
-        d.text((W - 56, 96), "LA UNE DU JOUR", font=F(B, 24), fill=OR, anchor="rm")
+        d.text((W - 56, 96), label, font=F(B, 24), fill=OR, anchor="rm")
     return im
 
-def mention(d, a=1.0):
-    d.text((W // 2, H - 70), "Constats sur les cours de clôture, pas des prévisions. Pas un conseil en investissement.",
+def mention(d, a=1.0, txt="Constats sur les cours de clôture, pas des prévisions. Pas un conseil en investissement."):
+    d.text((W // 2, H - 70), txt,
            font=F(M, 19), fill=GRIS + (int(255 * a),), anchor="mm")
 
 def carte(im, box, r=28, ombre=True):
