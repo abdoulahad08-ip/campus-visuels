@@ -1,0 +1,71 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 10 décembre",
+  "title": "La Fed remonte ses taux, la BRVM *ne bronche pas*",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 10 décembre",
+   "title": "La Fed remonte ses taux. La BRVM : *+0,01 %*",
+   "body": "Mercredi 9 décembre\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Fed : taux relevés à *4,00–4,25 %*",
+   "body": "Mercredi 9 décembre · hausse de 0,25 point, la deuxième de 2026",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite *stable*",
+   "body": "486,28 points le 9 décembre (+0,01 %) · BRVM 30 : −0,07 %",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Valternative lève *44 M$*",
+   "body": "Afrique du Sud · mobilité électrique (location, batteries, recharge)"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Australie : au moins *11 entreprises* piratées",
+   "body": "Woolworths a coupé sa vente en ligne · semaine du 7 décembre",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Canva lance *Cora*, un agent IA",
+   "body": "Il crée des projets modifiables dans l'éditeur · annonce du 9 décembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "UE : la riposte commerciale *accélérée*",
+   "body": "Proposition « ReadyEU » de la Commission européenne, 9 décembre",
+   "theme": "ivoire"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Une décision à Washington n'est pas *ta séance.*",
+   "body": "Ce qui compte : ce que gagnent les sociétés que tu suis et le prix que tu paies."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
