@@ -1,4 +1,9 @@
 # Méthode de conversion Campus Bourse (décision du 23 nov 2026)
+## PRIX CONFIRMÉS (11 déc 2026, décision de l'utilisateur) — PRIORITAIRE
+Les prix restent 5 000 FCFA par mois et 50 000 FCFA par an (pas de 4 900 / 49 000). Formulation autorisée pour l'annuel :
+« 50 000 FCFA par an, soit 2 mois offerts par rapport au mensuel » (12 × 5 000 = 60 000). C'est un fait de prix, pas une promotion :
+aucune autre remise, date limite ou offre spéciale sans décision de l'utilisateur.
+
 
 > **VIRALITÉ (7 déc 2026, demande de l'utilisateur) : applique dans CHAQUE post la section « VIRALITÉ — RÈGLES POUR TOUTES LES PLATEFORMES » en tête de campus-bourse/programme.md** (accroche ≤ 12 mots avec un fait vérifié qui surprend, une seule idée, fin = question à réponse en un mot ou appel au partage / à l'enregistrement, titre TikTok = l'accroche). Dans les gabarits imposés par ta tâche, c'est l'accroche, la 1re diapo et la question qui portent ces règles. L'exactitude et les interdits restent prioritaires.
 
