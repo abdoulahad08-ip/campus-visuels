@@ -1,0 +1,77 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 11 décembre",
+  "title": "Wall Street *−2,9 %* en un jour. La BRVM : −0,52 %",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 11 décembre",
+   "title": "Wall Street *−2,9 %* en un jour. La BRVM : −0,52 %",
+   "body": "Jeudi 10 décembre\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Wall Street : le S&P 500 *−2,9 %*",
+   "body": "Jeudi 10 décembre · 474 valeurs sur 503 en baisse, au lendemain de la hausse des taux de la Fed",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite *−0,52 %*",
+   "body": "483,73 points le 10 décembre · 3,36 Md FCFA échangés · SODECI +7,13 %, plus forte hausse",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Afrique : *3,28 Md$* levés en 11 mois",
+   "body": "Janvier–novembre 2026 · +1,2 % sur un an · Bénin : 345 M$"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Nestlé : *80 M$* de rançon réclamés",
+   "body": "Le groupe confirme un vol de données d'employés, de clients et de partenaires",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "AWS : les agents IA *paient* en ligne",
+   "body": "Via Stripe, PayPal et Amazon Pay, après validation de l'acheteur",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Israël : Gadi Eisenkot *Premier ministre*",
+   "body": "Investi le 10 décembre après le vote de confiance de la Knesset · il succède à Benyamin Netanyahou",
+   "theme": "ivoire"
+  },
+  {
+   "type": "probleme",
+   "tag": "Sénégal",
+   "title": "Code des impôts : la *refonte* adoptée",
+   "body": "Conseil des ministres du 10 décembre · projet à voter par l'Assemblée nationale, visé pour 2027"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Un projet fiscal n'est pas *encore une loi.*",
+   "body": "L'impôt pèse sur le résultat net des sociétés. Attends le texte final avant de conclure."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
