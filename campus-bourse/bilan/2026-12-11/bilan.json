@@ -1,0 +1,93 @@
+{
+ "date_txt": "Vendredi 11 décembre 2026",
+ "titre": "Les extrêmes d'hier s'inversent",
+ "theme": "clair",
+ "indice": {
+  "niveau": 483.06,
+  "var_pct": -0.14,
+  "var_pts": -0.67,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06
+  ]
+ },
+ "hausses": 15,
+ "stables": 14,
+ "baisses": 19,
+ "capitaux": "1,01 Md FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": -1.94
+  },
+  {
+   "sym": "SLBC",
+   "nom": "Solibra",
+   "pts": 0.59
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "pts": 0.47
+  },
+  {
+   "sym": "ETIT",
+   "nom": "ETI",
+   "pts": -0.46
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "ABJC",
+   "nom": "Servair Abidjan",
+   "var": 7.29,
+   "detail": "Clôture 2 575 F"
+  },
+  {
+   "sym": "PALC",
+   "nom": "Palm CI",
+   "var": 3.83,
+   "detail": "Clôture 7 590 F"
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "var": 3.79,
+   "detail": "Clôture 29 995 F · 6 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "SDCC",
+   "nom": "SODECI",
+   "var": -7.46,
+   "detail": "Clôture 10 360 F · 7 MF échangés"
+  },
+  {
+   "sym": "SAFC",
+   "nom": "SAFCA CI",
+   "var": -2.97,
+   "detail": "Clôture 3 105 F"
+  },
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "var": -2.56,
+   "detail": "Clôture 19 195 F · 11 MF échangés"
+  }
+ ],
+ "lecture": "SODECI (+7,13 % jeudi, −7,46 % ce vendredi) et Servair (−7,34 %, puis +7,29 %) font demi-tour. Semaine : Composite −1,12 %.",
+ "solution": "Sur Campus Bourse, la fiche société montre 5 exercices de ROE, PER et dividendes : essai gratuit 7 jours.",
+ "accroche_video": "Hier +7,13 %, aujourd'hui −7,46 % : l'aller-retour SODECI"
+}
