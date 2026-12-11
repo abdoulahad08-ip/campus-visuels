@@ -1,0 +1,15 @@
+{
+ "accroche": "Tu choisis une action pour son dividende ?",
+ "probleme": [
+  "Un rendement affiché, sans contexte",
+  "Aucune idée de la part du bénéfice versée"
+ ],
+ "solution": "Dividende, rendement, payout et régularité sur 5 ans, en un écran",
+ "capture": "campus-bourse/20h/2026-12-11/dividende-rendement.png",
+ "benefices": [
+  "Rendement et payout déjà calculés",
+  "Régularité sur 5 exercices",
+  "Essai 7 jours sans carte bancaire"
+ ],
+ "fin": "Essai gratuit 7 jours"
+}
