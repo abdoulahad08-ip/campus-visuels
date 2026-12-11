@@ -1,0 +1,258 @@
+{
+ "seance": "2026-12-10",
+ "reference": "campus-bourse/bilan/2026-12-10/donnees.json (cours et variations officiels) ; veilles officielles 09/12, 08/12 (bilan 2026-12-09), 07/12 et 04/12 (bilan 2026-12-07)",
+ "cours_derniere_seance": "46/46 identiques au classeur (écart 0 %) ; SEMC, SICC hors classeur",
+ "anomalie": "ligne du 08/12 du classeur différente de la clôture officielle pour 26 titres : remplacée par le cours officiel ; ligne 11/12 = copie du 10/12, ignorée",
+ "corrections": [
+  [
+   "SNTS",
+   "2026-12-08",
+   4000.0,
+   3995,
+   "<0.5%"
+  ],
+  [
+   "ORAC",
+   "2026-12-08",
+   20000.0,
+   19600
+  ],
+  [
+   "SGBC",
+   "2026-12-08",
+   37075.0,
+   37370
+  ],
+  [
+   "BOAB",
+   "2026-12-08",
+   8485.0,
+   8495,
+   "<0.5%"
+  ],
+  [
+   "ETIT",
+   "2026-12-08",
+   49.0,
+   50
+  ],
+  [
+   "NTLC",
+   "2026-12-08",
+   12000.0,
+   12005,
+   "<0.5%"
+  ],
+  [
+   "SPHC",
+   "2026-12-08",
+   7650.0,
+   7600
+  ],
+  [
+   "CIEC",
+   "2026-12-08",
+   4550.0,
+   4530,
+   "<0.5%"
+  ],
+  [
+   "TTLS",
+   "2026-12-08",
+   3450.0,
+   3500
+  ],
+  [
+   "SHEC",
+   "2026-12-08",
+   2030.0,
+   2025,
+   "<0.5%"
+  ],
+  [
+   "SDSC",
+   "2026-12-08",
+   2495.0,
+   2490,
+   "<0.5%"
+  ],
+  [
+   "SCRC",
+   "2026-12-08",
+   1345.0,
+   1355
+  ],
+  [
+   "SDCC",
+   "2026-12-08",
+   10395.0,
+   10270
+  ],
+  [
+   "BOAC",
+   "2026-12-08",
+   11650.0,
+   11795
+  ],
+  [
+   "NSBC",
+   "2026-12-08",
+   16700.0,
+   16995
+  ],
+  [
+   "BOAS",
+   "2026-12-08",
+   8000.0,
+   7910
+  ],
+  [
+   "ORGT",
+   "2026-12-08",
+   2820.0,
+   2780
+  ],
+  [
+   "SOGC",
+   "2026-12-08",
+   7845.0,
+   7800
+  ],
+  [
+   "PALC",
+   "2026-12-08",
+   7315.0,
+   7450
+  ],
+  [
+   "FTSC",
+   "2026-12-08",
+   1505.0,
+   1530
+  ],
+  [
+   "BOAM",
+   "2026-12-08",
+   5595.0,
+   5500
+  ],
+  [
+   "BOAN",
+   "2026-12-08",
+   4440.0,
+   4460,
+   "<0.5%"
+  ],
+  [
+   "BNBC",
+   "2026-12-08",
+   1880.0,
+   1860
+  ],
+  [
+   "SAFC",
+   "2026-12-08",
+   3220.0,
+   3200
+  ],
+  [
+   "SMBC",
+   "2026-12-08",
+   17500.0,
+   17320
+  ],
+  [
+   "UNXC",
+   "2026-12-08",
+   1830.0,
+   1800
+  ]
+ ],
+ "fenetre": "20 cours, du 13/11 au 10/12 (19 séances)",
+ "selection": [
+  [
+   "ABJC",
+   "Servair CI",
+   2400.0,
+   -7.34,
+   -25.47
+  ],
+  [
+   "SDCC",
+   "SODECI",
+   11195.0,
+   7.13,
+   -9.72
+  ],
+  [
+   "CFAC",
+   "CFAO CI",
+   1250.0,
+   4.6,
+   -0.79
+  ],
+  [
+   "NTLC",
+   "Nestlé CI",
+   12150.0,
+   -4.33,
+   -7.6
+  ],
+  [
+   "PRSC",
+   "Tractafric",
+   3650.0,
+   -3.95,
+   -3.69
+  ],
+  [
+   "SIVC",
+   "Erium CI",
+   1550.0,
+   3.33,
+   -8.82
+  ],
+  [
+   "PALC",
+   "Palm CI",
+   7310.0,
+   -2.53,
+   -4.38
+  ],
+  [
+   "SNTS",
+   "Sonatel",
+   3905.0,
+   -2.13,
+   -4.99
+  ],
+  [
+   "ETIT",
+   "ETI",
+   51.0,
+   2.0,
+   -13.56
+  ],
+  [
+   "SPHC",
+   "SAPH CI",
+   7500.0,
+   -1.96,
+   -6.13
+  ]
+ ],
+ "variations_recalculees": "identiques aux variations officielles (écart < 0,01)",
+ "accroche_reel": "ETI +2,00 % séance / −13,6 % 1 mois (choisir_accroche : plus gros écart mensuel parmi les sens inverses) = textes",
+ "constat": "10/10 en baisse sur 1 mois, 4 en hausse à la séance ; Servair CI 2 400 F = plus bas des 20 cours",
+ "thermo": {
+  "score": 47.88,
+  "zone": "TIÈDE",
+  "n_above": 23,
+  "n": 46
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok, TikTok « Pas un conseil »",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
