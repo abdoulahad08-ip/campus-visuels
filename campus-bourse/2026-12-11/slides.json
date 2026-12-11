@@ -1,0 +1,58 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "ivoire",
+   "tag": "Fiche société",
+   "title": "Sonatel : bénéfice *+62 %*, dividende *+24 %*",
+   "body": "Cours du 10 déc. : 3 905 FCFA. Où est passée la différence ?"
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Le chiffre d'affaires",
+   "title": "Les ventes *grimpent*",
+   "big": "+44 %",
+   "body": "1 334,9 Md FCFA en 2021, 1 923,1 Md en 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le résultat net",
+   "title": "Le bénéfice va *plus vite*",
+   "big": "+62 %",
+   "body": "211,1 Md en 2021, 342,0 Md en 2025. Bénéfice par action : 211 F puis 342 F."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Le dividende",
+   "title": "Le dividende suit *moins vite*",
+   "big": "174 F",
+   "body": "140 F en 2021, 174 F en 2025 (+24 %). Rendement au cours de 3 905 FCFA : 4,5 %."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "La part distribuée",
+   "title": "Distribué : de 66 % à *51 %*",
+   "big": "51 %",
+   "body": "La moitié du bénéfice 2025 est versée. L'autre moitié reste dans la société."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La règle",
+   "title": "Un dividende se lit *avec le bénéfice*",
+   "body": "Avant ton prochain ordre en SGI : divise le dividende par le bénéfice par action."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "La fiche complète de *chaque société cotée*",
+   "body": "5 exercices, dividendes et part distribuée déjà calculés. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

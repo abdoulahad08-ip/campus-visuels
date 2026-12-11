@@ -1,0 +1,3 @@
+2026-12-11 — Version courte TikTok de la fiche Sonatel (SNTS)
+Chiffres : classeur v8 (Google Sheets 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8), 'Données historiques' bloc SONATEL 2021-2025 ; 'Portefeuille Titres' ligne 8, colonne SONATEL = 3 905 (séance du 10/12/2026). Identiques à campus-bourse/fiches/SNTS/fiche.json.
+Calculs Python : CA +44,1 % ; RN +62,0 % ; BNPA +62,0 % ; dividende +24,3 % ; payout 66,3 % (2021) -> 50,9 % (2025) ; rendement 4,46 % ; PER 11,4x.
