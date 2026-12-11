@@ -1,0 +1,3 @@
+- Calcul arithmétique interne (Python) : remontée nécessaire = 1/(1−d) − 1 ; d = 10 % → 11,11 % ; 20 % → 25 % ; 30 % → 42,86 % ; 50 % → 100 %.
+- Exemples chiffrés pédagogiques (100 000 FCFA, ligne à 10 %) annoncés comme calcul, aucune société nommée.
+- Fonctionnalité : programme.md « Fonctionnalités réelles » (Mon portefeuille, alerte de concentration sectorielle, plafond prudentiel 35 %).

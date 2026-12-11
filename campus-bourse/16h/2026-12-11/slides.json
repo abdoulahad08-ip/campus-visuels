@@ -1,0 +1,53 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Mentalité d'investisseur",
+   "title": "−50 % exige *+100 %* pour revenir",
+   "body": "Perdre et regagner ne sont pas symétriques. Le calcul tient en deux lignes."
+  },
+  {
+   "type": "resultat",
+   "tag": "Le calcul",
+   "title": "Pour revenir, il faut *doubler*",
+   "big": "+100 %",
+   "body": "100 000 FCFA placés, cours −50 % : il reste 50 000. Il faut regagner 50 000, soit +100 %."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "Le barème",
+   "title": "Plus la chute est forte, *plus* la remontée est longue",
+   "body": "−10 % : il faut +11 %. −20 % : +25 %. −30 % : +43 %. −50 % : +100 %."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Tout miser sur *un seul titre*",
+   "body": "Ce titre chute de 50 % : toute ton épargne perd 50 %. S'il pèse 10 % : −5 % seulement."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "L'erreur de comportement",
+   "title": "Vendre dans la panique *fige* la perte",
+   "body": "Avant de vendre, relis les comptes. Le cours a chuté, mais l'entreprise a-t-elle changé ?"
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La règle",
+   "title": "Fixe le poids maximal de *chaque ligne*",
+   "body": "Écris avant d'acheter ta part maximale par titre et par secteur. Puis respecte-la."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Protège ton épargne *avant* la chute.",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
