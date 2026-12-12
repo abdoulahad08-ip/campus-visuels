@@ -1,0 +1,77 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 12 décembre",
+  "title": "Le Sénégal emprunte à plus de *8 %*. Et ton dividende ?",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 12 décembre",
+   "title": "Le Sénégal emprunte à plus de *8 %*. Et ton dividende ?",
+   "body": "Vendredi 11 décembre\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Pétrole : le WTI *−6 %* en une séance",
+   "body": "Vendredi 11 décembre · 77 $ le baril, au plus bas depuis début août",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite à *483,06* points",
+   "body": "Vendredi 11 décembre · −0,14 % sur la séance · 15 hausses, 19 baisses",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Afrique : *212,9 M$* levés en novembre",
+   "body": "34 % de moins qu'en octobre · fintech : 62 % des montants"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Woolworths : ventes en ligne *coupées*",
+   "body": "Australie · cyberattaque criminelle, magasins ouverts, site toujours à l'arrêt vendredi",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Databricks : des agents IA pour la *banque*",
+   "body": "10 décembre · crédit, trésorerie, anti-blanchiment, recherche en investissement",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Prêt de 45 Md€ à l'Ukraine : *reporté*",
+   "body": "Bruxelles · la décision des dirigeants de l'UE est renvoyée à janvier 2027",
+   "theme": "ivoire"
+  },
+  {
+   "type": "probleme",
+   "tag": "Sénégal",
+   "title": "Le Trésor lève *75,4 Md FCFA*",
+   "body": "Marché financier de l'UEMOA · taux moyens de 8,12 % à 8,35 % · titres de 1 à 5 ans"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Ton dividende se *compare.*",
+   "body": "Un dividende n'est jamais garanti. Compare-le au taux de l'État et vérifie qu'il est couvert par le bénéfice."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
