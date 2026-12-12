@@ -1,0 +1,5 @@
+- Classeur v8 (Google Sheets, 'Données historiques') : ECOBANK CI 2025 — RN 63,480 Md FCFA, capitaux propres 218,570 Md FCFA, ROE 29,04 % (calcul Python 63,48/218,57) ; RN 2024 57,47 → +10,46 %.
+- Recoupement : AllAfrica, 14 avril 2026 « Ecobank Côte d'Ivoire propose un dividende plus élevé après une hausse de 10,5 % de ses bénéfices » (RN 2025 63,48 Md FCFA, +10,45 %) https://fr.allafrica.com/stories/202604140186.html
+- Définition ROE : Dictionary.com (return on equity, ROE, net income / stockholders' equity, en %) https://www.dictionary.com/browse/return-on-equity ; INSEE (return on equity : capacité des capitaux propres à dégager un profit) https://www.insee.fr/en/metadonnees/definition/c2058
+- « rentability » : faux ami, absent des dictionnaires anglais de référence ; équivalents : return, profitability.
+- Fonctionnalité : programme.md « Fonctionnalités réelles » (ratios PER, ROE, PEG ; comptes de 5 exercices).

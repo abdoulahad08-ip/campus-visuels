@@ -1,0 +1,53 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Anglais financier",
+   "title": "*Return on equity* : 29 %",
+   "body": "Ecobank CI, exercice 2025. Tu sais ce que ce chiffre mesure ?"
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Le mot",
+   "title": "Return on equity = *rentabilité des capitaux propres*",
+   "body": "Abrégé ROE. Formule : net income ÷ shareholders' equity, soit résultat net ÷ capitaux propres."
+  },
+  {
+   "type": "resultat",
+   "tag": "Le vrai cas BRVM",
+   "title": "Ecobank CI, *exercice 2025*",
+   "big": "29 %",
+   "body": "Net income : 63,5 Md FCFA. Shareholders' equity : 218,6 Md FCFA. Soit 29 FCFA gagnés pour 100 FCFA."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "« Rentability » *n'existe pas* en anglais",
+   "body": "Dis « return » ou « profitability ». Et un ROE élevé peut venir de la dette : vérifie-la aussi."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "À toi",
+   "title": "Traduis cette phrase *en anglais*",
+   "body": "« Le résultat net a augmenté de 10,5 % en 2025. » Écris ta réponse en commentaire."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La correction",
+   "title": "*Net income rose by* 10.5% in 2025.",
+   "body": "Résultat net = net income. Augmenter de = rise by. Jamais « of » devant l'écart."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Le ROE de chaque société, *sur 5 exercices.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
