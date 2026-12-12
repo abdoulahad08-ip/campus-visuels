@@ -1,0 +1,57 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "ivoire",
+   "tag": "L'erreur qui coûte cher",
+   "title": "BRVM : *+7,8 %* en une semaine… puis *−1,1 %*",
+   "body": "Indice Composite : 453,34 le 27 nov., 488,53 le 4 déc., 483,06 le 11 déc."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Le piège",
+   "title": "Acheter *dans l'élan*",
+   "body": "Les cours montent, tout le monde en parle : on achète pour ne pas rater le train."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Exemple fictif",
+   "title": "Même société, *même bénéfice*",
+   "big": "PER 10,8",
+   "body": "Cours de 10 000 à 10 780 FCFA (+7,8 %), bénéfice inchangé à 1 000 FCFA : PER 10 avant."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Exemple fictif",
+   "title": "Le dividende *rapporte moins*",
+   "big": "4,6 %",
+   "body": "Dividende de 500 FCFA : 5,0 % du cours avant la hausse, 4,6 % après."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le constat",
+   "title": "Une semaine ne fait *pas une tendance*",
+   "big": "−1,1 %",
+   "body": "L'indice acheté à la clôture du 4 déc. était à −1,1 % une semaine plus tard."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La règle",
+   "title": "Fixe ton prix *avant* la hausse",
+   "body": "Note le PER que tu acceptes. Au nouveau cours, recalcule-le avant de passer ton ordre."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Prépare tes ordres *à froid*",
+   "body": "Liste de suivi et ratios de chaque société cotée déjà calculés. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+Post du jour 2026-12-12 (samedi) — L'ERREUR QUI COÛTE CHER : acheter dans l'élan après une semaine de hausse (consigne rapports/consignes.md du 7 déc).
+Données réelles : classeur v8 (1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8), onglet 'Historique indices', BRVM Composite :
+27/11/2026 453,34 ; 04/12/2026 488,53 ; 11/12/2026 483,06 (dernière séance saisie 11/12/2026).
+Calculs Python : 488,53/453,34 − 1 = +7,76 % (+7,8 %) ; 483,06/488,53 − 1 = −1,12 % (−1,1 %).
+Exemple fictif : cours 10 000 → 10 780 FCFA (+7,8 %), BPA 1 000 → PER 10 → 10,78 (10,8) ; dividende 500 : 5,00 % → 4,64 % (4,6 %).
+Cible : tous (profil B prioritaire) / motivation : peur (payer trop cher, décider sous l'émotion) / déclencheur : problème / fonctionnalité : liste de suivi des points d'entrée (+ ratios calculés). [soncas: S]
+Aucune source citée dans les posts.
