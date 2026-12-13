@@ -1,0 +1,71 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 13 décembre",
+  "title": "La Fed remonte ses *taux.* La BCEAO reste à *3 %.*",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 13 décembre",
+   "title": "La Fed remonte ses *taux.* La BCEAO reste à *3 %.*",
+   "body": "La semaine du 7 au 13 décembre\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Fed : taux relevé à *4–4,25 %*",
+   "body": "Mercredi 9 décembre · hausse de 0,25 point, décision prise à l'unanimité",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : *−1,12 %* sur la semaine",
+   "body": "Composite à 483,06 points vendredi 11 décembre, contre 488,53 une semaine plus tôt",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Afrique : *3,28 Md$* levés en 11 mois",
+   "body": "Janvier à novembre 2026 · +1,2 % sur un an · 539 opérations"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Ryanair : *500 000* passagers exposés",
+   "body": "Fuite chez son prestataire de paiement · noms, contacts et références de réservation, sans données de carte",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Google : une IA qui transcrit *93* langues",
+   "body": "10 décembre · Gemini Transcribe 1, jusqu'à 8 heures d'enregistrement",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Russie-Ukraine : deux *trêves* annoncées",
+   "body": "Du 31 décembre au 2 janvier, puis du 6 au 8 janvier",
+   "theme": "ivoire"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Ton repère, c'est la *BCEAO.*",
+   "body": "Fed à 4–4,25 %, BCEAO à 3 %. Pour ton épargne en FCFA, compare le rendement d'une action au taux de ta zone."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
