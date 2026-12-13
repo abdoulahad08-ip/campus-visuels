@@ -1,0 +1,53 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Anti-arnaques bourse",
+   "title": "Signaux *gratuits*, piège payant",
+   "body": "Le 19 novembre, le régulateur boursier marocain a alerté contre un faux club d'investisseurs sur WhatsApp."
+  },
+  {
+   "type": "probleme",
+   "theme": "ivoire",
+   "tag": "La menace",
+   "title": "Étape 1 : on gagne *ta confiance*",
+   "body": "Analyses de sociétés cotées, formations gratuites, « signaux » : tout est offert dans un groupe « VIP »."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "Étape 2 : des actions *à prix cassé*",
+   "body": "On t'invite sur une plateforme. Tu vires pour des titres « décotés », gains « sans risque ». Opérations fictives."
+  },
+  {
+   "type": "probleme",
+   "theme": "or",
+   "tag": "Les signaux d'alerte",
+   "title": "4 signaux : tu *arrêtes* tout",
+   "body": "Rendement garanti. Actions sous le prix du marché. Prime pour recruter. Logo officiel copié."
+  },
+  {
+   "type": "solution",
+   "theme": "turquoise",
+   "tag": "La parade pas à pas",
+   "title": "À la BRVM, un ordre passe *par une SGI*",
+   "body": "Vérifie l'intermédiaire dans la liste des SGI agréées sur brvm.org et auprès de l'AMF-UMOA. Absent : zéro franc."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "C'est déjà arrivé ?",
+   "title": "Ne verse *plus rien*",
+   "body": "Même pour « débloquer » tes gains. Garde les captures, porte plainte, signale la plateforme à l'AMF-UMOA."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Ton meilleur signal : *les comptes officiels.*",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
