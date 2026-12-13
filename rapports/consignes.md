@@ -1,42 +1,32 @@
-# Consignes actives Campus Bourse — semaine du 7 au 13 décembre 2026
+# Consignes actives Campus Bourse — semaine du 14 au 20 décembre 2026
 
-Source : rapport du 7 déc 2026 (rapports/2026-12-07.md, couvre 30 nov-6 déc). À lire en priorité par toutes les tâches de contenu Campus Bourse. Elles complètent campus-bourse/programme.md (qui reste la règle) sans rien changer aux heures, réseaux, nombre de posts, rubriques, budget ni règles de conformité.
+Source : tableau de bord du 13 déc 2026 (rapports/2026-12-13.md, couvre 7-13 déc). À lire en priorité par toutes les tâches de contenu Campus Bourse. Elles complètent campus-bourse/programme.md (« STRATÉGIE DU 10 DÉC 2026 » et « FORMATS DU 10 DÉC 2026 » restent la règle) sans rien changer aux heures, réseaux, nombre de posts, formats, prix, budget ni règles de conformité.
 
-## 0. Alertes
-- **Ne plus jamais écrire** « un seul titre passait l'ensemble des critères », « X titres passent tous nos filtres », « 1 seul cote sous son prix max », « Découvre lequel » ni toute phrase qui annonce combien de titres « passent » le modèle : c'est un verdict de marché (publié le 2 déc dans le carrousel « modèle en 5 étapes » LinkedIn/Facebook). Pour présenter l'étape « verdict », dire ce qu'elle fait (« un modèle exigeant qui confronte le prix aux comptes ») sans résultat chiffré ni société.
-- **Mention finale obligatoire depuis le 4 déc** (Facebook, LinkedIn, X, WhatsApp, posts finance) : « Campus Bourse | La référence de l'analyse fondamentale à la BRVM » puis « Pas un conseil en investissement. », avant site/hashtags. TikTok : seulement « Pas un conseil en investissement. » avant les hashtags.
-- Signature : finir par campus-bourse/signature.txt sur LinkedIn/Facebook (y compris les posts « semaine type » et le bilan de séance), pas d'autre jeu de hashtags.
-- Zéro ligne « Source : … », aucun média ou site cité ; « 46 » jamais dans une promotion ni un CTA.
-- **Éviter cette semaine** : NSIA Banque CI, Coris Bank International (OPV close le 4 déc, cotation à venir : seulement en fait d'actualité daté, jamais comme une occasion), et toute IPO présentée comme une occasion.
-- Après chaque create_post : vérifier `status: scheduled` et `error: null` pour chaque réseau. Si un post passe en `error`, le signaler dans le rapport de la tâche (le TikTok du 3 déc 10h, audit Orange CI, est resté en erreur sans relance).
-- Le week-end compte : samedi et dimanche, chaque tâche publie comme en semaine (aucun post du système les 5 et 6 déc).
+Constat qui commande tout : **0 inscription depuis le 20 novembre** (3 comptes au total, objectif du jour ≈ 103). Le contenu attire (3 588 personnes touchées), mais personne ne crée de compte. Chaque post doit désormais pousser UNE étape : créer son compte gratuit.
 
-## 1. Accroches à multiplier (diapo 1 et 1re ligne du texte)
-- **Actu BRVM chiffrée + question sur ce que le lecteur a fait de son épargne** : « BRVM : 4 hausses d'affilée. Tu as touché à ton épargne cette semaine ? OUI / NON » = 415 vues, meilleur post TikTok depuis le lancement. Garder la structure : fait du marché en 5 mots + question OUI/NON personnelle, dès la 1re ligne.
-- **Le secteur et la question du lecteur avant les noms** pour les duels : « Huile de palme à la BRVM : 3 chiffres à lire avant le cours » = 239 vues (contre 97 pour « SGBCI vs SIB »).
-- **À réduire** : accroches A/B longues (débat dividende 117), vocabulaire anglais sans lien avec l'argent du lecteur (bull/bear 119, 0 réaction), toute 1re ligne identique d'un jour à l'autre.
+## 1. Un seul appel à l'action : créer son compte gratuit, vers une page précise
+- Dernière ligne avant la mention finale, sur TOUS les posts finance : « Crée ton compte gratuit sur campusbourse.com et ouvre … » + la page exacte liée au sujet (FB/TikTok en « tu », LinkedIn en « vous »).
+- Pages à mettre en avant cette semaine (les plus consultées après l'accueil) : **/marche** (la cote du jour, à relier à La une, au bilan et à la carte), **/top-brvm** (à relier aux sujets dividendes et secteurs), **/decider** (à relier aux erreurs et à la discipline). Fonctionnalité de la semaine (programme.md, semaine 1) : **Fiches société** → « ouvre la fiche Sonatel / ORAC / … » quand une société est citée.
+- Ne plus écrire « essai gratuit 7 jours » comme seul appel : l'étape qui manque est l'inscription, pas l'essai.
 
-## 2. Par rubrique
-- **Piliers 10h** (meilleures vues : 231/post) :
-  - Lundi 7 déc : PER bas piège (programmé). Ensuite garder l'exemple fictif chiffré.
-  - **Mardi 8 déc, DUEL : TotalEnergies Marketing CI vs Vivo Energy CI** (distribution de carburant, même secteur), uniquement sur comptes 2025 publiés (ROE, dividende, PER au cours de clôture daté). Titre par le secteur et la question du lecteur, ex. « Carburant à la BRVM : 3 chiffres à lire avant le cours ». Aucun gagnant. Si les comptes 2025 de l'une ne sont pas publiés, choisir une autre paire du même secteur.
-  - Mercredi 9 déc : bilan mi-semaine (la formule « BRVM : +/−X % en N séances. Tu as touché à ton épargne ? OUI/NON ») ; jour de la décision de la Fed : fait daté possible, sans prévision.
-  - **Jeudi 10 déc, AUDIT : Nestlé CI** (comptes 2025 publiés uniquement ; −5,94 % le 3 déc : fait daté sans interprétation). Si comptes indisponibles : SGBCI. Ne pas reprendre Orange CI (post TikTok du 3 déc en erreur : l'utilisateur décide de le relancer ou non).
-  - Vendredi 11 déc : bilan hebdo (le rebond continue ou non : rappeler « 4/5 séances ne font pas une tendance ») + rendement du dividende qui baisse quand le cours monte (déjà traité le 4 déc : un autre angle, ex. le prix payé pour 1 FCFA de bénéfice).
-  - Samedi 12 déc : erreur qui coûte cher = « acheter dans l'élan après une semaine de hausse ».
-- **FLASH 12h / 13h** (le plus faible depuis 7 semaines : 121 vues/post TikTok, 2,2 impressions/post LinkedIn) : la diapo 1 porte déjà l'info BRVM écrite comme une conséquence ; **la 1re ligne du texte TikTok doit faire pareil** si la tâche le permet (ex. « BRVM : +7,8 % en une semaine. Ce que ça change pour ton épargne. »).
-- **16h-BATISSEUR (lun/ven)** : meilleur engagement (2,56 %). Continuer la discipline appliquée à l'argent avec une question OUI/NON en 1re ligne ; prochains sujets : « investir une prime ou un 13e mois de fin d'année », « le budget des fêtes avant l'épargne ».
-- **16h-ANGLAIS (mer/sam)** : relier chaque mot à l'argent du lecteur (« dividend yield : ce que ton action te rapporte vraiment ») ; sujets non traités : payout ratio, dividend yield vs dividend, « share price fell by » vs « fell of ».
-- **16h-CYBER (mar/jeu/dim)** : les arnaques Mobile Money retiennent le plus longtemps (« même code Wave / Orange Money » : 19 s de visionnage moyen). Continuer : faux agents, SIM swap, fausses « réservations d'actions » par Mobile Money, vérifier qu'une SGI est agréée ; arnaques des fêtes de fin d'année (faux colis, fausses promotions).
-- **18h** (2,15 %, 1 commentaire) : vrai/faux et concepts chiffrés retiennent (vrai/faux dividende 141 vues, 11,8 s) ; démo fonctionnalité reliée au marché du moment (liste de suivi en période de hausse). Question à réponse d'un mot, pas de A/B long.
+## 2. Facebook : tout se joue dans les Reels
+- Les 8 Reels Facebook (bilan 17h30, carte 18h30, La une 9h, Reel produit 20h) ont fait **1 119 des 1 158 personnes touchées** ; les 27 autres posts Facebook (images, carrousels, liens) en ont touché 39 au total, souvent 1 ou 2 chacun.
+- Dans la légende des Reels : 1re ligne = le fait chiffré du jour ; dernière ligne = l'appel « Crée ton compte gratuit et ouvre /marche » (la carte de la cote a donné 4 des 6 clics de la semaine).
+- Pour les posts Facebook non vidéo (Flash 13h, fiche 16h, posts « semaine type ») : garder la grille, mais reprendre la 1re ligne la plus forte de la veille en TikTok, sans phrase d'introduction générique (« 📰 Voici les dernières 24h… » est à proscrire en 1re ligne).
 
-## 3. Faire commenter (1 commentaire TikTok sur 20 posts)
-- Question courte sur la situation du lecteur, **sur la couverture ET en 1re ligne** (« Tu as acheté cette semaine ? OUI / NON »).
-- LinkedIn : le premier commentaire (posté à la main) contient le lien et notre propre réponse.
+## 3. Sujets et accroches à refaire / à abandonner
+- **Refaire** : (a) la structure de La une « SICABLE CI : +4,17 % mercredi… mais −14,2 % sur un mois » = 560 vues TikTok, meilleur post de la semaine : variation du jour + variation sur un mois dans la même ligne ; (b) l'anti-arnaque Mobile Money concrète « Un faux cadeau de 37 000 FCFA : 503 plaintes » = 304 vues, 14,5 s de visionnage, record de la semaine : montant + nombre de victimes + le geste qui protège ; (c) le Reel produit « Tu achètes sous l'émotion quand le cours s'emballe ? » = 167 vues, 13 réactions : question sur le comportement du lecteur.
+- **Abandonner** : les accroches abstraites sur l'arnaque (« Le logo BRVM sur une offre ne prouve rien » = 24 vues) → toujours un montant et une victime ; les 1res lignes qui annoncent un format (« Voici… », « Glisse les photos ») avant l'information.
 
-## 4. Questions de la communauté à transformer en posts
-Texte des commentaires non accessible. Signaux par les vues : « la BRVM monte : je touche à mon épargne ou pas ? » (415), « comment comparer deux sociétés du même secteur » (239), « comment protéger mon Mobile Money » (temps de visionnage record), « que faire de mon dividende » (seul commentaire). Si l'utilisateur transmet des commentaires ou des messages WhatsApp, les traiter en priorité.
+## 4. Rééquilibrer les piliers (part réelle 7-13 déc → cible)
+- Actualités 40 % → 25 % ; démonstrations 25 % → 15 % ; éducation 21 % → 30 % ; analyse 13 % → 20 % ; communauté 0 % → 10 %.
+- Dans les créneaux existants : les posts « semaine type » 07h45 / 13h30 / 20h15 basculent vers l'éducation (un mécanisme, un exemple fictif chiffré) et finissent par l'appel du point 1 au lieu d'une démonstration ; les Flash et bilans gardent l'actualité mais ajoutent une leçon (« ce que ça t'apprend »).
+- Communauté (10 %) : un post par jour au plus répond à une question réelle (voir point 5), sans aucun témoignage inventé.
 
-## 5. Rappels
-- Disclaimer sur tout post finance ; ligne de promotion variée et reliée au sujet ; signature exacte selon le réseau (programme.md).
-- Fonctionnalités réelles uniquement ; jamais de verdict, score, classement Campus ni prix maximum pour une société nommée, ni de nombre de titres qui « passent » le modèle.
+## 5. Questions de la communauté à traiter
+Texte des commentaires non accessible dans Buffer (2 commentaires TikTok, 1 LinkedIn cette semaine). Signaux par les vues : « comment repérer une fausse offre Mobile Money » (304 vues), « une hausse d'un jour efface-t-elle la baisse du mois ? » (560 vues), « est-ce que j'achète sous l'émotion ? » (167 vues). Si l'utilisateur transmet des commentaires ou des messages WhatsApp, les traiter en priorité.
+
+## 6. Rappels de conformité (inchangés, échantillon de la semaine conforme)
+- 89 posts relus : mention finale et « Pas un conseil en investissement. » présentes partout, aucune ligne « Source : », aucun post en erreur dans Buffer. À maintenir.
+- Jamais de verdict, score, classement Campus ni prix maximum pour une société nommée, ni de nombre de titres qui « passent » le modèle ; aucun témoignage non vérifié ; Coris Bank CI / NSIA Banque CI seulement en fait d'actualité daté, jamais comme une occasion.
+- Après chaque create_post : vérifier `status: scheduled` et `error: null`.
