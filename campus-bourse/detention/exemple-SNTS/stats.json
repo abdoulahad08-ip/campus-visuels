@@ -1,0 +1,64 @@
+{
+ "symbole": "SNTS",
+ "debut": "20160822",
+ "fin": "20261130",
+ "mois": 121,
+ "durees": [
+  {
+   "mois": 1,
+   "label": "1 mois",
+   "periodes": 117,
+   "gagnantes": 57,
+   "part": 48.717948717948715
+  },
+  {
+   "mois": 3,
+   "label": "3 mois",
+   "periodes": 117,
+   "gagnantes": 61,
+   "part": 52.136752136752136
+  },
+  {
+   "mois": 6,
+   "label": "6 mois",
+   "periodes": 113,
+   "gagnantes": 69,
+   "part": 61.06194690265487
+  },
+  {
+   "mois": 12,
+   "label": "1 an",
+   "periodes": 107,
+   "gagnantes": 63,
+   "part": 58.87850467289719
+  },
+  {
+   "mois": 24,
+   "label": "2 ans",
+   "periodes": 95,
+   "gagnantes": 56,
+   "part": 58.94736842105263
+  },
+  {
+   "mois": 36,
+   "label": "3 ans",
+   "periodes": 83,
+   "gagnantes": 45,
+   "part": 54.21686746987952
+  },
+  {
+   "mois": 60,
+   "label": "5 ans",
+   "periodes": 60,
+   "gagnantes": 31,
+   "part": 51.666666666666664
+  },
+  {
+   "mois": 84,
+   "label": "7 ans",
+   "periodes": 39,
+   "gagnantes": 26,
+   "part": 66.66666666666667
+  }
+ ]
+}
