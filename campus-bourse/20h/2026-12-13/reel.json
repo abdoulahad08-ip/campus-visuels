@@ -1,0 +1,15 @@
+{
+ "accroche": "BRVM −1,12 % cette semaine. Et tes titres ?",
+ "probleme": [
+  "Un indice ne dit rien de tes titres",
+  "Toute la cote à vérifier, ligne par ligne"
+ ],
+ "solution": "Le Baromètre du marché : toute la cote résumée en un écran",
+ "capture": "campus-bourse/captures/sources/m_barometre.jpg",
+ "benefices": [
+  "Titres en survente (RSI < 30)",
+  "Près du plus bas ou du plus haut",
+  "Situation à chaque séance"
+ ],
+ "fin": "Essai gratuit 7 jours"
+}
