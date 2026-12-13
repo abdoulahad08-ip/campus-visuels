@@ -1,0 +1,59 @@
+{
+ "symbole": "ORAC",
+ "secteur": "Télécommunications",
+ "nom": "Orange Côte d'Ivoire",
+ "description": "Opérateur télécoms (mobile, internet, fibre, Orange Money) en Côte d'Ivoire, au Burkina Faso et au Libéria. Filiale du groupe Orange, cotée à la BRVM depuis décembre 2022.",
+ "date_cours": "11/12/2026",
+ "cours": 19195,
+ "nb_actions": 150655350,
+ "annees": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ca": [
+  965.04,
+  965.02,
+  1016.53,
+  1084.1,
+  1197.1
+ ],
+ "rn": [
+  125.421,
+  118.32,
+  110.45,
+  112.8,
+  129.1
+ ],
+ "bnpa": [
+  832.5,
+  785.37,
+  733.14,
+  748.7,
+  857.1
+ ],
+ "dividende": [
+  717.0,
+  752.76,
+  780.0,
+  660.0,
+  704.0
+ ],
+ "roe": [
+  19.24,
+  18.41,
+  17.61,
+  18.3,
+  20.93
+ ],
+ "capitaux_propres": [
+  651.85,
+  642.54,
+  627.17,
+  616.3,
+  616.7
+ ],
+ "lecture": "Le ROE passe de 17,6 % en 2023 à 20,9 % en 2025 : le bénéfice augmente de 16,9 % pendant que les capitaux propres baissent de 627 à 617 Md. Un ROE se lit toujours avec ses deux termes."
+}
