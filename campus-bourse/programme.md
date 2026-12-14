@@ -1,4 +1,10 @@
 # Campus Bourse – programme de lancement sur tous les réseaux (décision du 19 nov 2026)
+## 7 FORMATS SIGNATURE À 12H00 (validé le 14/12/2026) — PRIORITAIRE
+Voir campus-bourse/formats7/PROCEDURE.md. Lundi Enquête silencieuse (LinkedIn + Facebook), mardi Tribunal des actions
+(TikTok), mercredi Autopsie d'une erreur (Facebook + TikTok), jeudi Ce que les graphiques cachent (LinkedIn + TikTok),
+vendredi 100 000 FCFA par mois (TikTok + Facebook), samedi Test du crash (Facebook + LinkedIn), dimanche Défi 10 minutes
+(tous canaux + texte WhatsApp). Remplace la rubrique TikTok de 16h. Le Flash de 13h reste : Facebook passe à 7 posts
+les jours où le format y est publié (choix de l'utilisateur : « 12h »).
 
 Positionnement : **CAMPUS BOURSE | Maîtrisez la valorisation des actions BRVM. Investissez avec méthode.**
 Éditeur : Campus des Bâtisseurs. Site : https://campusbourse.com. WhatsApp : +221 76 760 22 22.
