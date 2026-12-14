@@ -1,0 +1,58 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "ivoire",
+   "tag": "Fiche société",
+   "title": "Orange CI : ventes *+24 %*, bénéfice *+3 %*",
+   "body": "Cinq exercices, de 2021 à 2025. Cours du 11 déc. : 19 195 FCFA."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Le chiffre d'affaires",
+   "title": "Les ventes *grimpent*",
+   "big": "+24 %",
+   "body": "965,0 Md FCFA en 2021, 1 197,1 Md en 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le résultat net",
+   "title": "Le bénéfice baisse, *puis repart*",
+   "big": "+2,9 %",
+   "body": "125,4 Md en 2021, 110,5 Md en 2023, 129,1 Md en 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Les capitaux propres",
+   "title": "Les capitaux propres *reculent*",
+   "big": "−5,4 %",
+   "body": "651,9 Md en 2021, 616,7 Md en 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le ROE",
+   "title": "Le ROE remonte à *20,9 %*",
+   "big": "20,9 %",
+   "body": "17,6 % en 2023. Bénéfice +16,9 % et capitaux propres en baisse : les deux poussent."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La règle",
+   "title": "Un ROE se lit *avec ses deux termes*",
+   "body": "Avant ton prochain ordre en SGI : le bénéfice monte-t-il, ou les capitaux propres baissent-ils ?"
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "La fiche complète de *chaque société cotée*",
+   "body": "Crée ton compte gratuit : 5 exercices, ROE et PER déjà calculés. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
