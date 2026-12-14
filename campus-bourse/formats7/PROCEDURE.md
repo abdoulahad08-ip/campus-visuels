@@ -16,7 +16,7 @@ Dividende de l'exercice 2025 : 140,39 F par action (classeur ; mise en paiement 
 'Portefeuille Titres' ligne 4) → 50 × 140,39 = 7 019,50 F BRUTS (préciser « brut, avant impôt »), soit 6,65 % du prix
 payé. Bilan au cours du jour : valeur des titres + dividende brut − 105 550 F (au 11/12 : 79 250 + 7 019,50 = 86 269,50 F,
 soit −19 280,50 F, −18,3 %). Message : il a acheté pour 7 000 F de dividende, le cours lui a coûté près de 4 fois plus.
-Si l'utilisateur n'a pas confirmé que C. a bien perçu ce dividende, écrire « le dividende auquel il avait droit ».
+CONFIRMÉ par l'utilisateur le 14/12/2026 : C. a bien TOUCHÉ ce dividende (écrire « il a touché 7 019,50 F bruts »).
 Faits vérifiés à reprendre (recalcule les cours sur le BOC le plus récent de brvm.org si possible, sinon garde ceux-ci) :
 - cours vers 595 F en juillet 2025 ; entre 2 000 et 2 310 F en juillet 2026 (déjà ×3,5 à ×4 en un an) ;
 - sommet de clôture 3 000 F le 28/08/2026 (50 titres ≈ 150 000 F, soit +44 450 F ou +42 % par rapport à son achat) ;
