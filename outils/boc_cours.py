@@ -10,6 +10,7 @@ import re, sys, os
 
 SYM = re.compile(r"^\s*(?:[A-Z]{3}\s+)?([A-Z]{3,5}[A-Z0-9]{0,2})\s{1,}(\S.*)$")
 NUM = re.compile(r"^-?\d{1,3}(?: \d{3})*(?:[.,]\d+)?$")
+ANNUEL, ANNUELS = None, {}
 PCT = re.compile(r"^(-?\d+[.,]\d+)\s?%$")
 
 def nombre(s): return float(s.replace(" ", "").replace(",", "."))
@@ -21,11 +22,15 @@ def parse_ligne(l):
     if sym in ("TOTAL", "FIN", "TEL", "BRVM", "SECTEUR") or "." in l.split()[0]: return None
     champs = [c.strip() for c in re.split(r"\s{2,}", m.group(2).strip()) if c.strip()]
     if len(champs) < 3: return None
-    nums, pct = [], None
+    nums, pct, pcts, nc = [], None, [], False
     for c in champs[1:]:
         if NUM.match(c): nums.append(nombre(c))
-        elif PCT.match(c) and pct is None: pct = nombre(PCT.match(c).group(1))
-        elif c in ("NC", "SP", "SC") and pct is None: pct = "NC"
+        elif PCT.match(c):
+            pcts.append(nombre(PCT.match(c).group(1)))
+            if pct is None and not nc: pct = pcts[-1]
+        elif c in ("NC", "SP", "SC") and pct is None: pct, nc = "NC", True
+    global ANNUEL
+    ANNUEL = (pcts[0] if nc else (pcts[1] if len(pcts) > 1 else None)) if pcts else None
     if pct is None or len(nums) < 2: return None
     if pct == "NC":
         prev = nums[0]
@@ -46,7 +51,7 @@ def lire(path):
         if sec and re.search(r"MARCHE DES ACTIONS|Symbole\s+Titre", l): sec = False
         if sec: continue
         r = parse_ligne(l)
-        if r and r[0] not in vus: vus[r[0]] = r
+        if r and r[0] not in vus: vus[r[0]] = r; ANNUELS.setdefault(date, {})[r[0]] = ANNUEL
     return date, vus
 
 if __name__ == "__main__":

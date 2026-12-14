@@ -65,36 +65,77 @@ def mois_txt(d):
     M = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
     return f"{M[int(d[4:6]) - 1]} {d[:4]}"
 
+def lecture(S):
+    D = S["durees"]; p = {r["mois"]: r for r in D}; a, z = D[0], D[-1]
+    t = f"Sur {z['label']}, {fr0(z['part'])} % des périodes se sont terminées en gain, contre {fr0(a['part'])} % sur {a['label']}."
+    bas = min(D[1:-1], key=lambda r: r["part"]) if len(D) > 2 else None
+    if bas and bas["part"] < min(a["part"], z["part"]) + 3 and bas["part"] < z["part"] - 5:
+        t += f" Le chemin n'est pas régulier : {fr0(bas['part'])} % seulement sur {bas['label']}."
+    t += " Les dividendes, non comptés ici, s'ajoutent à chaque période."
+    return t
+
+def fr0(x): return f"{x:.0f}"
+
 def affiche(sym, nom, out):
     from PIL import Image, ImageDraw
-    from reel_une import F, B, M, MB, FOND, CARTE, BORD, FORET, OR, GRIS, VERT, ROUGE, TAG, fr
-    S = stats(sym); W, H = 1080, 1350
-    im = Image.new("RGB", (W, H), FOND); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((60, 60, 470, 112), 26, fill=FORET); d.text((265, 86), "CAMPUS BOURSE · HISTOIRE", font=F(B, 24), fill=OR, anchor="mm")
-    d.text((60, 160), nom, font=F(MB, 72), fill=FORET)
-    d.text((60, 255), "Combien de périodes de détention", font=F(MB, 44), fill=FORET)
-    d.text((60, 310), "se sont terminées en gain ?", font=F(MB, 44), fill=OR)
-    d.text((60, 425), "Les dividendes, non comptés ici, s'ajoutent au résultat de chaque période.", font=F(M, 24), fill=GRIS)
-    d.text((60, 380), f"Cours de fin de mois, {mois_txt(S['debut'])} à {mois_txt(S['fin'])}, hors dividendes", font=F(M, 26), fill=GRIS)
-    D = S["durees"]; n = len(D); x0, x1, yb, yt = 70, W - 70, 1060, 545
-    bw = (x1 - x0) / n
-    d.line((x0, yb, x1, yb), fill=BORD, width=3)
-    for yy in (25, 50, 75, 100):
-        y = yb - (yb - yt) * yy / 100; d.line((x0, y, x1, y), fill=(232, 226, 212), width=1)
-        d.text((x0 - 8, y), f"{yy}", font=F(M, 18), fill=GRIS, anchor="rm")
+    from fiche_societe import F, B, M, MB, NUIT, CARTE, BORD, OR, IV, GRIS, VERT, ROUGE, FORET, TAG, fr, wrap, carte
+    from logo import badge
+    S = stats(sym); D = S["durees"]; W, H, m = 1080, 1350, 50
+    im = Image.new("RGB", (W, H), NUIT); d = ImageDraw.Draw(im, "RGBA")
+    d.rectangle((0, 0, W, 12), fill=FORET); d.rectangle((0, 12, W, 16), fill=OR)
+    tag = f"LE COURS DANS LE TEMPS · BRVM · {sym}"
+    tw = d.textlength(tag, font=F(B, 20)); d.rounded_rectangle((m, 40, m + tw + 28, 76), 10, fill=FORET)
+    d.text((m + 14, 58), tag, font=F(B, 20), fill=NUIT, anchor="lm")
+    lg = badge(80); im.paste(lg, (W - m - lg.width, 30), lg); d = ImageDraw.Draw(im, "RGBA")
+    fn = 70
+    while d.textlength(nom, font=F(MB, fn)) > W - 2 * m - 300: fn -= 2
+    d.text((m, 92), nom, font=F(MB, fn), fill=IV)
+    y = 92 + fn + 16
+    d.text((m, y), "Achat à n'importe quelle fin de mois, revente plus tard :", font=F(M, 24), fill=GRIS)
+    d.text((m, y + 34), "combien de périodes de détention se sont terminées en gain ?", font=F(B, 24), fill=OR)
+    y += 92
+    p = {r["mois"]: r for r in D}; z = D[-1]; ans = (int(S["fin"][:4]) * 12 + int(S["fin"][4:6]) - int(S["debut"][:4]) * 12 - int(S["debut"][4:6])) / 12
+    tiles = [("PÉRIODE ÉTUDIÉE", f"{ans:.0f} ans", f"{mois_txt(S['debut'])} à {mois_txt(S['fin'])}")]
+    for r in [p.get(1), p.get(12), z]:
+        if r: tiles.append((f"SUR {r['label'].upper()}", f"{fr0(r['part'])} %", f"{r['gagnantes']} sur {r['periodes']} en gain"))
+    tw_ = (W - 2 * m - 3 * 14) / 4; th = 128
+    for i, (lab, val, sub) in enumerate(tiles[:4]):
+        x0 = m + i * (tw_ + 14); carte(d, x0, y, x0 + tw_, y + th)
+        d.text((x0 + 18, y + 18), lab, font=F(B, 14), fill=GRIS)
+        d.text((x0 + 18, y + 42), val, font=F(MB, 40), fill=IV if i == 0 else (VERT if float(val.split()[0]) >= 50 else ROUGE))
+        d.text((x0 + 18, y + 96), sub, font=F(M, 15), fill=GRIS)
+    y += th + 18
+    h = 620; carte(d, m, y, W - m, y + h)
+    d.text((m + 26, y + 22), "PART DES PÉRIODES TERMINÉES EN GAIN", font=F(B, 20), fill=IV)
+    d.text((m + 26, y + 52), "selon la durée de détention", font=F(M, 17), fill=GRIS)
+    PERTE = (244, 214, 208); lx = W - m - 26
+    for lab, col in (("En perte ou stable", PERTE), ("En gain", VERT)):
+        tl = d.textlength(lab, font=F(M, 16)); d.text((lx, y + 26), lab, font=F(M, 16), fill=GRIS, anchor="ra")
+        d.rounded_rectangle((lx - tl - 24, y + 29, lx - tl - 8, y + 45), 4, fill=col); lx -= tl + 44
+    gx0, gx1, gy0, gy1 = m + 40, W - m - 30, y + 100, y + h - 74
+    n = len(D); slot = (gx1 - gx0) / n; bw = slot * 0.62
+    ym = gy1 - (gy1 - gy0) / 2
+    for xx in range(int(gx0), int(gx1) + 10, 16): d.line((xx, ym, xx + 8, ym), fill=(14, 42, 35, 120), width=2)
+    d.text((m + 8, ym), "50 %", font=F(B, 13), fill=IV, anchor="lm")
     for i, r in enumerate(D):
-        cx = x0 + bw * (i + .5); h = (yb - yt) * r["part"] / 100; k = i / max(n - 1, 1)
-        col = tuple(int(a + (b - a) * k) for a, b in zip((205, 190, 150), FORET))
-        d.rounded_rectangle((cx - bw * .34, yb - h, cx + bw * .34, yb), 10, fill=col)
-        d.text((cx, yb - h - 26), f"{fr(r['part'], 0)} %", font=F(MB, 30), fill=FORET, anchor="mm")
-        d.text((cx, yb + 32), r["label"], font=F(B, 26), fill=FORET, anchor="mm")
-        d.text((cx, yb + 64), f"{r['periodes']} pér.", font=F(M, 20), fill=GRIS, anchor="mm")
-    an = next((r for r in D if r["mois"] == 12), D[0])
-    d.rounded_rectangle((60, 1150, W - 60, 1222), 22, fill=CARTE, outline=BORD, width=2)
-    d.text((W // 2, 1186), f"Sur {an['periodes']} périodes {'d’un an' if an['mois'] == 12 else 'de ' + an['label']}, {an['gagnantes']} se sont terminées en gain.", font=F(B, 30), fill=FORET, anchor="mm")
-    d.text((W // 2, 1258), "Constat historique, pas une prévision. Le passé ne garantit pas l'avenir.", font=F(M, 24), fill=GRIS, anchor="mm")
-    d.text((W // 2, 1294), TAG, font=F(B, 20), fill=FORET, anchor="mm")
-    d.text((W // 2, 1322), "Pas un conseil en investissement.", font=F(M, 20), fill=GRIS, anchor="mm")
+        cx = gx0 + slot * (i + .5); hg = (gy1 - gy0) * r["part"] / 100
+        d.rounded_rectangle((cx - bw / 2, gy0, cx + bw / 2, gy1), 12, fill=PERTE)
+        d.rounded_rectangle((cx - bw / 2, gy1 - hg, cx + bw / 2, gy1), 12, fill=VERT)
+        if hg < gy1 - gy0 - 12: d.rectangle((cx - bw / 2, gy1 - hg, cx + bw / 2, gy1 - hg + 12), fill=VERT)
+        d.text((cx, gy1 - hg + 28), f"{fr0(r['part'])} %", font=F(MB, 26), fill=CARTE, anchor="mm")
+        d.text((cx, gy1 + 26), r["label"], font=F(B, 20), fill=IV, anchor="mm")
+        d.text((cx, gy1 + 52), f"{r['periodes']} pér.", font=F(M, 15), fill=GRIS, anchor="mm")
+    y += h + 18
+    hb = 150; d.rounded_rectangle((m, y, W - m, y + hb), 24, fill=FORET)
+    d.text((m + 28, y + 22), "LA LECTURE CAMPUS BOURSE", font=F(B, 18), fill=OR)
+    yy = y + 56
+    for ln in wrap(d, lecture(S), F(M, 22), W - 2 * m - 56)[:3]:
+        d.text((m + 28, yy), ln, font=F(M, 22), fill=NUIT); yy += 30
+    y += hb
+    d.text((m, H - 78), TAG, font=F(B, 18), fill=IV)
+    d.text((m, H - 50), "Cours de fin de mois ajustés des divisions, hors dividendes. Constat passé, pas une prévision.", font=F(M, 14), fill=GRIS)
+    d.text((m, H - 30), "Pas un conseil en investissement.", font=F(M, 14), fill=GRIS)
+    d.text((W - m, H - 66), "campusbourse.com", font=F(MB, 24), fill=IV, anchor="rm")
     im.save(out); return S
 
 if __name__ == "__main__":
