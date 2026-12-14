@@ -1,3 +1,13 @@
+# TON DES 7 FORMATS (consigne de l'utilisateur du 14/12/2026 : « Pas littérature. Ton osé, émotions et curiosité »)
+- Phrases courtes (≤ 12 mots), une idée par ligne, zéro phrase d'introduction, zéro morale en fin de texte.
+- Accroche = choc + question ouverte, ex. « Il a acheté pour 7 000 F de dividende. Le cours lui en a pris 26 000. »
+  « 105 550 F investis en juillet. Combien il en reste ? »
+- Curiosité : retenir la réponse jusqu'à la diapo 3 ou 4 (« Le vrai problème n'était pas le cours. »).
+- Émotion par les FAITS et par le lecteur (« Toi aussi tu achètes pour le dividende ? »), jamais en prêtant des
+  sentiments ou des paroles inventés à une personne réelle.
+- Oser : nommer la société et ses chiffres ; jamais de verdict, de statut, de score ni de prévision.
+- Fin : une question qui oblige à répondre (« Tu aurais acheté ? OUI ou NON »).
+
 # CONSIGNE PONCTUELLE (prioritaire) — mardi 15/12/2026 : TRIBUNAL DES ACTIONS = SIB (Société Ivoirienne de Banque), NOMMÉE
 Demande de l'utilisateur (« On doit oser », « On commence par SIB »). On nomme la société et on cite ses chiffres
 (classeur 'Données historiques', bloc SIB lignes 64-68 ; cours 'Portefeuille Titres' ligne 8, colonne SIB ; tout recalculer) :
