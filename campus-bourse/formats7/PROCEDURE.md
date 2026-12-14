@@ -1,0 +1,47 @@
+# LES 7 FORMATS SIGNATURE — 12h00 chaque jour (validés par l'utilisateur le 14/12/2026)
+
+Remplacent la rubrique TikTok de 16h (mentalité / anglais financier / anti-arnaques). Le Flash de 13h reste.
+Heure : 12h00 (Africa/Dakar = UTC+0). Visuels : carrousel (outils/carousel.py, « territoire »: « bourse »), 6 à 8 diapos.
+
+| Jour | Format | Canaux 12h00 | But |
+|---|---|---|---|
+| Lundi | L'Enquête silencieuse | LinkedIn + Facebook | crédibilité, autorité |
+| Mardi | Le Tribunal des actions | TikTok | débat en commentaires |
+| Mercredi | L'Autopsie d'une erreur | Facebook + TikTok | prise de conscience |
+| Jeudi | Ce que les graphiques cachent | LinkedIn + TikTok | supériorité de l'outil |
+| Vendredi | 100 000 FCFA par mois | TikTok + Facebook | projection de vie |
+| Samedi | Le test du crash | Facebook + LinkedIn | protection du capital |
+| Dimanche | Le défi 10 minutes par mois | Facebook + LinkedIn + TikTok + WhatsApp (texte envoyé à l'utilisateur) | conversion |
+
+## Règles propres à chaque format (NON NÉGOCIABLES, en plus de programme.md)
+1. ENQUÊTE SILENCIEUSE : 3 signaux qu'on lit dans les comptes (résultat exceptionnel / cession d'actif, réserve ou
+   changement de commissaire aux comptes, dividende supérieur au bénéfice, chiffre d'affaires en baisse avec résultat
+   en hausse…). Chaque fait = classeur ('Données historiques') ou document officiel ouvert (rapport annuel, avis BRVM),
+   source dans sources.txt. Société nommée seulement si le fait est vérifié ; sinon exemple chiffré sans nom.
+   Aucune statistique inventée (« 99 % des petits porteurs » interdit). Pas de jugement sur les dirigeants.
+2. TRIBUNAL DES ACTIONS : une société cotée (jamais celle de la fiche du jour ni d'un Tribunal des 8 dernières semaines),
+   « pièces à charge » et « pièces à décharge » = faits chiffrés du classeur. PAS DE VERDICT : la dernière diapo est
+   « Les 4 questions à te poser » + « À toi de juger. Donne ton verdict en commentaire. » Jamais Cœur / Satellite /
+   Hors portefeuille, ni statut, score, prix sécurisé pour la société nommée.
+3. AUTOPSIE D'UNE ERREUR : personnage FICTIF annoncé dès la 1re diapo (« Cas d'école — personnage fictif »). Les
+   mouvements de cours cités viennent de vraies séances (campus-bourse/historique/mensuel.csv ou bilans) SANS nommer
+   la société. Puis la même situation rejouée avec la méthode (vérifier les comptes sur 5 ans, diversifier, ne pas
+   vendre dans la panique). Aucun chiffre de perte présenté comme réel.
+4. CE QUE LES GRAPHIQUES CACHENT : la mécanique (marge de sécurité, valeur estimée, pourquoi un cours qui baisse peut
+   changer la lecture) expliquée sur une société FICTIVE (« Société X, chiffres d'exemple »). Jamais appliquée à une
+   société cotée nommée.
+5. 100 000 FCFA PAR MOIS : intérêts composés calculés en Python, versements mensuels sur 5 et 10 ans, 3 hypothèses de
+   taux affichées (ex. 3,5 %, 7 %, 10 % par an) + « Exemple pédagogique, hypothèses de taux, pas une promesse ni une
+   performance de Campus Bourse ». Objectifs de vie en FCFA. Jamais de rendement attribué au Portefeuille de Fer ni à
+   une société.
+6. TEST DU CRASH : vraies chutes historiques tirées de campus-bourse/historique/mensuel.csv (cours ajustés
+   FRACTIONNEMENTS.csv) : pire baisse d'un secteur, d'un pays, d'une société sur 1 à 12 mois. Message : concentration
+   vs diversification. Jamais de résultat du Portefeuille de Fer ni de la méthode.
+7. DÉFI 10 MINUTES : le rituel mensuel (lire la fiche, vérifier les comptes, le calendrier des dividendes, la
+   répartition) montré avec des captures de CAPTURES_AUTORISEES uniquement ; jamais « titres sous leur prix sécurisé ».
+   Le dimanche, texte WhatsApp (≤ 1 200 caractères, *gras*, lien, mention finale) envoyé à l'utilisateur.
+
+## Textes
+TikTok : ≤ 300 caractères, accroche + « Glisse 👉 » + question, « Pas un conseil en investissement. », hashtags.
+Facebook : tutoiement, 600 à 1 000 caractères, zéro littérature, CTA vers une page précise du site, mention finale,
+signature.txt. LinkedIn : vouvoiement, 900 à 1 300 caractères, mention finale, signature.txt.
