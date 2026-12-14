@@ -9,10 +9,14 @@ Satellite, Hors portefeuille, score, prix sécurisé ou « à acheter ». Derni�
 Ton verdict en commentaire. » Fiche société SIB déplacée plus tard dans ordre.csv pour éviter le doublon.
 
 # CONSIGNE PONCTUELLE (prioritaire) — mercredi 16/12/2026 : AUTOPSIE D'UNE ERREUR = CAS RÉEL « CHEIKH » (NEI-CEDA)
-Cas réel fourni par l'utilisateur le 14/12/2026 : Cheikh a acheté 50 actions NEI-CEDA (NEIC) en juillet 2026 à 2 111 F
-(105 550 F investis). On nomme NEI-CEDA et on emploie le prénom Cheikh. N'invente RIEN d'autre : pas de motif d'achat,
-pas de vente, pas d'émotion prêtée. Formulations : « Au cours du <dernière séance>, ses 50 titres valent <50 × cours> F »
-(valeur au cours, sans dire s'il a vendu).
+Cas réel fourni par l'utilisateur le 14/12/2026 : C. (INITIALE SEULEMENT, jamais le prénom) a acheté 50 actions
+NEI-CEDA (NEIC) en juillet 2026 à 2 111 F (105 550 F investis), POUR LE DIVIDENDE, et il les DÉTIENT TOUJOURS (n'a pas
+vendu). On nomme NEI-CEDA. N'invente rien d'autre (pas d'émotion prêtée, pas de citation).
+Dividende de l'exercice 2025 : 140,39 F par action (classeur ; mise en paiement indiquée le 10/09/2026 dans
+'Portefeuille Titres' ligne 4) → 50 × 140,39 = 7 019,50 F BRUTS (préciser « brut, avant impôt »), soit 6,65 % du prix
+payé. Bilan au cours du jour : valeur des titres + dividende brut − 105 550 F (au 11/12 : 79 250 + 7 019,50 = 86 269,50 F,
+soit −19 280,50 F, −18,3 %). Message : il a acheté pour 7 000 F de dividende, le cours lui a coûté près de 4 fois plus.
+Si l'utilisateur n'a pas confirmé que C. a bien perçu ce dividende, écrire « le dividende auquel il avait droit ».
 Faits vérifiés à reprendre (recalcule les cours sur le BOC le plus récent de brvm.org si possible, sinon garde ceux-ci) :
 - cours vers 595 F en juillet 2025 ; entre 2 000 et 2 310 F en juillet 2026 (déjà ×3,5 à ×4 en un an) ;
 - sommet de clôture 3 000 F le 28/08/2026 (50 titres ≈ 150 000 F, soit +44 450 F ou +42 % par rapport à son achat) ;
