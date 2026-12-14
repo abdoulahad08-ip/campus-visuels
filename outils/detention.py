@@ -51,6 +51,11 @@ def series(ajuster=True):
         ser[sym] = s
     return ser
 
+def sauts_restants(sym, seuil=1.6):
+    """Variations de plus de 60 % d'une fin de mois à la suivante qui restent après ajustement : à expliquer avant toute affiche."""
+    s = series()[sym]
+    return [(a[0], b[0], a[1], b[1]) for a, b in zip(s, s[1:]) if a[1] > 0 and (b[1] / a[1] > seuil or b[1] / a[1] < 1 / seuil)]
+
 def stats(sym):
     s = series()[sym]; idx = lambda d: int(d[:4]) * 12 + int(d[4:6]) - 1
     P = {idx(d): c for d, c in s}; n = len(P); res = []   # mois manquants : les périodes qui les touchent sont exclues
@@ -71,7 +76,11 @@ def lecture(S):
     bas = min(D[1:-1], key=lambda r: r["part"]) if len(D) > 2 else None
     if bas and bas["part"] < min(a["part"], z["part"]) + 3 and bas["part"] < z["part"] - 5:
         t += f" Le chemin n'est pas régulier : {fr0(bas['part'])} % seulement sur {bas['label']}."
-    t += " Les dividendes, non comptés ici, s'ajoutent à chaque période."
+    ans = S["mois"] / 12
+    if ans < 7:
+        t += f" Historique court ({ans:.0f} ans) : peu de cycles de marché, à lire avec prudence."
+    else:
+        t += " Les dividendes, non comptés ici, s'ajoutent à chaque période."
     return t
 
 def fr0(x): return f"{x:.0f}"
@@ -80,7 +89,10 @@ def affiche(sym, nom, out):
     from PIL import Image, ImageDraw
     from fiche_societe import F, B, M, MB, NUIT, CARTE, BORD, OR, IV, GRIS, VERT, ROUGE, FORET, TAG, fr, wrap, carte
     from logo import badge
+    R = sauts_restants(sym)
+    if R: raise SystemExit(f"PAS D'AFFICHE pour {sym} : saut(s) de cours non expliqué(s) {R} (vérifier une division / attribution dans les BOC quotidiens, puis l'ajouter à FRACTIONNEMENTS.csv)")
     S = stats(sym); D = S["durees"]; W, H, m = 1080, 1350, 50
+    if len(D) < 4: raise SystemExit(f"PAS D'AFFICHE pour {sym} : historique trop court ({S['mois']} fins de mois)")
     im = Image.new("RGB", (W, H), NUIT); d = ImageDraw.Draw(im, "RGBA")
     d.rectangle((0, 0, W, 12), fill=FORET); d.rectangle((0, 12, W, 16), fill=OR)
     tag = f"LE COURS DANS LE TEMPS · BRVM · {sym}"
