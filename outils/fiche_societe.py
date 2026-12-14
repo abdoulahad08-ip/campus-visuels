@@ -5,6 +5,7 @@ fiche.json = {
  "description":"1 à 2 lignes factuelles et vérifiées (activité, actionnaire, flottant)",
  "date_cours":"04/12/2026","cours":2450,"nb_actions":54435300,
  "annees":[2021,...,2025],"ca":[Md...],"rn":[Md...],"bnpa":[...],"dividende":[F...],"roe":[%...],"capitaux_propres":[Md...],
+ "libelle_ca":"(facultatif) « Produit net bancaire » pour les banques ; défaut « Chiffre d'affaires »",
  "lecture":"≤ 230 caractères, pédagogique, sans conseil",
  "a_retenir":["3 puces factuelles ≤ 60 caractères"]
 }
@@ -77,18 +78,20 @@ def render(c, out):
     y += th + 18
     # graphique CA / RN
     h = 400; carte(d, m, y, W - m, y + h)
-    d.text((m + 26, y + 22), "CHIFFRE D'AFFAIRES ET RÉSULTAT NET", font=F(B, 20), fill=IV)
-    d.text((m + 26 + d.textlength("CHIFFRE D'AFFAIRES ET RÉSULTAT NET  ", font=F(B, 20)), y + 24), "Md FCFA", font=F(M, 18), fill=GRIS)
+    lca = c.get("libelle_ca", "Chiffre d'affaires"); aca = "PNB" if lca.lower().startswith("produit net") else "CA"
+    tit = f"{lca.upper()} ET RÉSULTAT NET"
+    d.text((m + 26, y + 22), tit, font=F(B, 20), fill=IV)
+    d.text((m + 26 + d.textlength(tit + "  ", font=F(B, 20)), y + 24), "Md FCFA", font=F(M, 18), fill=GRIS)
     a0, a1 = c["annees"][0], c["annees"][-1]
     vca = (c["ca"][-1] / c["ca"][0] - 1) * 100; vrn = (c["rn"][-1] / c["rn"][0] - 1) * 100
     d.text((m + 26, y + 56), fr(vca, 1, True) + " %", font=F(MB, 30), fill=VERT if vca >= 0 else ROUGE)
-    d.text((m + 26 + d.textlength(fr(vca, 1, True) + " %  ", font=F(MB, 30)), y + 66), f"CA {a0}-{a1}", font=F(M, 17), fill=GRIS)
+    d.text((m + 26 + d.textlength(fr(vca, 1, True) + " %  ", font=F(MB, 30)), y + 66), f"{aca} {a0}-{a1}", font=F(M, 17), fill=GRIS)
     x2 = m + 380
     d.text((x2, y + 56), fr(vrn, 1, True) + " %", font=F(MB, 30), fill=VERT if vrn >= 0 else ROUGE)
     d.text((x2 + d.textlength(fr(vrn, 1, True) + " %  ", font=F(MB, 30)), y + 66), f"Résultat net {a0}-{a1}", font=F(M, 17), fill=GRIS)
     # légende
     lx = W - m - 26
-    for lab, col in (("Résultat net", OR), ("Chiffre d'affaires", BARRE_CA)):
+    for lab, col in (("Résultat net", OR), (lca, BARRE_CA)):
         tl = d.textlength(lab, font=F(M, 16)); d.text((lx, y + 26), lab, font=F(M, 16), fill=GRIS, anchor="ra")
         d.rectangle((lx - tl - 22, y + 30, lx - tl - 8, y + 44), fill=col); lx -= tl + 44
     gx0, gx1, gy0, gy1 = m + 40, W - m - 30, y + 120, y + h - 50

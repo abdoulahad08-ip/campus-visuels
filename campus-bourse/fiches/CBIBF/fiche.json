@@ -1,0 +1,60 @@
+{
+ "symbole": "CBIBF",
+ "secteur": "Banque",
+ "nom": "Coris Bank International",
+ "description": "Banque commerciale au Burkina Faso, filiale de Coris Holding (63,61 % du capital au 31/12/2025). Cotée à la BRVM depuis décembre 2016, flottant de 30,46 %.",
+ "date_cours": "14/12/2026",
+ "cours": 29000,
+ "nb_actions": 32000000,
+ "annees": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ca": [
+  90.298,
+  110.56,
+  125.248,
+  133.723,
+  138.986
+ ],
+ "rn": [
+  46.54,
+  56.47,
+  64.24,
+  47.93,
+  65.495
+ ],
+ "bnpa": [
+  1454.66,
+  1764.94,
+  2007.72,
+  1498.03,
+  2046.72
+ ],
+ "dividende": [
+  448.0,
+  525.0,
+  790.0,
+  555.0,
+  900.0
+ ],
+ "roe": [
+  24.52,
+  24.71,
+  23.63,
+  16.66,
+  19.81
+ ],
+ "capitaux_propres": [
+  189.81,
+  228.51,
+  271.865,
+  287.734,
+  330.548
+ ],
+ "libelle_ca": "Produit net bancaire",
+ "lecture": "En 2024, le PNB monte encore mais le résultat net recule de 25,4 % : la marge nette tombe de 51,3 % à 35,8 %, puis remonte à 47,1 % en 2025. PNB et bénéfice se comparent année par année."
+}
