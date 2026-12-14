@@ -1,0 +1,94 @@
+{
+ "date_txt": "Lundi 14 décembre 2026",
+ "titre": "Une seule valeur sauve l'indice",
+ "theme": "clair",
+ "indice": {
+  "niveau": 483.9,
+  "var_pct": 0.17,
+  "var_pts": 0.84,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9
+  ]
+ },
+ "hausses": 13,
+ "stables": 9,
+ "baisses": 26,
+ "capitaux": "1,95 Md FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": 2.69
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "pts": -0.78
+  },
+  {
+   "sym": "SNTS",
+   "nom": "Sonatel",
+   "pts": 0.64
+  },
+  {
+   "sym": "ETIT",
+   "nom": "ETI",
+   "pts": -0.46
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "ABJC",
+   "nom": "Servair Abidjan",
+   "var": 4.85,
+   "detail": "Clôture 2 700 F · 3 MF échangés"
+  },
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "var": 3.65,
+   "detail": "Clôture 19 895 F · 17 MF échangés"
+  },
+  {
+   "sym": "SPHC",
+   "nom": "SAPH CI",
+   "var": 2.03,
+   "detail": "Clôture 7 550 F · 4 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "SHEC",
+   "nom": "Vivo Energy CI",
+   "var": -6.8,
+   "detail": "Clôture 1 850 F · 7 MF échangés"
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "var": -6.15,
+   "detail": "Clôture 28 150 F · 17 MF échangés"
+  },
+  {
+   "sym": "BNBC",
+   "nom": "Bernabé CI",
+   "var": -5.32,
+   "detail": "Clôture 1 780 F"
+  }
+ ],
+ "lecture": "26 baisses, 13 hausses, et le Composite monte : selon notre estimation, Orange CI apporte environ 2,7 points, plus de 3 fois la hausse.",
+ "solution": "Sur Campus Bourse, la fiche société montre 5 exercices de ROE, PER et dividendes : essai gratuit 7 jours.",
+ "accroche_video": "26 baisses, 13 hausses… et la BRVM monte de 0,17 %"
+}
