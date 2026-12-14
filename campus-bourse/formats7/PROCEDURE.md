@@ -1,3 +1,13 @@
+# CONSIGNE PONCTUELLE (prioritaire) — mardi 15/12/2026 : TRIBUNAL DES ACTIONS = SIB (Société Ivoirienne de Banque), NOMMÉE
+Demande de l'utilisateur (« On doit oser », « On commence par SIB »). On nomme la société et on cite ses chiffres
+(classeur 'Données historiques', bloc SIB lignes 64-68 ; cours 'Portefeuille Titres' ligne 8, colonne SIB ; tout recalculer) :
+pièces à décharge (ex. résultat net 2021→2025, ROE 2025, dividende par action 2021→2025, régularité) ; pièces à charge
+(ex. une seule banque, un seul pays : concentration ; cours multiplié depuis 2022 (cours ajustés de l'attribution 1 pour 1
+du 14/11/2024) donc rendement du dividende plus bas qu'à l'époque ; dépendance au cycle du crédit) — uniquement des faits
+chiffrés ou des risques génériques du secteur, jamais d'information non vérifiée. TOUJOURS PAS DE VERDICT : jamais Cœur,
+Satellite, Hors portefeuille, score, prix sécurisé ou « à acheter ». Dernière diapo : « Coupable ou non coupable ?
+Ton verdict en commentaire. » Fiche société SIB déplacée plus tard dans ordre.csv pour éviter le doublon.
+
 # LES 7 FORMATS SIGNATURE — 12h00 chaque jour (validés par l'utilisateur le 14/12/2026)
 
 Remplacent la rubrique TikTok de 16h (mentalité / anglais financier / anti-arnaques). Le Flash de 13h reste.

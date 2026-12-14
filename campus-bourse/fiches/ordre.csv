@@ -5,7 +5,7 @@ rang,date_publication,societe_classeur,statut
 4,2026-12-15,CORIS BF,programmee (CBIBF ; fb 6b203218cf79e041259b0237 | li 6b203221328c08138e48fa59)
 5,2026-12-16,SGBCI,a_faire
 6,2026-12-17,ECONBANK CI,a_faire
-7,2026-12-18,SIB,a_faire
+20,2026-12-18,NSIA,a_faire
 8,2026-12-21,BOA BN,a_faire
 9,2026-12-22,ETI,a_faire
 10,2026-12-23,NEI CEDA,a_faire
@@ -18,7 +18,7 @@ rang,date_publication,societe_classeur,statut
 17,2027-01-01,SUCRIV CI,a_faire
 18,2027-01-04,SODECI,a_faire
 19,2027-01-05,BOA CI,a_faire
-20,2027-01-06,NSIA,a_faire
+7,2027-01-06,SIB,a_faire
 21,2027-01-07,BOA SN,a_faire
 22,2027-01-08,BIIC BN,a_faire
 23,2027-01-11,BOA BF,a_faire
