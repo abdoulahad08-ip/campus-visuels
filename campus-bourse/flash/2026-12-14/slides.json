@@ -1,0 +1,71 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 14 décembre",
+  "title": "Le pétrole a perdu *6 %* en une séance.",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 14 décembre",
+   "title": "Le pétrole a perdu *6 %* en une séance.",
+   "body": "Les dernières 24h en une minute\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Brent : *−6 %* vendredi",
+   "body": "Au plus bas depuis 4 mois · 83,62 $ lundi matin",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "Tokyo : le Nikkei *+2,1 %*",
+   "body": "Lundi 14 décembre · 58 771 points, après l'enquête Tankan de la Banque du Japon",
+   "theme": "or"
+  },
+  {
+   "type": "probleme",
+   "tag": "Startup",
+   "title": "Kenya : Agrails lève *3,2 M$*",
+   "body": "Assurance paramétrique versée par mobile money · tour d'amorçage, AXIAN parmi les investisseurs"
+  },
+  {
+   "type": "resultat",
+   "tag": "Cybersécurité",
+   "title": "Nigeria : des *passeports* exposés",
+   "body": "Failles d'un portail d'immigration · l'État dit les avoir corrigées en 2025",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Côte d'Ivoire : la *5G* arrive",
+   "body": "MTN ouvre la 5G commerciale dans 19 localités · un téléphone compatible est nécessaire",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "CEDEAO : l'ECO visé pour *2027*",
+   "body": "Abuja, dimanche 13 décembre · 70e sommet, présidé par Bassirou Diomaye Faye",
+   "theme": "ivoire"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Regarde tes *secteurs*, pas le jour.",
+   "body": "Un choc de prix frappe d'abord un secteur. Vérifie le poids de chacun dans ton portefeuille."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
