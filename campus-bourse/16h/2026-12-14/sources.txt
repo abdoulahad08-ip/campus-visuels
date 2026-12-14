@@ -1,0 +1,4 @@
+- Odean T. (1998), « Are Investors Reluctant to Realize Their Losses? », Journal of Finance 53(5) : 10 000 comptes d'un courtier discount, 1987-1993 (https://faculty.haas.berkeley.edu/odean/papers/disposition/disposition.html ; résumé CFA Digest https://rpc.cfainstitute.org/research/cfa-digest/1999/05/are-investors-reluctant-to-realize-their-losses-digest-summary).
+- PGR = 0,148 et PLR = 0,098 sur l'année entière : DellaVigna (2009), « Psychology and Economics: Evidence from the Field », et Dorow (2017) https://mpra.ub.uni-muenchen.de/83354/1/MPRA_paper_83354.pdf ; Wikipédia « Disposition effect » (Shefrin & Statman 1985 ont nommé l'effet). Ratio 14,8/9,8 = 1,51.
+- Calcul interne : 8 000 × 1,25 = 10 000 → +25 % nécessaire. Exemple fictif annoncé comme tel, aucune société nommée.
+- Fonctionnalité : programme.md « Fonctionnalités réelles » (fiche entreprise, comptes de 5 exercices) ; consignes semaine 14-20 déc (créer son compte gratuit, fiches société).

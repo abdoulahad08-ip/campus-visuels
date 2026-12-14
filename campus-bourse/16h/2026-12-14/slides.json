@@ -1,0 +1,54 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Mentalité d'investisseur",
+   "title": "Tu vends tes *gagnants* trop tôt ?",
+   "body": "Et tu gardes tes perdants « en attendant ». Ce réflexe porte un nom."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Le piège",
+   "title": "L'*effet de disposition*",
+   "body": "Vendre ce qui monte pour « sécuriser ». Garder ce qui baisse pour « attendre que ça revienne »."
+  },
+  {
+   "type": "resultat",
+   "tag": "Les chiffres",
+   "title": "Gains vendus *vs* pertes vendues",
+   "big": "14,8 % vs 9,8 %",
+   "body": "Sur 10 000 comptes de particuliers étudiés, les gains sont réalisés 1,5 fois plus souvent que les pertes."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Exemple fictif",
+   "title": "Deux titres achetés *10 000 FCFA*",
+   "body": "A cote 12 000 FCFA (+20 %). B cote 8 000 FCFA (−20 %). Le réflexe : vendre A, garder B."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "L'erreur de comportement",
+   "title": "Ton prix d'achat, le marché *l'ignore*",
+   "big": "+25 %",
+   "body": "Pour revenir à 10 000 FCFA, B doit gagner 25 %. Rien ne l'y oblige."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "La règle",
+   "title": "Une seule *question* avant de vendre",
+   "body": "Si je n'avais pas ce titre, l'achèterais-je au cours actuel ? Réponds avec les comptes, pas avec ton prix."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Juge l'entreprise, *pas* ton prix d'achat.",
+   "body": "Analyse les sociétés cotées à la BRVM. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
