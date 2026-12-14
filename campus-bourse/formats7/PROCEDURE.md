@@ -8,6 +8,22 @@ chiffrés ou des risques génériques du secteur, jamais d'information non véri
 Satellite, Hors portefeuille, score, prix sécurisé ou « à acheter ». Dernière diapo : « Coupable ou non coupable ?
 Ton verdict en commentaire. » Fiche société SIB déplacée plus tard dans ordre.csv pour éviter le doublon.
 
+# CONSIGNE PONCTUELLE (prioritaire) — mercredi 16/12/2026 : AUTOPSIE D'UNE ERREUR = CAS RÉEL « CHEIKH » (NEI-CEDA)
+Cas réel fourni par l'utilisateur le 14/12/2026 : Cheikh a acheté 50 actions NEI-CEDA (NEIC) en juillet 2026 à 2 111 F
+(105 550 F investis). On nomme NEI-CEDA et on emploie le prénom Cheikh. N'invente RIEN d'autre : pas de motif d'achat,
+pas de vente, pas d'émotion prêtée. Formulations : « Au cours du <dernière séance>, ses 50 titres valent <50 × cours> F »
+(valeur au cours, sans dire s'il a vendu).
+Faits vérifiés à reprendre (recalcule les cours sur le BOC le plus récent de brvm.org si possible, sinon garde ceux-ci) :
+- cours vers 595 F en juillet 2025 ; entre 2 000 et 2 310 F en juillet 2026 (déjà ×3,5 à ×4 en un an) ;
+- sommet de clôture 3 000 F le 28/08/2026 (50 titres ≈ 150 000 F, soit +44 450 F ou +42 % par rapport à son achat) ;
+- 04/11/2026 −7,48 % puis 05/11/2026 −7,32 % ; 1 585 F le 11/12/2026 (50 titres = 79 250 F : −26 300 F, −24,9 %) ;
+- comptes (classeur 'Données historiques' NEI CEDA) : chiffre d'affaires 8,87 Md (2021) → 5,14 Md (2025), −42 % ;
+  perte de 0,76 Md en 2024 puis bénéfice de 2,04 Md en 2025 alors que le chiffre d'affaires recule encore de 24 % ;
+  dividende 0 F (exercice 2024) puis 140,39 F (exercice 2025).
+Leçon (méthode, pas de verdict) : regarder 5 ans de chiffre d'affaires avant le cours ; d'où vient le bénéfice ; ne pas
+acheter seulement parce que le cours a déjà monté ; fixer à l'avance sa règle de vente. Jamais de statut, score ou prix
+sécurisé pour NEI-CEDA. Aucune prévision sur la suite du cours.
+
 # LES 7 FORMATS SIGNATURE — 12h00 chaque jour (validés par l'utilisateur le 14/12/2026)
 
 Remplacent la rubrique TikTok de 16h (mentalité / anglais financier / anti-arnaques). Le Flash de 13h reste.
