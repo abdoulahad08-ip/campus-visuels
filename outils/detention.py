@@ -7,6 +7,7 @@ Cours HORS dividendes. Constat historique, jamais une prévision ni une note.
 
 Usage :
   python3 -I outils/detention.py --construire <dossier_txt>          -> mensuel.csv + sauts.csv (sauts > 35 % à vérifier)
+  python3 -I outils/detention.py --ajouter <AAAAMMJJ.txt>              -> ajoute un BOC de fin de mois (pdftotext -layout)
   python3 -I outils/detention.py --stats SNTS                        -> JSON des parts de périodes gagnantes
   python3 -I outils/detention.py --affiche SNTS "Sonatel" <sortie.png>
 """
@@ -32,6 +33,17 @@ def construire(dossier):
     with open(os.path.join(BASE, "sauts.csv"), "w", newline="") as f:
         w = csv.writer(f, delimiter=";"); w.writerow(["symbole", "mois_avant", "mois_apres", "cours_avant", "cours_apres", "rapport"]); w.writerows(sauts)
     print(len(rows), "cours ;", len(ser), "titres ;", len(sauts), "sauts à vérifier")
+
+def ajouter(txt):
+    """Ajoute à mensuel.csv les cours d'un BOC de fin de mois (fichier .txt nommé AAAAMMJJ.txt) s'il est plus récent."""
+    import boc_cours
+    p = os.path.join(BASE, "mensuel.csv"); dates = {r["date"] for r in csv.DictReader(open(p), delimiter=";")}
+    d, v = boc_cours.lire(txt)
+    if d in dates: print("déjà présent", d); return
+    with open(p, "a", newline="") as f:
+        w = csv.writer(f, delimiter=";")
+        for sym, (s_, c, pr, pc) in v.items(): w.writerow([d, sym, c])
+    print("ajouté", d, len(v), "titres")
 
 def fractionnements():
     p = os.path.join(BASE, "FRACTIONNEMENTS.csv"); out = {}
@@ -153,5 +165,6 @@ def affiche(sym, nom, out):
 if __name__ == "__main__":
     a = sys.argv
     if a[1] == "--construire": construire(a[2])
+    elif a[1] == "--ajouter": ajouter(a[2])
     elif a[1] == "--stats": print(json.dumps(stats(a[2]), ensure_ascii=False, indent=1))
     elif a[1] == "--affiche": print(json.dumps(affiche(a[2], a[3], a[4]), ensure_ascii=False))
