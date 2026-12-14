@@ -1,0 +1,7 @@
+Reel 20h — lundi 14 déc 2026
+Angle commercial : démo des fiches société (thème du lundi : comprendre un mécanisme financier). Fonctionnalité de la semaine 1 : Fiches société.
+Fonctionnalité : fiche société (8 sections, 3 niveaux de lecture, comptes de 5 exercices, ratios PER/ROE déjà calculés).
+Capture : captures/sources/trajectoire-5-ans.png (autorisée ; graphique CA + résultat net 2021–2025, sans nom de société), réagencée en colonne (2 rangées, même échelle) → 20h/2026-12-14/trajectoire-5-ans.png.
+Lien profond : https://campusbourse.com/titres/sonatel (slug vérifié dans programme.md).
+Réseaux : TikTok 20h00 + Reel Facebook 20h00. Fin du Reel : « Crée ton compte gratuit » (étape inscription).
+Cible : investisseur régulier / salarié patrimoine (profil B) · motivation : besoin (gagner du temps) · déclencheur : solution · soncas : C.
