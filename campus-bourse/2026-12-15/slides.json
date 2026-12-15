@@ -1,0 +1,58 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "ivoire",
+   "tag": "Fiche société",
+   "title": "Coris Bank : revenus *en hausse*, bénéfice *−25 %*",
+   "body": "Exercice 2024 comparé à 2023. Cours du 14 déc. : 29 000 FCFA."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Le produit net bancaire",
+   "title": "Les revenus de la banque *montent*",
+   "big": "+53,9 %",
+   "body": "90,3 Md FCFA en 2021, 139,0 Md en 2025. Le PNB, c'est le « chiffre d'affaires » d'une banque."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le résultat net",
+   "title": "En 2024, le bénéfice *recule*",
+   "big": "−25,4 %",
+   "body": "64,2 Md FCFA en 2023, 47,9 Md en 2024, puis 65,5 Md en 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "La marge nette",
+   "title": "En 2024, 100 F de PNB laissent *36 F* de bénéfice",
+   "big": "35,8 %",
+   "body": "C'était 51,3 % en 2023. La marge remonte à 47,1 % en 2025."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le PER",
+   "title": "Même cours, *deux PER*",
+   "big": "14,2x / 19,4x",
+   "body": "14,2x avec le bénéfice 2025, 19,4x avec celui de 2024."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La règle",
+   "title": "Compare PNB et bénéfice *de la même année*",
+   "body": "Avant ton prochain ordre en SGI, fais-le sur 5 exercices. Enregistre ce post pour t'en souvenir."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "La fiche complète de *chaque société cotée*",
+   "big": "campusbourse.com",
+   "body": "Crée ton compte gratuit : 5 exercices, PER et ROE déjà calculés. Essai gratuit 7 jours."
+  }
+ ]
+}

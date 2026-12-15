@@ -1,0 +1,4 @@
+2026-12-15 — Version courte TikTok de la fiche Coris Bank International (CBIBF)
+Chiffres : classeur v8 (Google Sheets 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8), 'Données historiques' bloc CORIS BF 2021-2025 ; 'Portefeuille Titres' ligne 8, CORIS BF = 29 000 (séance du 14/12/2026). Relus le 15/12 ; identiques à campus-bourse/fiches/CBIBF/fiche.json.
+Calculs Python : PNB +53,9 % (90,298 -> 138,986) ; 2024 : PNB +6,8 % (125,248 -> 133,723), RN -25,4 % (64,24 -> 47,93) ; marge nette 51,3 % / 35,8 % / 47,1 % ; capitalisation 928,0 Md ; PER 14,2x (2025), 19,4x (2024).
+À vérifier : PNB 2023/2024 de la fiche émetteur = 129,2 / 131,0 (écart avec le classeur ; le sens « en hausse » reste vrai, marges ≈ 49,7 % / 36,6 %). Le +6,8 % n'est donc pas affiché dans cette version.
