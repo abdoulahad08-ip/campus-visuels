@@ -1,0 +1,78 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 15 décembre",
+  "title": "Sénégal : budget 2027 rejeté, puis appliqué par *décret.*",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 15 décembre",
+   "title": "Sénégal : budget 2027 rejeté, puis appliqué par *décret.*",
+   "body": "Les dernières 24h en une minute\nGlisse pour lire →"
+  },
+  {
+   "type": "promesse",
+   "tag": "Sénégal",
+   "title": "Le budget 2027 en vigueur par *décret*",
+   "body": "Lundi 14 décembre · les députés l'avaient rejeté le 18 novembre",
+   "theme": "ivoire"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Wall Street : le S&P 500 perd *1,15 %*",
+   "body": "Lundi 14 décembre · Nvidia recule de 3,1 %"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "Orange CI *+3,65 %*, Vivo Energy CI −6,80 %",
+   "body": "BRVM, lundi 14 décembre · Composite +0,17 %, à 483,90 points",
+   "theme": "or"
+  },
+  {
+   "type": "solution",
+   "tag": "Startup",
+   "title": "NALA rachète le britannique *Mon Remit*",
+   "body": "Fintech née en Tanzanie · annonce du 14 décembre",
+   "theme": "foret"
+  },
+  {
+   "type": "probleme",
+   "tag": "Cybersécurité",
+   "title": "Pick n Pay coupe ses ventes *en ligne*",
+   "body": "Afrique du Sud · données de 34 clients consultées, magasins ouverts",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Instagram, WhatsApp, Facebook en *panne*",
+   "body": "Nuit du 13 au 14 décembre · Meta s'est excusé",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Russie-Ukraine : *cessez-le-feu* annoncé à Noël",
+   "body": "Du 24 au 26 décembre · annonce faite au G20, en Floride",
+   "theme": "ivoire"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Le budget de l'État n'est pas le *bilan* d'une société.",
+   "body": "FMI : examen d'un programme de 2,2 Md$ attendu le 22 décembre, à confirmer. Pour tes actions, lis les comptes."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
