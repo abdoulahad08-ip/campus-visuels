@@ -1,0 +1,93 @@
+{
+ "seance": "2026-12-14",
+ "reference": "campus-bourse/bilan/2026-12-14/donnees.json ; 19 cours précédents = séries officielles corrigées de thermometre/2026-12-11/series.json (veille 11/12 = close_veille officielle, 46/46)",
+ "cours_derniere_seance": "46/46 identiques au classeur (écart 0 %) ; SEMC, SICC hors classeur",
+ "anomalie": "classeur : ligne 08/12 toujours différente des clôtures officielles (séries corrigées conservées) ; ligne 15/12 = copie du 14/12, ignorée",
+ "fenetre": "20 cours, du 17/11 au 14/12 (19 séances)",
+ "selection": [
+  [
+   "SHEC",
+   "Vivo Energy CI",
+   1850.0,
+   -6.8,
+   -11.9
+  ],
+  [
+   "BICC",
+   "BICI CI",
+   28150.0,
+   -6.15,
+   -12.58
+  ],
+  [
+   "BNBC",
+   "Bernabé CI",
+   1780.0,
+   -5.32,
+   2.89
+  ],
+  [
+   "ABJC",
+   "Servair CI",
+   2700.0,
+   4.85,
+   -12.9
+  ],
+  [
+   "FTSC",
+   "Filtisac",
+   1505.0,
+   -4.75,
+   -11.21
+  ],
+  [
+   "ORAC",
+   "Orange CI",
+   19895.0,
+   3.65,
+   -0.03
+  ],
+  [
+   "ONTBF",
+   "Onatel BF",
+   2800.0,
+   -3.28,
+   -3.45
+  ],
+  [
+   "SAFC",
+   "SAFCA CI",
+   3015.0,
+   -2.9,
+   -13.86
+  ],
+  [
+   "TTLC",
+   "TotalEnergies CI",
+   2800.0,
+   -2.61,
+   -5.08
+  ],
+  [
+   "BOAM",
+   "BOA Mali",
+   5465.0,
+   -2.41,
+   -1.62
+  ]
+ ],
+ "variations_recalculees": "identiques aux officielles (écart < 0,06)",
+ "accroche_reel": "Servair CI +4,85 % séance / −12,9 % 1 mois = textes",
+ "constat": "8/10 en baisse à la séance ; 9/10 en baisse sur 1 mois (Orange CI 19 900 → 19 895, −0,03 %) ; Bernabé CI +2,9 %",
+ "thermo": {
+  "score": 44.771542761567545,
+  "zone": "TIÈDE",
+  "n_above": 24,
+  "n": 46
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok, TikTok « Pas un conseil »",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
