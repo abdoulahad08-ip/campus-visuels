@@ -1,0 +1,15 @@
+{
+ "accroche": "Deux actions te plaisent. Laquelle étudier d'abord ?",
+ "probleme": [
+  "Deux rapports ouverts, deux présentations",
+  "Tu choisis le nom le plus connu"
+ ],
+ "solution": "Comparer met 2 sociétés face à face. Ici : l’analyse technique",
+ "capture": "campus-bourse/captures/sources/m_tendance_volatilite.jpg",
+ "benefices": [
+  "Deux sociétés face à face",
+  "Qualité, valeur et risque",
+  "La décision reste la tienne"
+ ],
+ "fin": "Essai gratuit 7 jours"
+}
