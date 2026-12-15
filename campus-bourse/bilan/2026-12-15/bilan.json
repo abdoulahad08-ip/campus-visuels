@@ -1,0 +1,95 @@
+{
+ "date_txt": "Mardi 15 décembre 2026",
+ "titre": "Retour au point de départ",
+ "theme": "clair",
+ "indice": {
+  "niveau": 485.24,
+  "var_pct": 0.28,
+  "var_pts": 1.34,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24
+  ]
+ },
+ "hausses": 17,
+ "stables": 7,
+ "baisses": 24,
+ "capitaux": "985 M FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": 2.32
+  },
+  {
+   "sym": "SNTS",
+   "nom": "Sonatel",
+   "pts": -1.91
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "pts": 0.78
+  },
+  {
+   "sym": "UNLC",
+   "nom": "Unilever CI",
+   "pts": 0.47
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "SHEC",
+   "nom": "Vivo Energy CI",
+   "var": 7.3,
+   "detail": "Clôture 1 985 F · 1,5 MF échangés"
+  },
+  {
+   "sym": "SDCC",
+   "nom": "SODECI",
+   "var": 7.29,
+   "detail": "Clôture 11 265 F · 1,6 MF échangés"
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "var": 6.54,
+   "detail": "Clôture 29 990 F · 31 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "SAFC",
+   "nom": "SAFCA CI",
+   "var": -7.13,
+   "detail": "Clôture 2 800 F · 20 MF échangés"
+  },
+  {
+   "sym": "ONTBF",
+   "nom": "Onatel BF",
+   "var": -4.29,
+   "detail": "Clôture 2 680 F · 5,3 MF échangés"
+  },
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": -3.23,
+   "detail": "Clôture 1 500 F · 1,7 MF échangés"
+  }
+ ],
+ "lecture": "Vivo Energy CI : −6,80 % lundi, +7,30 % mardi, et le cours revient à 1 985 F, comme vendredi. Effacer une baisse demande une hausse plus forte.",
+ "solution": "Sur Campus Bourse, la fiche société montre 5 exercices de ROE, PER et dividendes : essai gratuit 7 jours.",
+ "accroche_video": "−6,80 % lundi, +7,30 % mardi… et le cours n'a pas avancé"
+}
