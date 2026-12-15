@@ -146,7 +146,7 @@ def affiche(sym, nom, out):
         d.rounded_rectangle((cx - bw / 2, gy0, cx + bw / 2, gy1), 12, fill=PERTE)
         d.rounded_rectangle((cx - bw / 2, gy1 - hg, cx + bw / 2, gy1), 12, fill=VERT)
         if hg < gy1 - gy0 - 12: d.rectangle((cx - bw / 2, gy1 - hg, cx + bw / 2, gy1 - hg + 12), fill=VERT)
-        d.text((cx, gy1 - hg + 28), f"{fr0(r['part'])} %", font=F(MB, 26), fill=CARTE, anchor="mm")
+        d.text((cx, gy1 - hg + 28), f"{fr0(r['part'])} %", font=F(MB, 21 if r["part"] >= 99.5 else 26), fill=CARTE, anchor="mm")
         d.text((cx, gy1 + 26), r["label"], font=F(B, 20), fill=IV, anchor="mm")
         d.text((cx, gy1 + 52), f"{r['periodes']} pér.", font=F(M, 15), fill=GRIS, anchor="mm")
     y += h + 18

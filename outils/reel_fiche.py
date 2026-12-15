@@ -19,7 +19,7 @@ LABEL = "FICHE SOCIÉTÉ DU JOUR"
 
 def lignes(d, txt, font, mw):
     out, cur = [], ""
-    for w in txt.split():
+    for w in txt.replace(" %", "\u00a0%").split(" "):
         t = (cur + " " + w).strip()
         if d.textlength(t, font=font) <= mw: cur = t
         else: out.append(cur); cur = w

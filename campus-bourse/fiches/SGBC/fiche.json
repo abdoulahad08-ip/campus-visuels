@@ -1,0 +1,18 @@
+{
+ "symbole": "SGBC",
+ "secteur": "Banque",
+ "nom": "Société Générale CI",
+ "description": "Banque en Côte d'Ivoire, filiale de Société Générale (55,10 % du capital au 31/12/2023). Cotée à la BRVM depuis septembre 1998, flottant de 43,35 %.",
+ "date_cours": "15/12/2026",
+ "cours": 37150,
+ "nb_actions": 31111110,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [189.1, 215.1, 253.28, 263.2, 276.04],
+ "rn": [67.44, 74.61, 97.23, 101.22, 101.352],
+ "bnpa": [2167.65, 2398.24, 3125.25, 3253.76, 3257.73],
+ "dividende": [1004.93, 1107.0, 1547.1, 1639.44, 2293.28],
+ "roe": [22.11, 21.63, 24.07, 22.41, 20.47],
+ "capitaux_propres": [304.99, 345.01, 403.97, 451.72, 495.11],
+ "libelle_ca": "Produit net bancaire",
+ "lecture": "Le résultat net gagne 50,3 % entre 2021 et 2025, mais le rythme change : +30,3 % en 2023, +4,1 % en 2024, +0,1 % en 2025. Une hausse sur 5 exercices se lit toujours année par année."
+}
