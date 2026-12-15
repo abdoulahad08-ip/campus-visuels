@@ -1,0 +1,57 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "ivoire",
+   "tag": "Le Tribunal des actions",
+   "title": "SIB : bénéfice +63 %. *Cours ×3,8.*",
+   "body": "Bénéfice : 2021 à 2025.\nCours : fin 2021 au 14/12/2026.\nLe procès de l'action est ouvert."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Pièce à décharge n°1",
+   "title": "Le bénéfice monte *chaque année*",
+   "big": "De 34 à 55,6 Md",
+   "body": "En FCFA, de 2021 à 2025. En 2025, 100 F de capitaux propres ont produit 27 F de bénéfice."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Pièce à décharge n°2",
+   "title": "Le dividende n'a *jamais baissé*",
+   "big": "De 202,5 à 374 F",
+   "body": "Net par action, exercices 2021 à 2025. +85 % en quatre ans."
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Pièce à charge n°1",
+   "title": "Le cours a couru *plus vite*",
+   "big": "De 10,2 à 4,9 %",
+   "body": "Rendement net du dividende.\nFin 2021 : 202,5 F, cours 1 993 F.\n14/12/2026 : 374 F, cours 7 580 F."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Pièce à charge n°2",
+   "title": "Une banque. *Un seul pays.*",
+   "body": "Son réseau est en Côte d'Ivoire.\nSi les impayés de crédit y montent, aucun autre pays ne compense."
+  },
+  {
+   "type": "solution",
+   "theme": "or",
+   "tag": "Avant de juger",
+   "title": "Les *4 questions* à te poser",
+   "body": "1. Le bénéfice peut-il encore grandir ?\n2. 4,9 % de rendement te suffisent ?\n3. Combien de banques as-tu déjà ?\n4. Tu tiens si le cours perd 20 % ?"
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Coupable ou *non coupable* ?",
+   "body": "À toi de juger. Ton verdict en commentaire. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

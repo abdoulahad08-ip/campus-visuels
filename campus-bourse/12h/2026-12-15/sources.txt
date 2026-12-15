@@ -1,0 +1,7 @@
+SIB (SIBC) - Tribunal des actions - 15/12/2026. NON PUBLIE.
+Resultat net 34,03 (2021) 40,09 43,51 50,23 55,62 Md (2025), capitaux propres 2025 204,76 Md (ROE 27,2 %) : classeur v8 'Données historiques' lignes 64-68 ; recoupe sikafinance (fiche SIBC).
+Cours : 7 580 F (14/12/2026, 'Portefeuille Titres' ligne 8 + brvm.org) ; 31/12/2021 3 985 F brut / 2 = 1 992,5 F (historique/mensuel.csv, FRACTIONNEMENTS.csv SIBC 14/11/2024 x2).
+Dividendes NETS par action : 2021 = 405 F (avis BRVM n°106-2022) / 2 = 202,5 ; 2022 = 495 F (avis n°153-2023) / 2 = 247,5 ; 2023 = 247,5 ; 2024 = 330 ; 2025 = 374 (425 brut, IRVM 12 %, publication BRVM) ; sikafinance et fluxbourse concordants.
+ERREUR CLASSEUR : 2021, 2022, 2023 y sont a 101,25 / 123,75 / 123,75 = divises par 2 une fois de trop. Valeurs du classeur NON utilisees.
+Rendement net : 202,5/1992,5 = 10,2 % ; 374/7580 = 4,9 %. Cours x3,80. Cours hors dividendes.
+Activite en Cote d'Ivoire : fiche societe sikafinance / fluxbourse.
