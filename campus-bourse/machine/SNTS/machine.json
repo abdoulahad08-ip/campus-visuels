@@ -1,0 +1,5 @@
+{"symbole":"SNTS","nom":"Sonatel","date_achat_txt":"Fin avril 2022","prix_achat":15950,"nb_achat":6,
+ "date_fin_txt":"11 décembre 2026","prix_fin":3900,"ratio_division":10,"date_division_txt":"Octobre 2026",
+ "duree_txt":"4 ans et 7 mois",
+ "dividendes":[[2022,8400],[2023,9000],[2024,9450],[2025,9930],[2026,10440]],
+ "sources":"BOC 29/04/2022 (clôture 15 950) ; dividendes BOC : 1 400 (18/05/22), 1 500 (30/05/23), 1 575 (17/05/24), 1 655 (22/05/25), 1 740 (26/05/26) par action avant division ; division ÷10 BOC 26/10/2026 ; BOC 11/12/2026 clôture 3 900"}
