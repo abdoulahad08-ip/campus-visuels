@@ -1,3 +1,10 @@
+> **15 déc 2026 (décision de l'utilisateur, chiffres de portée à l'appui : Reels ≈ 50 à 240 personnes, posts images ≈ 2) :
+> sur FACEBOOK, la fiche part en REEL (outils/reel_fiche.py : `python3 -I outils/reel_fiche.py fiches/<SYM>/fiche.json
+> fiches/<SYM>/reel_fiche.mp4 --accroche "<1re ligne de facebook.txt>" --detention fiches/<SYM>/detention.png` ;
+> sans --detention si l'affiche est refusée), metadata {"facebook":{"type":"reel"}}, vidéo envoyée par upload_asset
+> (URL raw de reel_fiche.mp4). Dans facebook.txt, la ligne de l'image 2 devient « 🎬 À la fin du Reel : … ».
+> LINKEDIN garde les 2 images (fiche_fb.png + detention.png). Premier exemple : fiches/CBIBF/reel_fiche.mp4.**
+
 # Fiche société QUOTIDIENNE — Campus Bourse (du lundi au vendredi 16h00, Facebook + LinkedIn)
 
 > **10 déc 2026, décision de l'utilisateur (« les fiches sont bien appréciées », « à partir de demain », « 6 posts par jour ») : UNE FICHE PAR JOUR OUVRABLE dès le vendredi 11 déc 2026, à 16h00 sur Facebook et LinkedIn, à la place du carrousel « post du jour ». Préparée la veille au soir (dimanche → jeudi, 18h07). Ordre et dates : fiches/ordre.csv (colonne date_publication). La version courte TikTok de la fiche du jour part à 09h30 (tâche du post du jour). Le samedi, le carrousel « post du jour » garde Facebook 16h00. Ce qui suit, quand il parle de « jeudi » ou de « semaine », s'entend désormais « chaque jour ouvrable ». Thème du jour : la leçon de la fiche suit le thème de la STRATÉGIE DU 10 DÉC (lundi indicateur expliqué, mardi comparaison, mercredi erreur fréquente, jeudi lecture long terme, vendredi dividendes) quand les chiffres s'y prêtent.**
