@@ -1,3 +1,5 @@
+> ⚠️ TIKTOK : 4 posts par jour maximum (9h00, 12h00, 17h30, 19h/20h). Voir campus-bourse/REGLES_TIKTOK.md, qui prime sur ce fichier.
+
 # Consignes actives Campus Bourse — semaine du 14 au 20 décembre 2026
 
 Source : tableau de bord du 13 déc 2026 (rapports/2026-12-13.md, couvre 7-13 déc). À lire en priorité par toutes les tâches de contenu Campus Bourse. Elles complètent campus-bourse/programme.md (« STRATÉGIE DU 10 DÉC 2026 » et « FORMATS DU 10 DÉC 2026 » restent la règle) sans rien changer aux heures, réseaux, nombre de posts, formats, prix, budget ni règles de conformité.

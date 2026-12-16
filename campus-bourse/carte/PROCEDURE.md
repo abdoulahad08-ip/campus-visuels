@@ -6,8 +6,7 @@ Cette consigne PRIME sur toute mention de « Reel » ou de reel_carte.mp4 dans l
 - Facebook 18h30 : create_post (6b0708a98541f09ecb9f4370), metadata {"facebook":{"type":"post"}}, 3 images dans l'ordre 1-2-3
   (upload_asset par fichier, ou URL raw GitHub ?v=1), altText factuel. Même texte facebook.txt ; ajouter avant la question :
   « 3 images : la carte, l'argent, les extrêmes. »
-- TikTok 18h30 : create_post (6b022cf8ece6dfde5f4d8545) avec les 3 mêmes images (carrousel photo), tiktok.txt inchangé.
-- Si TikTok refuse les images : publier sur Facebook seulement et le signaler. Pas de Reel de remplacement.
+- TikTok : PLUS DE CARTE SUR TIKTOK depuis le 17/12 (règle des 4 posts par jour, campus-bourse/REGLES_TIKTOK.md). Facebook seulement.
 - Pas de LinkedIn. journal.csv : theme « carte-de-la-cote », format « carrousel ».
 
 # LA CARTE DE LA COTE — (ancien) Reel quotidien à 18h30 (validé par l'utilisateur le 10 déc 2026 : « à côté » du bilan)

@@ -1,3 +1,5 @@
+> ⚠️ TIKTOK : 4 posts par jour maximum (9h00, 12h00, 17h30, 19h/20h). Voir campus-bourse/REGLES_TIKTOK.md, qui prime sur ce fichier.
+
 # Campus Bourse – programme de lancement sur tous les réseaux (décision du 19 nov 2026)
 ## 7 FORMATS SIGNATURE À 12H00 (validé le 14/12/2026) — PRIORITAIRE
 Voir campus-bourse/formats7/PROCEDURE.md. Lundi Enquête silencieuse (LinkedIn + Facebook), mardi Tribunal des actions
