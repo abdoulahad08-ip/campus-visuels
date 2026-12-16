@@ -148,7 +148,7 @@ Les autres contenus peuvent le citer (« le Thermomètre BRVM était à 51/100 m
 | 13h00 | CARROUSEL Flash infos | Facebook + TikTok |
 | 16h00 | FICHE SOCIÉTÉ DU JOUR du lundi au vendredi depuis le 11 déc (fiches/PROCEDURE.md) ; carrousel post du jour le samedi | Facebook + LinkedIn (lun–ven) ; TikTok 09h30 = version courte de la fiche |
 | 17h30 | REEL bilan de séance (outils/video_bilan.py, thème clair) | Facebook Reel + TikTok + LinkedIn (vidéo) — plus de post image du bilan |
-| 18h30 | REEL La carte de la cote (outils/reel_carte.py, carte/PROCEDURE.md) — ajouté le 10 déc à côté du bilan | Facebook Reel + TikTok |
+| 18h30 | CARROUSEL La carte de la cote, 3 images 4:5 (outils/reel_carte.py --carrousel, carte/PROCEDURE.md) — Reel remplacé par un carrousel le 16/12 sur décision de l'utilisateur | Facebook (post 3 images) + TikTok (carrousel photo) |
 | 20h00 | REEL Campus Bourse : avantages / solution / fidélisation (outils/reel_produit.py) | Facebook Reel + TikTok |
 LinkedIn : 3 posts par jour (09h00 vidéo, 16h00 carrousel, 17h30 vidéo). Identité commune des Reels : fond ivoire, vert forêt, or,
 accroche lisible dès la 1re image, chiffres animés, musique douce originale DIFFÉRENTE POUR CHAQUE REEL ET CHAQUE JOUR (outils/musique_douce.py, piste(durée, nom du Reel) ; demande du 10 déc), fin logo + « Essai gratuit 7 jours » + campusbourse.com.

@@ -1,4 +1,16 @@
-# LA CARTE DE LA COTE — Reel quotidien à 18h30 (validé par l'utilisateur le 10 déc 2026 : « à côté » du bilan)
+# ⚠️ DEPUIS LE 17/12/2026 : CARROUSEL DE 3 IMAGES, PLUS DE REEL (décision de l'utilisateur le 16/12, « Carrousel seul »)
+Cette consigne PRIME sur toute mention de « Reel » ou de reel_carte.mp4 dans la tâche planifiée ou plus bas.
+- Rendu : `python3 -I outils/reel_carte.py campus-bourse/bilan/<séance>/donnees.json - --noms campus-bourse/carte/<séance>/noms.json --carrousel campus-bourse/carte/<séance>/carte`
+  → carte_1.jpg (la carte + hausses/stables/baisses), carte_2.jpg (où sont allés les capitaux), carte_3.jpg (les extrêmes + essai gratuit).
+  1080x1350 (4:5). Mêmes contrôles intégrés. Vérifier les 3 images avec Read (rien ne déborde, noms corrects). Ne pas produire de vidéo.
+- Facebook 18h30 : create_post (6b0708a98541f09ecb9f4370), metadata {"facebook":{"type":"post"}}, 3 images dans l'ordre 1-2-3
+  (upload_asset par fichier, ou URL raw GitHub ?v=1), altText factuel. Même texte facebook.txt ; ajouter avant la question :
+  « 3 images : la carte, l'argent, les extrêmes. »
+- TikTok 18h30 : create_post (6b022cf8ece6dfde5f4d8545) avec les 3 mêmes images (carrousel photo), tiktok.txt inchangé.
+- Si TikTok refuse les images : publier sur Facebook seulement et le signaler. Pas de Reel de remplacement.
+- Pas de LinkedIn. journal.csv : theme « carte-de-la-cote », format « carrousel ».
+
+# LA CARTE DE LA COTE — (ancien) Reel quotidien à 18h30 (validé par l'utilisateur le 10 déc 2026 : « à côté » du bilan)
 
 Produite par la tâche du BILAN (après le Reel de 17h30), avec le MÊME donnees.json vérifié.
 Facebook (Reel) + TikTok, jours ouvrables, 18h30 (Africa/Dakar). Pas de LinkedIn.

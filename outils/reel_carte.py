@@ -1,6 +1,6 @@
 """Reel « La carte de la cote » (1080x1920, 30 i/s, ~23 s, thème clair, musique douce originale).
 
-Usage : python3 -I outils/reel_carte.py <donnees.json> <sortie.mp4> [--noms noms.json] [--images <prefixe>] [--sans-musique]
+Usage : python3 -I outils/reel_carte.py <donnees.json> <sortie.mp4> [--noms noms.json] [--images <prefixe>] [--sans-musique]\n        python3 -I outils/reel_carte.py <donnees.json> - --noms noms.json --carrousel <prefixe>   (3 images 1080x1350 : <prefixe>_1/2/3.jpg)
 donnees.json = celui du bilan (campus-bourse/bilan/<séance>/donnees.json : date, titres[sym, var, valeur, close],
 hausses, baisses, stables, valeur_transactions_fcfa). noms.json (facultatif) = {"SYM": "Nom court"} pour les
 étiquettes des plus grosses cases et des extrêmes ; sans nom, le symbole officiel est affiché.
@@ -187,10 +187,50 @@ def main(c, out, musique=True):
                         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", t2], check=True); os.replace(t2, tmp)
     os.replace(tmp, out); shutil.rmtree(tmpd); print("ok", out)
 
+# ---- CARROUSEL 3 IMAGES (1080x1350, 4:5) — validé le 16/12/2026 : la carte part en carrousel de 3 images max ----
+HC = 1350
+def _bande(c, f, T, y0, y1):
+    """Contenu d'une scène (sans fond) entre y0 et y1, avec un masque de ce qui diffère du fond vierge."""
+    from PIL import ImageChops, ImageFilter
+    fr_ = f(c, T - .05, T).convert("RGB"); vide = fond(label=LABEL).convert("RGB")
+    diff = ImageChops.difference(fr_, vide).convert("L").point(lambda v: 255 if v > 6 else 0)
+    diff = diff.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(1.5))
+    return fr_.crop((0, y0, W, y1)), diff.crop((0, y0, W, y1))
+
+def _poser(im, bande, masque, top, bas):
+    h = bas - top; k = min(1.0, h / bande.height); w2, h2 = int(W * k), int(bande.height * k)
+    im.paste(bande.resize((w2, h2), Image.LANCZOS), ((W - w2) // 2, top + (h - h2) // 2), masque.resize((w2, h2), Image.LANCZOS))
+
+def carrousel(c, pre):
+    base = fond(label=LABEL).crop((0, 0, W, HC)); sc = dict((f.__name__, T) for f, T in SCENES)
+    def pied(d, cta=False):
+        d.text((W // 2, HC - 40), "Constats sur les cours de clôture, pas des prévisions. Pas un conseil en investissement.",
+               font=F(M, 19), fill=GRIS, anchor="mm")
+    # 1 · la carte + le décompte
+    im = base.copy(); b, m = _bande(c, s_carte, sc["s_carte"], 180, 1660); _poser(im, b, m, 140, 1120); d = ImageDraw.Draw(im)
+    parts = [(f"{c['hausses']} hausses", VERT), ("  ·  ", GRIS), (f"{c['stables']} stables", GRIS), ("  ·  ", GRIS), (f"{c['baisses']} baisses", ROUGE)]
+    fb = F(MB, 44); x = W / 2 - sum(d.textlength(t, font=fb) for t, _ in parts) / 2
+    for t, col in parts: d.text((x, 1175), t, font=fb, fill=col, anchor="lm"); x += d.textlength(t, font=fb)
+    d.text((W // 2, 1245), "Glisse pour voir où est allé l'argent", font=F(B, 30), fill=OR, anchor="mm"); pied(d)
+    im.save(f"{pre}_1.jpg", quality=92)
+    # 2 · les capitaux
+    im = base.copy(); b, m = _bande(c, s_argent, sc["s_argent"], 190, 1790); _poser(im, b, m, 140, 1265); pied(ImageDraw.Draw(im))
+    im.save(f"{pre}_2.jpg", quality=92)
+    # 3 · les extrêmes + fin
+    im = base.copy(); b, m = _bande(c, s_extremes, sc["s_extremes"], 280, 1500); _poser(im, b, m, 140, 1040); d = ImageDraw.Draw(im)
+    cta = "Essai gratuit 7 jours"; fb = F(B, 40); tw = d.textlength(cta, font=fb)
+    d.rounded_rectangle((W / 2 - tw / 2 - 50, 1065, W / 2 + tw / 2 + 50, 1145), 40, fill=FORET)
+    d.text((W / 2, 1105), cta, font=fb, fill=OR, anchor="mm")
+    d.text((W // 2, 1190), "campusbourse.com", font=F(MB, 40), fill=FORET, anchor="mm")
+    d.text((W // 2, 1245), TAG, font=F(B, 20), fill=FORET, anchor="mm"); pied(d)
+    im.save(f"{pre}_3.jpg", quality=92)
+
 if __name__ == "__main__":
     a = sys.argv; noms = json.load(open(a[a.index("--noms") + 1], encoding="utf-8")) if "--noms" in a else None
     c = preparer(a[1], noms)
-    if "--images" in a:
+    if "--carrousel" in a:
+        carrousel(c, a[a.index("--carrousel") + 1]); print("ok carrousel", c["top_n"], round(c["top_part"], 1))
+    elif "--images" in a:
         pre = a[a.index("--images") + 1]
         for k, (f, T) in enumerate(SCENES): f(c, T - .05, T).convert("RGB").save(f"{pre}_{k}.jpg", quality=88)
         print("ok", c["top_n"], round(c["top_part"], 1))
