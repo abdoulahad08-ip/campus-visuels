@@ -1,0 +1,18 @@
+{
+ "symbole": "ECOC",
+ "secteur": "Banque",
+ "nom": "Ecobank Côte d'Ivoire",
+ "description": "Banque commerciale en Côte d'Ivoire, filiale du groupe panafricain Ecobank (ETI). Cotée à la BRVM depuis décembre 2017, flottant de 20,44 %.",
+ "date_cours": "16/12/2026",
+ "cours": 14000,
+ "nb_actions": 55050600,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [90.54, 99.15, 110.18, 122.31, 132.72],
+ "rn": [34.3, 44.6, 48.1, 57.47, 63.48],
+ "bnpa": [623.14, 810.13, 873.21, 1044.08, 1153.16],
+ "dividende": [420.3, 549.0, 594.0, 707.52, 781.44],
+ "roe": [23.68, 27.24, 26.99, 28.83, 29.04],
+ "capitaux_propres": [144.82, 163.71, 178.2, 199.35, 218.57],
+ "libelle_ca": "Produit net bancaire",
+ "lecture": "Le résultat net monte chaque année, +85,1 % entre 2021 et 2025. Au 1er semestre 2026, il recule de 8,6 % sur un an. Un semestre se compare au même semestre de l'année d'avant, puis se lit avec 5 exercices."
+}
