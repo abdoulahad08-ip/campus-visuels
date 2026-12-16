@@ -1,0 +1,4 @@
+2026-12-16 — Version courte TikTok de la fiche Société Générale CI (SGBC)
+Chiffres : classeur v8 (Google Sheets 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8), 'Données historiques' A40:L44 (SGBCI 2021-2025) ; 'Portefeuille Titres' ligne 8 = 37 150 (séance du 15/12/2026). Relus le 16/12 ; identiques à fiches/SGBC/fiche.json (RN 2025 : 101,350 classeur, 101,352 fiche).
+Calculs Python : RN +50,3 % (67,44 -> 101,35) ; +10,6 / +30,3 / +4,1 / +0,1 % ; PNB 2025 +4,9 % ; dividende net 2025 +39,9 % (1 639,44 -> 2 293,28) ; part du bénéfice distribuée (dividende net / BNPA) 50,4 % -> 70,4 %.
+Dividendes nets 2022 et 2023 du classeur différents de la fiche émetteur : non utilisés ici.
