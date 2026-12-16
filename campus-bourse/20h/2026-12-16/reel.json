@@ -1,0 +1,15 @@
+{
+ "accroche": "Ton dernier achat : une décision ou une impulsion ?",
+ "probleme": [
+  "Le cours monte, alors tu achètes",
+  "Aucun prix fixé avant de passer l'ordre"
+ ],
+ "solution": "La page Décider structure ton choix. Ici : le Baromètre du marché",
+ "capture": "campus-bourse/captures/sources/m_barometre.jpg",
+ "benefices": [
+  "6 questions pour chaque titre",
+  "Un prix avec marge de sécurité",
+  "Court, moyen et long terme"
+ ],
+ "fin": "Essai gratuit 7 jours"
+}
