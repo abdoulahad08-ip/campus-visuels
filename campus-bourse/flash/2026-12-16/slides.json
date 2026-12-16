@@ -1,0 +1,77 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 16 décembre",
+  "title": "Wall Street perd *1,3 %.* La BRVM gagne *0,28 %.*",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 16 décembre",
+   "title": "Wall Street perd *1,3 %.* La BRVM gagne *0,28 %.*",
+   "body": "Les dernières 24h en une minute\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Le S&P 500 perd *1,3 %*, et 2,4 % en deux séances",
+   "body": "Mardi 15 décembre · Nvidia, Apple et Microsoft ont pesé"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "Le Composite gagne *0,28 %*, à 485,24 points",
+   "body": "BRVM, mardi 15 décembre · BICI CI +6,54 %, SAFCA CI −7,13 %",
+   "theme": "or"
+  },
+  {
+   "type": "solution",
+   "tag": "Startup",
+   "title": "La fintech Axis lève *34,5 M$*",
+   "body": "Égypte · portefeuille mobile, près d'un million de clients inscrits",
+   "theme": "foret"
+  },
+  {
+   "type": "probleme",
+   "tag": "Cybersécurité",
+   "title": "Trezor : les données de *114 133* clients ont fuité",
+   "body": "Fuite chez son transporteur · noms, téléphones, adresses. Méfie-toi des appels sur ta commande.",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "ChatGPT pilote un Mac *à la voix*",
+   "body": "OpenAI, 14 décembre · Skydive, réservé à certains abonnés payants",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Russie-Ukraine : *500 prisonniers* libérés de chaque côté",
+   "body": "Mardi 15 décembre, au Bélarus · première étape d'un échange",
+   "theme": "ivoire"
+  },
+  {
+   "type": "promesse",
+   "tag": "Sénégal",
+   "title": "Les prix augmentent de *1,6 %* sur un an",
+   "body": "Prix à la consommation, novembre 2026"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "Quelques titres peuvent entraîner *tout* un indice.",
+   "body": "Pareil pour ton portefeuille : regarde la part de chaque secteur avant ton prochain ordre."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
