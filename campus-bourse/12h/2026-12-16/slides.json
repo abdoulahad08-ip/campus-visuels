@@ -1,0 +1,13 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type":"curiosite","theme":"foret","tag":"L'Autopsie d'une erreur","title":"Dividende : +7 020 F. *Cours : −26 300 F.*","body":"Cas réel. C. détient 50 actions NEI-CEDA.\nAchetées en juillet 2026, pour le dividende."},
+  {"type":"probleme","tag":"L'achat","title":"Il paie *2 111 F* l'action","big":"105 550 F","body":"50 actions, juillet 2026.\nUn an plus tôt, le cours était à 595 F.\nLe cours avait déjà fait ×3,5."},
+  {"type":"promesse","tag":"Fin août","title":"Le cours monte *encore*","big":"+44 450 F","body":"28 août : 3 000 F l'action.\nSes titres valent 150 000 F, soit +42 %.\nUn gain sur le papier. Il ne vend pas."},
+  {"type":"solution","theme":"ivoire","tag":"10 septembre","title":"Le dividende *arrive*","big":"7 020 F","body":"Net d'impôt : 140,39 F par action.\nSoit 6,65 % du prix payé.\nC'est pour ça qu'il avait acheté."},
+  {"type":"probleme","theme":"corail","tag":"Novembre","title":"Deux séances. *−7,5 % puis −7,3 %.*","big":"−19 280 F","body":"Bilan au 15/12, dividende compris.\nCours : 1 585 F. Ses titres : 79 250 F.\nPerte sur le papier : il n'a pas vendu."},
+  {"type":"probleme","theme":"foret","tag":"Ce qu'il fallait ouvrir","title":"Le signal était *dans les comptes*","body":"Ventes 2021 : 8,87 Md.\nVentes 2025 : 5,14 Md, soit −42 %.\nBénéfice 2025 : 2,04 Md.\nMais 1,13 Md hors activité ordinaire.\nCes chiffres étaient publics dès avril."},
+  {"type":"solution","theme":"or","tag":"Avant d'acheter un dividende","title":"Les *4 questions* à te poser","body":"1. Les ventes montent-elles sur 5 ans ?\n2. D'où vient le bénéfice ?\n3. Le cours a-t-il déjà triplé ?\n4. À quel cours je vends ? Écris-le avant."},
+  {"type":"cta","tag":"Campus Bourse","title":"Tu aurais acheté ? *OUI ou NON*","body":"Vérifie 5 ans de comptes avant ton prochain ordre. Essai gratuit 7 jours.","big":"campusbourse.com"}
+ ]
+}

@@ -1,0 +1,7 @@
+L'Autopsie d'une erreur - NEI-CEDA (NEIC) - 16/12/2026. NON PUBLIE.
+Cas réel fourni par l'utilisateur le 14/12/2026 (PROCEDURE.md) : 50 actions à 2 111 F, juillet 2026, pour le dividende, titres toujours détenus, dividende touché. Initiale seulement.
+Dividende : avis BRVM n°252-2026 = 159,54 F par action, IRVM 12 % (personnes physiques), paiement 10/09/2026. Net = 159,54 x 0,88 = 140,40 F (classeur : 140,39). 50 titres = 7 019,76 F NETS (7 977 F bruts).
+CORRECTION : PROCEDURE.md indique « 7 019,50 F bruts » ; c'est un montant NET, écrit comme tel dans les posts.
+Cours : 595 F fin juillet 2025 (historique/mensuel.csv) ; 3 000 F le 28/08/2026 (BOC n°162) ; 2 140 -> 1 980 (04/11, -7,48 %) -> 1 835 (05/11, -7,32 %) : classeur v8 'Analyse Technique' col. J ; 1 585 F le 15/12/2026 (bilan/2026-12-15/donnees.json, classeur 'Portefeuille Titres' l. 8).
+Calculs : mise 105 550 ; titres 79 250 (-26 300, -24,9 %) ; + dividende net = -19 280 (-18,3 %) ; 28/08 : 150 000 (+44 450, +42,1 %). Hors frais de courtage.
+Comptes : classeur v8 'Données historiques' NEI CEDA : CA 8,87 (2021) -> 5,14 Md (2025), -42,1 % ; résultat net 2025 2,036 Md. Résultat HAO 2025 1,13 Md : madisinvest.com (27/04/2026), recoupé valora-intelligence.com (NEIC). États financiers 2025 officiels non ouverts.
