@@ -1,0 +1,4 @@
+2026-12-17 — Texte X et x.png (fiche Ecobank Côte d'Ivoire, ECOC)
+RN 2021 34,300 et 2025 63,480 Md : classeur v8 'Données historiques' ECONBANK CI (relu le 17/12, identique à fiches/ECOC/fiche.json) ; +85,1 % recalculé.
+RN S1 2025 28,904 et S1 2026 26,408 Md : repris de la fiche du 16/12 (journal.csv ; src brvm.org/fr/ecoc), non relus à la source le 17/12 ; -8,6 % recalculé.
+TikTok 09h30 NON produit ni programmé : campus-bourse/REGLES_TIKTOK.md (4 posts par jour maximum, 16/12/2026).
