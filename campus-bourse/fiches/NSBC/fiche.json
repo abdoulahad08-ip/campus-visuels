@@ -1,0 +1,18 @@
+{
+ "symbole": "NSBC",
+ "secteur": "Banque",
+ "nom": "NSIA Banque CI",
+ "description": "Banque commerciale en Côte d'Ivoire, filiale du groupe NSIA. Cotée à la BRVM depuis octobre 2017, flottant de 18,74 %.",
+ "date_cours": "17/12/2026",
+ "cours": 16400,
+ "nb_actions": 24734572,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [76.62, 80.11, 91.0, 97.82, 112.9],
+ "rn": [23.713, 32.38, 34.81, 38.11, 40.7],
+ "bnpa": [958.70, 1309.18, 1407.46, 1540.84, 1645.96],
+ "dividende": [0.0, 363.86, 455.0, 671.0, 675.98],
+ "roe": [17.89, 19.63, 18.35, 18.03, 17.45],
+ "capitaux_propres": [132.524, 164.91, 189.72, 211.371, 233.3],
+ "libelle_ca": "Produit net bancaire",
+ "lecture": "En 2021, la banque gagne 23,7 Md et ne verse aucun dividende. Il revient en 2022, puis atteint 675,98 F net en 2025. Un bénéfice n'est pas un dividende : le rendement se lit avec l'historique sur 5 exercices."
+}
