@@ -1,0 +1,5 @@
+Ce que les graphiques cachent - 17/12/2026. NON PUBLIE.
+Sociétés X et Y FICTIVES : aucune donnée de marché, aucune société cotée nommée. Courbes dessinées par courbes.py (illustration).
+Calculs : calculs.py. Valeur estimée = multiple (12, puis 8) x bénéfice par action ; marge = (valeur - cours) / valeur.
+X : 625 x 12 = 7 500, marge 33,3 % à 5 000 F, 46,7 % à 4 000 F ; bénéfice 300 F : valeur 3 600 F ; multiple 8 : 5 000 F, marge 0.
+Y : 250 x 12 = 3 000, cours 66,7 % au-dessus.

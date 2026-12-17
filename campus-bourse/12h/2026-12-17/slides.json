@@ -1,0 +1,13 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type":"curiosite","tag":"Ce que les graphiques cachent","title":"Deux courbes identiques. *Un seul piège.*","body":"Société X et Société Y.\nSociétés fictives, chiffres d'exemple."},
+  {"type":"solution","theme":"ivoire","tag":"Le graphique","title":"Même cours. *Même courbe.*","body":"5 000 F l'action, plat depuis 3 ans.\nOù est le piège ?\n\n\n\n\n\n\n\n"},
+  {"type":"solution","theme":"ivoire","tag":"Ce qu'il cache","title":"Les bénéfices *se séparent*","body":"Bénéfice par action, en 3 ans :\nSociété X : 400 F → 625 F\nSociété Y : 400 F → 250 F\nSur la courbe du cours : rien."},
+  {"type":"probleme","theme":"foret","tag":"La valeur estimée","title":"Même prix. *Pas la même valeur.*","body":"Hypothèse : 12 fois le bénéfice.\nX : 12 × 625 = 7 500 F\nY : 12 × 250 = 3 000 F\nLes deux se paient 5 000 F."},
+  {"type":"resultat","tag":"La marge de sécurité","title":"Le piège, *c'est Y*","big":"X : 33 %  |  Y : 0","body":"X : (7 500 − 5 000) ÷ 7 500 = 33 %.\nY : aucune marge. Son cours dépasse\nsa valeur estimée de 67 %."},
+  {"type":"solution","theme":"ivoire","tag":"Le cours baisse","title":"X perd 20 %. *La marge monte.*","big":"De 33 à 47 %","body":"Cours : 5 000 F → 4 000 F.\nLa courbe vire au rouge.\nMais si le bénéfice tombe à 300 F,\nla valeur passe à 3 600 F.\nLa marge disparaît."},
+  {"type":"probleme","theme":"foret","tag":"La limite","title":"Une valeur estimée *reste une hypothèse*","body":"Avec 8 fois le bénéfice au lieu de 12 :\nX vaut 5 000 F. Marge : 0 %.\nTester plusieurs hypothèses,\npuis relire 5 ans de comptes."},
+  {"type":"cta","tag":"Campus Bourse","title":"La courbe ou les comptes : *quoi en premier ?*","body":"5 ans de comptes et la marge de sécurité au même endroit. Essai gratuit 7 jours.\nPas un conseil en investissement.","big":"campusbourse.com"}
+ ]
+}
