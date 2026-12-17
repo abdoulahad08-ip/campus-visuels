@@ -1,0 +1,97 @@
+{
+ "date_txt": "Jeudi 17 décembre 2026",
+ "titre": "Sonatel monte, la cote recule",
+ "theme": "clair",
+ "indice": {
+  "niveau": 475.71,
+  "var_pct": -1.4,
+  "var_pts": -6.74,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71
+  ]
+ },
+ "hausses": 4,
+ "stables": 11,
+ "baisses": 33,
+ "capitaux": "963 M FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": -3.84
+  },
+  {
+   "sym": "SNTS",
+   "nom": "Sonatel",
+   "pts": 2.5501
+  },
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank ETI",
+   "pts": -0.92
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "pts": -0.7
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": 6.79,
+   "detail": "Clôture 1 495 F · 0,6 MF échangés"
+  },
+  {
+   "sym": "CABC",
+   "nom": "Sicable CI",
+   "var": 5.0,
+   "detail": "Clôture 2 520 F · 0,6 MF échangés"
+  },
+  {
+   "sym": "SNTS",
+   "nom": "Sonatel",
+   "var": 2.63,
+   "detail": "Clôture 3 900 F · 307,7 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "ONTBF",
+   "nom": "Onatel BF",
+   "var": -7.36,
+   "detail": "Clôture 2 580 F · 17,4 MF échangés"
+  },
+  {
+   "sym": "PRSC",
+   "nom": "Tractafric CI",
+   "var": -7.34,
+   "detail": "Clôture 3 600 F · 0,5 MF échangés"
+  },
+  {
+   "sym": "CIEC",
+   "nom": "CIE",
+   "var": -6.98,
+   "detail": "Clôture 4 000 F · 66,3 MF échangés"
+  }
+ ],
+ "lecture": "Sonatel ajoute environ 2,6 points à l'indice, Orange CI en retire 3,8 sur 369 titres échangés. La leçon : un gros poids ne résume pas la cote.",
+ "solution": "Sur Campus Bourse, la fiche société montre 5 exercices de ROE, PER et dividendes : essai gratuit 7 jours.",
+ "accroche_video": "Sonatel gagne 2,63 %… et la BRVM perd 1,40 %"
+}

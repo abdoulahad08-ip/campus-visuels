@@ -192,8 +192,12 @@ HC = 1350
 def _bande(c, f, T, y0, y1):
     """Contenu d'une scène (sans fond) entre y0 et y1, avec un masque de ce qui diffère du fond vierge."""
     from PIL import ImageChops, ImageFilter
-    fr_ = f(c, T - .05, T).convert("RGB"); vide = fond(label=LABEL).convert("RGB")
-    diff = ImageChops.difference(fr_, vide).convert("L").point(lambda v: 255 if v > 6 else 0)
+    global fond
+    fr_ = f(c, T - .05, T).convert("RGB"); vide = Image.new("RGB", (W, H), (255, 0, 255)); vrai = fond
+    fond = lambda *a, **k: vide.copy()   # 2e rendu sur fond témoin : les cases beiges (0,00 %) ne se confondent plus avec le décor
+    try: temoin = f(c, T - .05, T).convert("RGB")
+    finally: fond = vrai
+    diff = ImageChops.difference(temoin, vide).convert("L").point(lambda v: 255 if v > 6 else 0)
     diff = diff.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(1.5))
     return fr_.crop((0, y0, W, y1)), diff.crop((0, y0, W, y1))
 
