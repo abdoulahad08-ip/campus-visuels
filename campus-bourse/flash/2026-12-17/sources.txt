@@ -1,0 +1,7 @@
+Finance (AP, S&P 500 +1,17 % à 6 974,08 le 16/12) : https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html
+Bourse (BRVM 16/12 : capitalisation actions 19 028,541 -> 18 919,171 Md FCFA, soit -109,37 Md ; Composite 482,45, -0,57 %) : https://www.lejecos.com/BRVM-Baisse-generalisee-des-indices-phares-de-la-Bourse-a-la-fin-de-la-journee-du-mercredi-16-decembre-2026_a32041.html ; capitalisation du 15/12 confirmée sur https://www.brvm.org/ ; transactions actions 939 M FCFA : campus-bourse/bilan/2026-12-16/donnees.json
+Startup (Bokra, 7,4 M$, 16/12) : https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/
+Cybersécurité (ministère américain de la Justice, 16/12) : https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+IT (Apple / Micron, 16/12) : https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/
+Géopolitique (AP, 11e vote, 16/12) : https://www.ksat.com/news/world/2026/12/16/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/
+UEMOA (dette publique, rapport BCEAO de décembre 2026, publié le 16/12) : https://www.seneweb.com/fr/news/Economie/espace-uemoa-la-dette-des-etats-franchit-la-barre-des-100-000-milliards-les-perspectives-soumises-a-des-risques_n_999006641.html
