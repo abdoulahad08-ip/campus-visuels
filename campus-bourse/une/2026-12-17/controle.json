@@ -1,0 +1,83 @@
+{
+ "seance": "2026-12-16",
+ "reference": "bilan/2026-12-16/donnees.json ; 19 cours précédents = séries officielles corrigées de thermometre/2026-12-15/series.json (veille 15/12 = close_veille officielle, 46/46)",
+ "cours_derniere_seance": "identiques au classeur ; SEMC, SICC hors séries",
+ "anomalie": "classeur : ligne 08/12 différente des clôtures officielles (séries corrigées conservées) ; ligne 17/12 = copie du 16/12, ignorée",
+ "fenetre": "20 cours, du 19/11 au 16/12 (19 séances)",
+ "selection": [
+  [
+   "Erium CI",
+   1400.0,
+   -6.67,
+   -14.89
+  ],
+  [
+   "Tractafric",
+   3885.0,
+   6.44,
+   11.0
+  ],
+  [
+   "Servair CI",
+   2980.0,
+   6.43,
+   -3.87
+  ],
+  [
+   "BICI CI",
+   28150.0,
+   -6.14,
+   -8.6
+  ],
+  [
+   "Filtisac",
+   1500.0,
+   -4.15,
+   -5.66
+  ],
+  [
+   "CFAO CI",
+   1190.0,
+   -4.03,
+   1.28
+  ],
+  [
+   "CIE CI",
+   4300.0,
+   -4.02,
+   2.38
+  ],
+  [
+   "SIB",
+   7105.0,
+   -3.99,
+   -12.28
+  ],
+  [
+   "AGL",
+   2300.0,
+   -3.97,
+   -11.54
+  ],
+  [
+   "Onatel BF",
+   2785.0,
+   3.92,
+   -0.54
+  ]
+ ],
+ "variations_recalculees": "identiques aux officielles (écart < 0,06)",
+ "accroche_reel": "Servair CI +6,43 % séance / −3,9 % 1 mois = textes",
+ "constat": "7/10 en baisse à la séance ; 7/10 en baisse sur 1 mois ; SIB 7 105 et AGL 2 300 = plus bas du mois",
+ "thermo": {
+  "score": 44.260489882104956,
+  "zone": "TIÈDE",
+  "n_above": 22,
+  "n": 46
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok, TikTok « Pas un conseil »",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
