@@ -1,0 +1,78 @@
+{
+ "territoire": "bourse",
+ "cover": {
+  "type": "curiosite",
+  "tag": "Flash du 18 décembre",
+  "title": "Wall Street *+3,2 %*… la BRVM *−1,40 %*.",
+  "body": "Finance • Bourse • Startup\nCyber • IT • Géopolitique\nGlisse pour lire →"
+ },
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Flash du 18 décembre",
+   "title": "Wall Street *+3,2 %*… la BRVM *−1,40 %*.",
+   "body": "Les dernières 24h en une minute\nGlisse pour lire →"
+  },
+  {
+   "type": "solution",
+   "tag": "Finance",
+   "title": "Le S&P 500 bondit de *3,2 %*, à 7 196,60 points",
+   "body": "Jeudi 17 décembre · le Nasdaq gagne 4,1 %, porté par la tech"
+  },
+  {
+   "type": "promesse",
+   "tag": "Bourse",
+   "title": "BRVM : le Composite recule de *1,40 %*",
+   "body": "Jeudi 17 décembre · 475,71 points ; 33 baisses pour 4 hausses",
+   "theme": "or"
+  },
+  {
+   "type": "solution",
+   "tag": "Startup",
+   "title": "La fintech Axis lève *34,5 M$*",
+   "body": "Égypte · dont 12 M$ de la BERD, pour son portefeuille mobile",
+   "theme": "foret"
+  },
+  {
+   "type": "probleme",
+   "tag": "Cybersécurité",
+   "title": "Le pétrolier Orlen visé par une *cyberattaque*",
+   "body": "Pologne, jeudi 17 décembre · ses 30 stations de Lituanie fermées par précaution. Le réflexe : sauvegardes hors ligne et mises à jour.",
+   "theme": "corail"
+  },
+  {
+   "type": "solution",
+   "tag": "IT",
+   "title": "Micron : *63,6 Md$* de chiffre d'affaires au trimestre",
+   "body": "Record, contre 13,6 Md$ un an plus tôt · résultats publiés jeudi 17 décembre",
+   "theme": "turquoise"
+  },
+  {
+   "type": "promesse",
+   "tag": "Géopolitique",
+   "title": "Philippines : Sara Duterte *destituée* par le Sénat",
+   "body": "Jeudi 17 décembre · 15 voix contre 4 ; elle ne peut plus exercer de fonction publique",
+   "theme": "ivoire"
+  },
+  {
+   "type": "solution",
+   "tag": "Afrique de l'Ouest",
+   "title": "Ghana : *300 000 $* pour trois startups d'IA",
+   "body": "Jeudi 17 décembre · 100 000 $ chacune, en pré-amorçage",
+   "theme": "foret"
+  },
+  {
+   "type": "resultat",
+   "tag": "Ce que ça change pour toi",
+   "title": "La BRVM ne suit pas *Wall Street*.",
+   "body": "Ses cours dépendent surtout des sociétés de la zone, de leurs comptes et de leurs dividendes. Regarde les comptes, pas le titre du jour."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "S'informer, puis analyser avec *méthode.*",
+   "body": "Les sociétés cotées à la BRVM, analysées. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
