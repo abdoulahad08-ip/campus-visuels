@@ -1,0 +1,7 @@
+Reel 20h — vendredi 18 déc 2026
+Angle commercial : invitation à l'essai gratuit de 7 jours (thème du vendredi : Top BRVM et dividendes). Découverte gratuite vs Premium 5 000 FCFA/mois ou 50 000 FCFA/an (paiement unique, sans renouvellement automatique) ; astuce abonnés : régularité 5/5 + payout sous 100 %. Fonctionnalité de la semaine 1 : Fiches société.
+Fonctionnalité : section « Dividende & rendement » de la fiche société (dernier dividende, rendement, payout, régularité sur 5 ans).
+Capture : captures/sources/dividende-rendement.png (autorisée, sans nom de société, sans statut/score/prix), version réagencée du 11/12 copiée → 20h/2026-12-18/dividende-rendement.png. Pas utilisée les 16 et 17/12 (m_barometre, trajectoire-5-ans). m_indices_brvm.jpg écartée : affiche un Composite ancien (468,75, +35,57 % depuis le 31/12/2025) qui ne correspond plus à la cote.
+Lien profond : https://campusbourse.com/dividendes (répond 200 après redirection vers /decider#revenus, vérifié le 18/12).
+Réseaux : TikTok 20h00 + Reel Facebook 20h00.
+Cible : salarié qui construit son patrimoine (profil B) · motivation : sécurité · déclencheur : valeur · soncas : S.
