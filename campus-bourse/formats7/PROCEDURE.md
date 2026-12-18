@@ -1,3 +1,5 @@
+> ⚠️ DEPUIS LE 18/12/2026 : du lundi au vendredi, le format signature de 12h part sur FACEBOOK SEULEMENT (ni TikTok, ni LinkedIn : le Secret du jour y prend la place). Samedi et dimanche : TikTok autorisé à 12h, LinkedIn 1 post au plus. Voir campus-bourse/REGLES_TIKTOK.md.
+
 # TON DES 7 FORMATS (consigne de l'utilisateur du 14/12/2026 : « Pas littérature. Ton osé, émotions et curiosité »)
 - Phrases courtes (≤ 12 mots), une idée par ligne, zéro phrase d'introduction, zéro morale en fin de texte.
 - Accroche = choc + question ouverte, ex. « Il a acheté pour 7 000 F de dividende. Le cours lui en a pris 26 000. »

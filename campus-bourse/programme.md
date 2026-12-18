@@ -1,3 +1,4 @@
+> ⚠️ 18/12/2026 : LE SECRET DU JOUR (campus-bourse/secrets/PROCEDURE.md) : TikTok 12h00, LinkedIn 12h30 (seul post LinkedIn), Facebook 13h00 (remplace le Flash, arrêté). Lun.–ven.
 > ⚠️ TIKTOK : 4 posts par jour maximum (9h00, 12h00, 17h30, 19h/20h). Voir campus-bourse/REGLES_TIKTOK.md, qui prime sur ce fichier.
 
 # Campus Bourse – programme de lancement sur tous les réseaux (décision du 19 nov 2026)

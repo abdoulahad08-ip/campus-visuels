@@ -1,3 +1,5 @@
+> ⚠️ DEPUIS LE 18/12/2026 : plus de fiche sur LinkedIn (LinkedIn = 1 post par jour, le Secret du jour à 12h30). La fiche part sur Facebook seulement. Voir campus-bourse/REGLES_TIKTOK.md.
+
 > **15 déc 2026 (décision de l'utilisateur, chiffres de portée à l'appui : Reels ≈ 50 à 240 personnes, posts images ≈ 2) :
 > sur FACEBOOK, la fiche part en REEL (outils/reel_fiche.py : `python3 -I outils/reel_fiche.py fiches/<SYM>/fiche.json
 > fiches/<SYM>/reel_fiche.mp4 --accroche "<1re ligne de facebook.txt>" --detention fiches/<SYM>/detention.png` ;
