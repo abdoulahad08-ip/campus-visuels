@@ -1,0 +1,17 @@
+{
+ "seance": "2026-12-17",
+ "reference": "bilan/2026-12-17/donnees.json ; 19 cours précédents = séries officielles corrigées de thermometre/2026-12-16/series.json (dernier cours = close_veille officielle 16/12, 46/46)",
+ "cours_derniere_seance": "classeur ligne 17/12 = officiels (46/46, écart < 0,5 %) ; classeur 16/12 = veille officielle ; SEMC, SICC hors séries",
+ "anomalie": "classeur : ligne 18/12 = copie du 17/12 (séance non tenue à l'heure du calcul), ignorée ; aucun écart de cours",
+ "fenetre": "20 cours (19 séances) jusqu'au 17/12",
+ "selection": "Onatel BF −7,36 ; Tractafric −7,34 ; CIE CI −6,98 ; Erium CI +6,79 ; AGL −6,30 ; SODECI −6,05 ; BICI CI −5,86 ; Oragroup −5,66 ; SICABLE CI +5,00 ; Uniwax CI −4,84",
+ "variations_recalculees": "identiques aux officielles (clôture / veille officielle)",
+ "accroche_reel": "SICABLE CI +5,00 % séance / −7,4 % 1 mois (2 720 → 2 520) = textes",
+ "constat": "8/10 en baisse à la séance ; 9/10 en baisse sur 1 mois (Oragroup 0,0 %) ; Onatel BF 2 580, CIE CI 4 000, AGL 2 155, BICI CI 26 500, Uniwax CI 1 670 = plus bas du mois",
+ "thermo": {"score": 31.76, "zone": "FROID", "n_above": 16, "n": 46, "hausses": 4, "baisses": 33, "nh": 1, "nl": 11, "premiere_valeur_froide": "historique.csv : 09/12–16/12 toutes TIÈDE"},
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok (2 lignes), TikTok « Pas un conseil en investissement. », sans signature ni site",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
