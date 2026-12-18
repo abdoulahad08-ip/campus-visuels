@@ -8,6 +8,22 @@ Jours ouvrables (lundi à vendredi). Une même vidéo / un même document par jo
 | LinkedIn | 12h30 | Document PDF (seul post LinkedIn du jour) |
 | Facebook | 13h00 | Reel (remplace le Flash infos, arrêté) |
 
+## Structure (méthode « 1 concept = 1 document », validée le 18/12/2026)
+accroche (question qui pique + vrai chiffre BRVM) → 1 à 3 étapes (un seul chiffre en gros par carte) → LE SECRET → LA MÉTHODE CAMPUS BOURSE
+(champ "methode" : 2-3 phrases, comment vérifier soi-même ce mécanisme avec les fonctionnalités RÉELLES de programme.md, jamais de verdict) →
+À RETENIR + question + « Commente le nom d'une société » → fin (champ "cta_fin" : 2 lignes, tension puis solution).
+Zéro vente forcée : 90 % de méthode gratuite, une phrase sobre vers le site à la fin.
+
+## CTA en 2 lignes (tension, puis solution sans friction) — versions CONFORMES, à varier
+Facebook (tutoiement) :
+1. Défi de vérification : « 👉 Et l'action que tu détiens, passe-t-elle ce test ? Ne devine plus : lis ses 5 derniers exercices sur campusbourse.com (essai gratuit 7 jours). »
+2. Effet miroir : « 👉 En bourse, ce qu'on ignore coûte souvent plus cher que ce qu'on paie. Avant ton prochain ordre, lis les chiffres de la société sur campusbourse.com (7 jours gratuits). »
+3. Lien titre : « 👉 Les 5 derniers exercices de <Société> ne racontent pas la même histoire que son cours du jour. Lis-les sur https://campusbourse.com/titres/<slug> (essai gratuit 7 jours). »
+4. Commentaire : « 👉 Commente le nom d'une société de la BRVM : la plus demandée sera dans un prochain secret, avec ses vrais chiffres. Ses 5 exercices sont déjà sur campusbourse.com (essai gratuit 7 jours). »
+LinkedIn : mêmes idées en vouvoiement. TikTok : « Commente le nom d'une société 👇 » dans l'accroche.
+INTERDIT dans tout CTA : « vraie note », « score », « vraie valeur », « je te dis si elle est solide », « NE PAS ACHETER », « zone d'achat (sécurisé) »,
+nombre de titres par statut de la plateforme, durée chiffrée non vérifiée (« en 10 secondes »). Les sociétés commentées deviennent des secrets FACTUELS, jamais un avis.
+
 ## Étapes de la tâche
 1. Prendre la 1re ligne « a_faire » de ordre.csv. Si aucune : CRÉER un nouveau secret (voir « Créer un secret »).
 2. `python3 -I outils/reel_secret.py campus-bourse/secrets/<dossier>/secret.json --reel <dossier>/reel.mp4 --pdf <dossier>/document.pdf --images /tmp/sec`

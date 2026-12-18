@@ -9,6 +9,8 @@ secret.json :
              "bandeau": "Valeur : 43 850 F",  "couleur": "vert|rouge|or|foret"}, ...],              # 1 à 3 étapes
  "secret": ["ligne", ...],                                    # 2 à 4 lignes : la révélation
  "retenir": "une phrase",  "question": "question pour les commentaires ?",
+ "methode": ["2 ou 3 phrases : comment Campus Bourse permet de vérifier ce mécanisme (fonctionnalités réelles seulement)"],
+ "cta_commentaire": "Commente une société de la BRVM",  "cta_fin": ["ligne 1 (tension)", "ligne 2"],
  "mention": "phrase propre au secret (facultatif)", "sources": "texte pour sources.txt (jamais affiché)"}
 Chaque chiffre doit venir d'un BOC, du classeur v8 ou d'un calcul simple sur ces données. Aucun statut, score, verdict, prévision.
 
@@ -108,6 +110,23 @@ def s_secret(c, t, T, h=H):
         y = lignes(d, y, [l], f, FORET, lambda j, k=k: ease((t - .4 - .7 * k) / .45)) + 26
     pied(d, h, c); return im
 
+def s_methode(c, t, T, h=H):
+    """Diapo « LA MÉTHODE CAMPUS BOURSE » : comment on vérifie ce mécanisme (faits, fonctionnalités réelles, aucun verdict)."""
+    im = toile(h); d = ImageDraw.Draw(im, "RGBA"); y0 = int(h * (.3 if h == H else .2))
+    a = ease(t / .4)
+    d.text((W // 2, y0), "LA MÉTHODE CAMPUS BOURSE", font=F(B, 36), fill=OR + (A(a),), anchor="mm")
+    d.line((W / 2 - 140, y0 + 40, W / 2 + 140, y0 + 40), fill=OR + (A(a),), width=4)
+    y = y0 + 120
+    for k, l in enumerate(c["methode"]):
+        b = ease((t - .4 - .6 * k) / .45); f = F(B, 46); L = wrap(d, l, f, W - 300)
+        bh = len(L) * 58 + 50
+        d.rounded_rectangle((90, y, W - 90, y + bh), 30, fill=CARTE + (A(b),), outline=BORD + (A(b),), width=3)
+        d.ellipse((120, y + bh / 2 - 26, 172, y + bh / 2 + 26), fill=FORET + (A(b),))
+        d.text((146, y + bh / 2), str(k + 1), font=F(MB, 30), fill=OR + (A(b),), anchor="mm")
+        for i, w in enumerate(L): d.text((205, y + 25 + 29 + i * 58), w, font=f, fill=FORET + (A(b),), anchor="lm")
+        y += bh + 28
+    pied(d, h, c); return im
+
 def s_retenir(c, t, T, h=H):
     im = toile(h); d = ImageDraw.Draw(im, "RGBA"); y0 = int(h * (.3 if h == H else .2))
     a = ease(t / .4)
@@ -117,7 +136,7 @@ def s_retenir(c, t, T, h=H):
     for i, w in enumerate(L): d.text((W / 2, y0 + 95 + 35 + i * 70), w, font=fr_, fill=CARTE + (A(a),), anchor="mm")
     y = y0 + 50 + bh + 110; b = ease((t - .9) / .45)
     y = lignes(d, y, [c["question"]], F(MB, 54), FORET, lambda j: b)
-    s = 1 + .03 * math.sin(t * 5) * (t > 1.5) if h == H else 1; txt = "Réponds en commentaire"; fb = F(B, int(42 * s)); tw = d.textlength(txt, font=fb)
+    s = 1 + .03 * math.sin(t * 5) * (t > 1.5) if h == H else 1; txt = c.get("cta_commentaire", "Réponds en commentaire"); fb = F(B, int(42 * s)); tw = d.textlength(txt, font=fb)
     b2 = ease((t - 1.3) / .4); yb = y + 50
     d.rounded_rectangle((W / 2 - tw / 2 - 50, yb, W / 2 + tw / 2 + 50, yb + 96), 48, outline=FORET + (A(b2),), width=4, fill=CARTE + (A(b2),))
     d.text((W / 2, yb + 48), txt, font=fb, fill=FORET + (A(b2),), anchor="mm")
@@ -127,8 +146,12 @@ def s_fin(c, t, T, h=H):
     im = toile(h) if h != H else fond(False); a = ease(t / .6); d = ImageDraw.Draw(im, "RGBA")
     y0 = int(h * .23); lg = badge(180 if h == H else 150); im.paste(lg, ((W - lg.width) // 2, y0), lg); d = ImageDraw.Draw(im, "RGBA")
     y = y0 + lg.height + 90
-    d.text((W // 2, y), "Un secret de la bourse chaque jour,", font=F(M, 44), fill=GRIS + (A(a),), anchor="mm")
-    d.text((W // 2, y + 70), "avec les vrais chiffres de la BRVM", font=F(MB, 50), fill=FORET + (A(a),), anchor="mm")
+    f1 = c.get("cta_fin", ["Ne devine plus.", "Vérifie les chiffres de tes sociétés."])
+    g1, g2 = F(M, 44), F(MB, 50)
+    while d.textlength(f1[0], font=g1) > W - 140: g1 = F(M, g1.size - 2)
+    while d.textlength(f1[1], font=g2) > W - 140: g2 = F(MB, g2.size - 2)
+    d.text((W // 2, y), f1[0], font=g1, fill=GRIS + (A(a),), anchor="mm")
+    d.text((W // 2, y + 70), f1[1], font=g2, fill=FORET + (A(a),), anchor="mm")
     b = ease((t - .5) / .6); cta = "Essai gratuit 7 jours"; s = 1 + .025 * math.sin(t * 5) * (t > 1.1) if h == H else 1
     fb = F(B, int(50 * s)); tw = d.textlength(cta, font=fb); yb = y + 180
     d.rounded_rectangle((W / 2 - tw / 2 - 70, yb, W / 2 + tw / 2 + 70, yb + 120), 60, fill=FORET + (A(b),))
@@ -142,6 +165,7 @@ def scenes(c):
     for k, e in enumerate(c["etapes"]):
         S.append((lambda c, t, T, h=H, k=k: s_etape(c, k, t, T, h), 1.6 + .25 * len(e["cartes"]) + 1.8 + (.8 if e.get("note") else 0)))
     S += [(lambda c, t, T, h=H: s_secret(c, t, T, h), .9 + .7 * len(c["secret"]) + 1.8),
+] + ([(lambda c, t, T, h=H: s_methode(c, t, T, h), 1.2 + .6 * len(c["methode"]) + 1.8)] if c.get("methode") else []) + [
           (lambda c, t, T, h=H: s_retenir(c, t, T, h), 4.2), (lambda c, t, T, h=H: s_fin(c, t, T, h), 3.0)]
     return S
 
@@ -149,7 +173,7 @@ def verifier(c):
     assert 2 <= len(c["accroche"]) <= 4 and 1 <= len(c["etapes"]) <= 3 and 2 <= len(c["secret"]) <= 4, "longueurs"
     for e in c["etapes"]: assert 1 <= len(e["cartes"]) <= 3
     txt = json.dumps({k: v for k, v in c.items() if k != "sources"}, ensure_ascii=False).lower()
-    for mot in ["acheter", "achetable", "surveiller", "à éviter", "score", "verdict", "prix sécurisé", "valeur intrinsèque",
+    for mot in ["achetable", "ne pas acheter", "zone d'achat", "vraie valeur", "vraie note", "score qualité", "solide ou", "note du titre", "surveiller", "à éviter", "score", "verdict", "prix sécurisé", "valeur intrinsèque",
                 "marge de sécurité", "temps réel", "va monter", "va baisser", "prévision :"]:
         assert mot not in txt, f"mot interdit : {mot}"
 
