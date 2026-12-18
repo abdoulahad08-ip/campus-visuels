@@ -1,0 +1,6 @@
+100 000 FCFA par mois - 18/12/2026 (vendredi).
+Aucune donnée de marché, aucune société nommée. Calculs : calculs.py.
+Versements de 100 000 F en fin de mois ; taux annuels effectifs 3,5 / 7 / 10 % convertis en taux mensuel équivalent (1+r)^(1/12)-1 ; avant frais et impôts.
+5 ans (6 M versés) : 6 537 545 / 7 119 586 / 7 656 123 F. 10 ans (12 M versés) : 14 302 098 / 17 105 173 / 19 986 386 F.
+10e année à 10 % : gains 1 756 993 F (valeur fin an 10 - fin an 9 - 1 200 000 versés).
+Lien CTA : https://campusbourse.com/dividendes (page listée comme vérifiée dans programme.md, LIENS PROFONDS).

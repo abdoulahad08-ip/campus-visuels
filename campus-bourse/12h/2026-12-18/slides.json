@@ -1,0 +1,61 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "100 000 FCFA par mois",
+   "title": "100 000 F par mois. *10 ans.* Combien ?",
+   "body": "Exemple pédagogique.\nHypothèses de taux, pas une promesse."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Sans rendement",
+   "title": "Sous le matelas : *12 millions*",
+   "body": "100 000 F × 120 mois = 12 000 000 F.\nPas un franc de plus.\n\nEt si cet argent travaillait ?"
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "3 hypothèses de taux",
+   "title": "Même effort. *Trois résultats.*",
+   "body": "100 000 F versés chaque fin de mois.\nTaux annuels supposés :\n3,5 % · 7 % · 10 %. Avant frais et impôts.\n\nExemple pédagogique, hypothèses\nde taux, pas une promesse ni une\nperformance de Campus Bourse."
+  },
+  {
+   "type": "resultat",
+   "tag": "Au bout de 5 ans",
+   "title": "5 ans : *l'écart reste petit*",
+   "big": "6,5 à 7,7 M F",
+   "body": "Pour 6 M F versés :\n3,5 % : 6,54 M F\n7 % : 7,12 M F\n10 % : 7,66 M F"
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Au bout de 10 ans",
+   "title": "10 ans : *l'écart explose*",
+   "big": "14,3 à 20,0 M F",
+   "body": "Pour 12 M F versés :\n3,5 % : 14,30 M F\n7 % : 17,11 M F\n10 % : 19,99 M F"
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Le vrai moteur",
+   "title": "Le temps, *pas le montant*",
+   "body": "Hypothèse 10 % : la 10e année seule\najoute 1,76 M F de gains.\nPlus que les 1,2 M F versés\ncette année-là.\nLes gains produisent leurs propres gains."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Ton objectif",
+   "title": "Mets un nom *sur le montant*",
+   "body": "Un terrain, les études, la retraite.\nChoisis le montant, puis l'horizon.\nAucun taux n'est garanti :\nune action peut baisser,\nun dividende peut être réduit."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Ton horizon : *5 ou 10 ans ?*",
+   "body": "Les comptes des sociétés cotées sur\n5 exercices et le calendrier des dividendes.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
