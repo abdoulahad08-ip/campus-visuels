@@ -1,0 +1,4 @@
+2026-12-18 — Texte X et x.png (fiche NSIA Banque CI, NSBC)
+RN 2021 23,713 Md et dividende net 2021 0,00 F : classeur v8 (Google Sheets 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8) 'Données historiques' NSIA, relu le 18/12 ; identiques à fiches/NSBC/fiche.json (cours 16 400 F, 'Portefeuille Titres' ligne 8, inchangé).
+TikTok 09h30 NON produit ni programmé : campus-bourse/REGLES_TIKTOK.md (4 posts par jour maximum, 16/12/2026). Aucun post Facebook / LinkedIn (jour ouvrable, créneau de la fiche).
+WhatsApp : texte déjà préparé par la tâche fiche (fiches/NSBC/whatsapp.txt).
