@@ -1,0 +1,99 @@
+{
+ "date_txt": "Lundi 21 décembre 2026",
+ "titre": "27 baisses, l'indice tient",
+ "theme": "clair",
+ "indice": {
+  "niveau": 476.55,
+  "var_pct": -0.07,
+  "var_pts": -0.33,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55
+  ]
+ },
+ "hausses": 11,
+ "stables": 10,
+ "baisses": 27,
+ "capitaux": "702 M FCFA",
+ "contributions": [
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank ETI",
+   "pts": 0.923
+  },
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": -0.388
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "pts": 0.276
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "pts": -0.273
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "SDSC",
+   "nom": "AGL",
+   "var": 6.22,
+   "detail": "Clôture 2 135 F · 8,4 MF échangés"
+  },
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank ETI",
+   "var": 4.26,
+   "detail": "Clôture 49 F · 9,8 MF échangés"
+  },
+  {
+   "sym": "BICC",
+   "nom": "BICICI",
+   "var": 2.36,
+   "detail": "Clôture 28 150 F · 0,6 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": -5.72,
+   "detail": "Clôture 1 400 F · 1,6 MF échangés"
+  },
+  {
+   "sym": "PRSC",
+   "nom": "Tractafric CI",
+   "var": -4.94,
+   "detail": "Clôture 3 655 F · 0,2 MF échangés"
+  },
+  {
+   "sym": "LNBB",
+   "nom": "Loterie Bénin",
+   "var": -3.97,
+   "detail": "Clôture 3 505 F · 1,5 MF échangés"
+  }
+ ],
+ "lecture": "Ecobank ETI passe de 47 à 49 F et ajoute environ 0,9 point à l'indice. La leçon : le poids vient de la capitalisation, pas du prix.",
+ "solution": "Sur Campus Bourse, compare deux sociétés sur leurs comptes. Essai gratuit.",
+ "accroche_video": "27 baisses, 11 hausses… et la BRVM ne perd que 0,07 %"
+}
