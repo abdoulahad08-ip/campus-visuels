@@ -1,0 +1,62 @@
+{
+ "symbole": "ETIT",
+ "secteur": "Banque",
+ "nom": "Ecobank (ETI)",
+ "description": "Maison mère du groupe bancaire Ecobank, présent dans 39 pays d'Afrique fin 2025. Siège à Lomé, action cotée à Abidjan, Lagos et Accra.",
+ "date_cours": "21/12/2026",
+ "cours": 49,
+ "nb_actions": 18084106722,
+ "annees": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ca": [
+  965.42,
+  1161.42,
+  1251.67,
+  1266.559,
+  1424.26
+ ],
+ "rn": [
+  143.98,
+  178.65,
+  174.57,
+  202.28,
+  236.78
+ ],
+ "bnpa": [
+  5.84,
+  7.27,
+  7.1,
+  8.0,
+  10.0
+ ],
+ "dividende": [
+  0.9,
+  0.6,
+  0.0,
+  0.0,
+  0.92
+ ],
+ "roe": [
+  27.13,
+  31.32,
+  27.9,
+  29.69,
+  21.97
+ ],
+ "capitaux_propres": [
+  530.68,
+  570.35,
+  625.65,
+  681.29,
+  1077.65
+ ],
+ "libelle_ca": "Produit net bancaire",
+ "libelle_cap": "CAPITALISATION BRVM",
+ "per_sur_bnpa": true,
+ "lecture": "L'action ETI cote 49 F, celle d'Ecobank CI 13 800 F. Pourtant, ETI gagne 236,8 Md, contre 63,5 Md. Le cours seul ne compare rien : il dépend du nombre d'actions. Rapporte-le au bénéfice par action."
+}
