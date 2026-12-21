@@ -1,0 +1,11 @@
+{
+ "tag": "Leçon de mécanique",
+ "title": "Acheter une action est facile. *Et la revendre ?*",
+ "points": [
+  {"label": "Valeur", "text": "Le nombre de jours pour sortir d'une position"},
+  {"label": "Facilité", "text": "La liquidité déjà calculée"},
+  {"label": "Solution", "text": "Vérifier le volume avant d'acheter"}
+ ],
+ "cta": "Essai gratuit",
+ "site": "campusbourse.com"
+}

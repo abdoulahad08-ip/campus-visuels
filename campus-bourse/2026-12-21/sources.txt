@@ -1,0 +1,7 @@
+2026-12-21 — Texte X et x.png : LEÇON DE MÉCANIQUE UEMOA, la liquidité (« jours pour sortir »)
+Volumes : campus-bourse/bilan/volumes.csv (brvm.org), 8 séances relevées : 7, 9, 10, 11, 14, 15, 16 et 17/12/2026 (le 8/12 et le 18/12 manquent).
+SLBC [524, 148, 54, 67, 112, 40, 243, 51] moyenne 154.875 séances pour 100 titres à 10 % 6.46 -> 7
+SNTS [73053, 37954, 109466, 112402, 357562, 48826, 76705, 79900] moyenne 111983.5 séances pour 100 titres à 10 % 0.01 -> 1
+Hypothèse affichée : ne pas dépasser 10 % du volume moyen d'une séance.
+Fiche du jour BOA BN : non préparée (ordre.csv « a_faire », aucun dossier) -> format pilier du lundi.
+TikTok 09h30 NON produit ni programmé : campus-bourse/REGLES_TIKTOK.md (4 posts par jour maximum, 16/12/2026). Aucun Facebook / LinkedIn (jour ouvrable).
