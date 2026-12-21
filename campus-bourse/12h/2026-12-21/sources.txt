@@ -1,0 +1,8 @@
+L'Enquête silencieuse - 21/12/2026 (lundi) - Filtisac CI (FTSC). Facebook seulement (consigne du 18/12 en tête de PROCEDURE.md).
+- États financiers certifiés 2024 (brvm.org, 20250523_-_etats_financiers_-_exercice_2024_-_filtisac_ci.pdf) : CA 38 214 973 -> 30 694 517 k F ; résultat d'exploitation -882 181 ; financier +5 222 667 ; HAO +18 862 687 ; impôt -4 607 897 ; résultat net 3 075 972 -> 18 595 275 ; distribution 28 216 936 800 F dont 9 600 000 000 F de prime d'émission.
+- États financiers certifiés 2025 (publication officielle du 10/06/2026, copie richbourse) : CA 32 108 628 ; exploitation +275 039 ; résultat net 465 981 ; dividendes : néant.
+- Avis BRVM n°230-2025 : 1 320 F + 680,67 F bruts par action, paiement le 30/09/2025 (net personne physique 1 726,56 F).
+- Cessions de filiales (Chimtec, Ivoire Coton, Cofisac) : madisinvest.com 24/05/2025 ; cohérent avec les immobilisations financières (11,1 -> 1,4 Md) et le flux d'investissement (+27,7 Md).
+- Recoupé avec le classeur v8, 'Données historiques' l. 328-332 (concordant).
+- Lien https://campusbourse.com/titres/filtisac vérifié le 21/12 (200).
+Calculs : calculs.py.

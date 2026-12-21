@@ -1,0 +1,61 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "L'Enquête silencieuse",
+   "title": "Bénéfice multiplié par 6. *Exploitation en perte.*",
+   "body": "Filtisac, exercice 2024.\nTrois signaux étaient dans les comptes."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Ce que tout le monde a vu",
+   "title": "Un bénéfice de *18,6 milliards*",
+   "body": "2023 : 3,08 Md F.\n2024 : 18,60 Md F.\n\nD'où vient cet argent ?"
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Signal 1",
+   "title": "Les ventes *reculent de 20 %*",
+   "body": "Chiffre d'affaires 2023 : 38,2 Md F.\nChiffre d'affaires 2024 : 30,7 Md F.\n\nMoins de ventes, bénéfice ×6.\nÇa mérite une question."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Signal 2",
+   "title": "Le gain vient *d'ailleurs*",
+   "big": "+18,9 Md F",
+   "body": "Exploitation : −0,9 Md F.\nRésultat financier : +5,2 Md F.\nImpôt : −4,6 Md F.\nHors activité ordinaire,\navec des cessions de filiales :"
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Signal 3",
+   "title": "Distribué : *plus que le bénéfice*",
+   "body": "Bénéfice 2024 : 18,6 Md F.\nVersé aux actionnaires : 28,2 Md F,\ndont 9,6 Md F pris sur la prime d'émission.\n\nUne filiale ne se vend qu'une fois."
+  },
+  {
+   "type": "resultat",
+   "tag": "L'année suivante",
+   "title": "Bénéfice 2025 : *0,47 milliard*",
+   "big": "−97,5 %",
+   "body": "Dividende de l'exercice 2025 : 0 F.\nPourtant l'activité allait mieux :\nventes +5 %, exploitation +0,28 Md F."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "À vérifier avant d'acheter",
+   "title": "3 lignes *avant le dividende*",
+   "body": "1. Les ventes : en hausse ou en baisse ?\n2. Le résultat d'exploitation : positif ?\n3. Le hors activité ordinaire :\nquelle part du bénéfice ?"
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Cherche la source *du bénéfice*",
+   "body": "Les comptes des sociétés cotées\nà la BRVM, sur 5 exercices.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
