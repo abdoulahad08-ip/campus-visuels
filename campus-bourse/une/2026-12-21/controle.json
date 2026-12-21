@@ -1,0 +1,26 @@
+{
+ "seance": "2026-12-18",
+ "reference": "ABSENTE : bilan/2026-12-18/donnees.json n'existe pas ; repli PROCEDURE §1 : brvm.org cours-actions/0, « Dernière mise à jour : vendredi 18 décembre 2026 - 22:45 » (cours_officiels_2026-12-18.txt : symbole, clôture, variation %, volume)",
+ "recoupement": "classeur ligne 18/12 = clôtures officielles (46/46, écart 0 %) ; ligne 21/12 = copie du 18/12, ignorée ; variations recalculées depuis les clôtures officielles du 17/12 = officielles (48/48, ± 0,02) ; Top 5 / Flop 5 officiels = sélection",
+ "series": "19 cours précédents = thermometre/2026-12-17/series.json (dernier cours = clôture officielle 17/12, 46/46)",
+ "selection": "Unilever CI −7,50 (2 titres échangés) ; NEI-CEDA +7,26 ; TotalEnergies CI −7,21 ; Onatel BF +7,17 ; Tractafric +6,81 ; SAFCA CI −6,76 ; SICABLE CI −6,75 ; AGL −6,73 ; Solibra +6,59 ; Oragroup +5,00",
+ "accroche_reel": "NEI-CEDA +7,26 % séance / −3,4 % 1 mois (1 760 → 1 700) = textes",
+ "constat": "5 hausses / 5 baisses ; 7/10 en baisse sur 1 mois ; TotalEnergies CI 2 640, SAFCA CI 2 550, SICABLE CI 2 350, AGL 2 010 = plus bas du mois",
+ "thermo": {
+  "score": 39.92,
+  "zone": "TIÈDE",
+  "n_above": 19,
+  "n": 46,
+  "hausses": 13,
+  "baisses": 25,
+  "stables": 10,
+  "nh": 0,
+  "nl": 10,
+  "veille": "31,76 FROID"
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok (2 lignes), TikTok « Pas un conseil en investissement. », sans signature ni site",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
