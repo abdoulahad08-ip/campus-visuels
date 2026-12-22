@@ -26,14 +26,14 @@ Paliers : P1 = 50–100 payants (MRR > 600 000 FCFA) · P2 = 180–250 payants, 
 DIAGNOSTIC : le goulot n'est pas le nombre de posts, c'est le passage réseaux → site (≈ 24 visites venues de Facebook pour 192 posts)
 et la conversion site → paiement (non mesurée).
 
-## Jalons mensuels (scénario réaliste, prix officiels actuels 5 000 FCFA/mois – 50 000 FCFA/an)
+## Jalons mensuels (scénario réaliste, prix officiels actuels 4 900 FCFA/mois – 49 000 FCFA/an)
 | Fin de mois | Inscrits cumulés | Payants actifs | Visiteurs/mois | Visites venues des réseaux/mois |
 | janv. 2027 | 150 | 15 | 1 500 | 300 |
 | mars 2027 | 450 | 50 (P1) | 3 000 | 800 |
 | juin 2027 | 1 000 | 110 | 5 000 | 1 500 |
 | sept. 2027 | 1 400 | 160 | 6 000 | 1 800 |
 | déc. 2027 | 1 800 | 198 | 7 000 | 2 000 |
-NB : à 5 000 FCFA/mois, 198 payants ≈ 1 000 000 FCFA de MRR (la projection de 2,7 M suppose 10 000 / 25 000 FCFA) : décision de prix = utilisateur.
+NB : à 4 900 FCFA/mois, 198 payants ≈ 970 000 FCFA de MRR (la projection de 2,7 M suppose 10 000 / 25 000 FCFA) : décision de prix = utilisateur.
 
 ## Leviers (par ordre d'impact)
 1. Faire CLIQUER : chaque post renvoie vers UNE action précise sur le site (« ouvre la fiche Sonatel », « compare 2 banques »), pas vers

@@ -1,7 +1,7 @@
 # Méthode de conversion Campus Bourse (décision du 23 nov 2026)
 ## PRIX CONFIRMÉS (11 déc 2026, décision de l'utilisateur) — PRIORITAIRE
-Les prix restent 5 000 FCFA par mois et 50 000 FCFA par an (pas de 4 900 / 49 000). Formulation autorisée pour l'annuel :
-« 50 000 FCFA par an, soit 2 mois offerts par rapport au mensuel » (12 × 5 000 = 60 000). C'est un fait de prix, pas une promotion :
+Les prix sont 4 900 FCFA par mois et 49 000 FCFA par an (décision de l'utilisateur du 22/12/2026, identiques au site). Formulation autorisée pour l'annuel :
+« 49 000 FCFA par an, soit 2 mois offerts par rapport au mensuel » (12 × 4 900 = 58 800). C'est un fait de prix, pas une promotion :
 aucune autre remise, date limite ou offre spéciale sans décision de l'utilisateur.
 
 
@@ -44,7 +44,7 @@ Les 5 niveaux : Découvreur (comprendre la BRVM) → Apprenant (comprendre les i
 3. La solution : « Je dispose d'outils pour analyser et comparer les entreprises. »
 4. La confiance : « Je comprends les indicateurs et la méthodologie. »
 5. La valeur : « L'abonnement m'apporte assez d'utilité pour justifier son prix. »
-Justifier les 5 000 FCFA/mois par du concret : temps économisé, analyses accessibles, comparaisons disponibles, méthodologie transparente, fonctionnalités Premium. Jamais par un rendement espéré.
+Justifier les 4 900 FCFA/mois par du concret : temps économisé, analyses accessibles, comparaisons disponibles, méthodologie transparente, fonctionnalités Premium. Jamais par un rendement espéré.
 
 ## Répartition par créneau
 | Créneau | Cible / niveau | Motivation dominante | Déclencheur |
@@ -82,7 +82,7 @@ Dire « les sociétés cotées à la BRVM » ; le chiffre 46 seulement quand il 
 ## Les 3 promesses à marteler
 - **Facilité (zéro friction, tout centralisé)** : plus besoin de télécharger des dizaines de rapports annuels, d'éplucher le Bulletin Officiel de la Cote chaque soir ni de bricoler des fichiers Excel. Les 5 derniers exercices officiels, les ratios (PER, ROE, PEG, marge de sécurité), les dividendes et les graphiques sont déjà calculés, à jour et classés par secteur : Banque 17, Industrie 7, Distribution 6, Consommation 5, Agro-industrie 4, Télécoms 3, Transport 2, Services publics 2.
 - **Solutions concrètes (du diagnostic à l'allocation)**, sans jamais décider à la place de l'utilisateur : 1. Filtrer (Top BRVM, Master Liste) → 2. Comparer (Comparateur) → 3. Valider le prix et le moment (prix sécurisé, analyse technique) → 4. Protéger (Mon portefeuille, alerte 35 %).
-- **Valeur perçue (transformer le doute en discipline)** : pour 5 000 FCFA/mois, l'abonné achète des dizaines d'heures économisées, une protection contre les achats impulsifs au plus haut et une méthode reproductible pour bâtir son patrimoine à la BRVM.
+- **Valeur perçue (transformer le doute en discipline)** : pour 4 900 FCFA/mois, l'abonné achète des dizaines d'heures économisées, une protection contre les achats impulsifs au plus haut et une méthode reproductible pour bâtir son patrimoine à la BRVM.
 
 ## Formulations interdites (même si elles viennent d'un document interne)
 « sait au franc près », « élimine la peur », « fin des achats impulsifs » présenté comme garanti, « méthode institutionnelle » / « analyste institutionnel », tout chiffre de marché non sourcé et daté (ex. une hausse de la BRVM sur une période), « temps réel ». Utiliser : « aide à éviter », « vous protège contre », « méthode d'analyste, reproductible ».
@@ -111,7 +111,7 @@ On éduque, on apporte beaucoup de valeur, de bonnes informations, des réponses
 | Valeurs / personnalité | Rigueur, pédagogie, transparence · sérieuse, accessible, méthodique · identité : rigueur, autonomie, discipline |
 | Différenciation (5 axes) | Spécialisation BRVM · Pédagogie · Structuration (méthode cohérente) · Comparaison (critères identifiables) · Continuité (suivi régulier) |
 | Associations à installer | Campus Bourse = BRVM · analyse financière · compréhension des entreprises · comparaison des actions · décision structurée |
-| Offres (noms officiels) | Campus Bourse Découverte (gratuit) · Campus Bourse Premium Mensuel (5 000 FCFA) · Campus Bourse Premium Annuel (50 000 FCFA, paiement unique, sans renouvellement automatique) · essai Premium 7 jours sans carte bancaire |
+| Offres (noms officiels) | Campus Bourse Découverte (gratuit) · Campus Bourse Premium Mensuel (4 900 FCFA) · Campus Bourse Premium Annuel (49 000 FCFA, paiement unique, sans renouvellement automatique) · essai Premium 7 jours sans carte bancaire |
 | Accroche d'offre | « Commence gratuitement. Passe au Premium quand tu es prêt. » |
 
 ## Cibles (mise à jour du 25 nov 2026 : remplace l'ordre de priorité ci-dessus)
@@ -141,9 +141,9 @@ Attirer par l'éducation gratuite (TikTok, LinkedIn, Facebook, X) → prouver la
 Conséquences pour les posts :
 1. **On ne vend jamais l'abonnement sur les réseaux : on vend le déclic intellectuel.** Chaque post est une « micro-preuve d'autorité » : une analyse claire et gratuite qui résout UN problème précis de l'investisseur BRVM (ex. « Pourquoi un dividende élevé peut être un piège », « Deux banques cotées comparées en 4 ratios »). Le lecteur doit se dire « ce compte m'aide à mieux décider », pas « ce compte veut me vendre ».
 2. **Le CTA pousse vers le « moment Aha » gratuit, pas vers le paiement.** CTA à privilégier (varier) : « Commence gratuitement : ouvre la fiche d'une société que tu suis. » · « Crée ton compte Découverte et compare deux sociétés. » · « Teste gratuitement : regarde les 4 piliers d'une société que tu détiens. » Le prix Premium n'apparaît que dans les posts qui traitent le frein « prix » ou « offre peu claire ».
-3. Ancrage du prix (seulement dans ces posts-là) : comparer le prix de l'abonnement au temps gagné et au montant investi (« 5 000 FCFA par mois, comparé au montant que tu engages sur un seul ordre »). Jamais de calcul de perte évitée non vérifiable (interdit : « une seule mauvaise entrée coûte 10 fois l'abonnement »).
+3. Ancrage du prix (seulement dans ces posts-là) : comparer le prix de l'abonnement au temps gagné et au montant investi (« 4 900 FCFA par mois, comparé au montant que tu engages sur un seul ordre »). Jamais de calcul de perte évitée non vérifiable (interdit : « une seule mauvaise entrée coûte 10 fois l'abonnement »).
 4. Les comparaisons de sociétés nommées (ex. Sonatel vs Orange CI) restent factuelles : ratios publics sourcés, aucun gagnant, aucun statut (Acheter / Surveiller / Attendre), score ou prix sécurisé de la plateforme.
-5. Les noms d'offres restent : Découverte, Premium Mensuel (5 000 FCFA), Premium Annuel (50 000 FCFA). Ne pas utiliser « PRO » ni d'autres prix.
+5. Les noms d'offres restent : Découverte, Premium Mensuel (4 900 FCFA), Premium Annuel (49 000 FCFA). Ne pas utiliser « PRO » ni d'autres prix.
 6. Le numéro WhatsApp ne figure pas dans les posts automatiques (décision du 22 nov). La conclusion des ventes sur WhatsApp est faite par l'utilisateur (voir campus-bourse/vente-whatsapp.md).
 
 ## VISUELS « PREUVE PRODUIT » avec de VRAIES captures (décision du 25 nov 2026)
@@ -175,7 +175,7 @@ Principe : la personne décide de nous faire confiance bien avant de regarder le
    - Argent : coût de l'outil vs coût d'une erreur (sans chiffre de perte inventé ; exemple pédagogique fictif annoncé comme tel).
    - Sympathie : ton chaleureux, « bâti au Sénégal pour l'UEMOA », réponses aux commentaires.
 4. Vendre un enrichissement, pas une dépense : quand le prix apparaît (posts « prix / offre » seulement), le ramener à l'usage :
-   « 5 000 FCFA/mois, moins qu'une erreur de quelques titres achetés trop cher » (formulation générale, aucun chiffre de gain promis).
+   « 4 900 FCFA/mois, moins qu'une erreur de quelques titres achetés trop cher » (formulation générale, aucun chiffre de gain promis).
 5. Faire « toucher » le produit et réduire le risque (Canevet n°24 et 97) : CTA vers l'action gratuite la plus parlante
    (« ouvre la fiche d'une société que tu suis »), l'essai Premium 7 jours sans carte, le paiement unique sans renouvellement auto.
 6. MIX ÉDITORIAL HEBDOMADAIRE 60 / 20 / 20 (Canevet n°74), par réseau (remplace l'ancien 80/20, la règle « valeur d'abord » reste) :
