@@ -1,0 +1,15 @@
+{
+ "accroche": "Action à petit cours = action pas chère ?",
+ "probleme": [
+  "Tu compares deux cours, pas deux sociétés",
+  "Le bénéfice par action, tu l'ignores"
+ ],
+ "solution": "Comparer aligne 2 sociétés sur les mêmes critères. Ici : la tendance",
+ "capture": "campus-bourse/captures/sources/m_tendance_volatilite.jpg",
+ "benefices": [
+  "Deux sociétés sur un écran",
+  "Les mêmes critères pour les deux",
+  "Tu vois où elles diffèrent"
+ ],
+ "fin": "Essai gratuit 7 jours"
+}
