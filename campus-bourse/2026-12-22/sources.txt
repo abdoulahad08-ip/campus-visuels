@@ -1,0 +1,6 @@
+Post du jour 2026-12-22 (mardi) — fiche ETI (ETIT), version X manuelle. TikTok 09h30 non programmé (REGLES_TIKTOK.md du 16/12).
+Classeur v8 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8 :
+- Données historiques ETI 2025 : PNB 1 424,26 Md ; RN 236,78 Md ; BNPA 10,00 ; dividende 0,92 ; nb actions 23 731 207 437 (2024 : 18 084 106 722, valeur reprise dans fiche.json).
+- Données historiques ECONBANK CI 2025 : RN 63,48 Md ; BNPA 1 153,16.
+- Portefeuille Titres ligne 8 : ETI 49 F ; ECONBANK CI 13 800 F (séance du 21/12).
+PER = cours / BNPA : ETI 49/10 = 4,9x ; Ecobank CI 13 800/1 153,16 = 12,0x.
