@@ -55,6 +55,11 @@ def main():
                 if re.search(r"\b" + re.escape(soc) + r"\b", n): cnt[soc] = cnt.get(soc, 0) + 1
     vues = sorted([(v, k) for k, v in cnt.items() if v >= 3], reverse=True)
     if vues: print("Sociétés déjà très citées sur 7 jours :", ", ".join(f"{k} ({v})" for v, k in vues))
+    usee = bool(re.search(r"\b(5|cinq) (derniers )?exercices\b", norme(txt)))
+    if usee:
+        deja = sum(1 for d, th, su in rows if (auj - d).days <= 7 and "[5ex]" in su)
+        print("FORMULE USÉE « 5 exercices » :", "déjà utilisée cette semaine -> la retirer" if deja else "permise 1 fois cette semaine si c'est le sujet (noter [5ex])")
+        if deja: top = max(top, .34)
     print("VERDICT :", "REPETITION" if top >= .34 else "A SURVEILLER" if top >= .22 else "OK", f"(score max {top:.2f})")
 
 if __name__ == "__main__":

@@ -16,12 +16,14 @@ accroche (question qui pique + vrai chiffre BRVM) → 1 à 3 étapes (un seul ch
 À RETENIR + question + « Commente le nom d'une société » → fin (champ "cta_fin" : 2 lignes, tension puis solution).
 Zéro vente forcée : 90 % de méthode gratuite, une phrase sobre vers le site à la fin.
 
-## CTA en 2 lignes (tension, puis solution sans friction) — versions CONFORMES, à varier
+## CTA en 2 lignes (tension, puis le GESTE DU JOUR lié au sujet, puis le lien)
+« 5 exercices » / « 5 derniers exercices » : formule usée (22/12/2026), plus dans les CTA ; seulement si c'est le sujet même du post, 1 fois par semaine au plus, noter [5ex] dans journal.csv.
+ — versions CONFORMES, à varier
 Facebook (tutoiement) :
-1. Défi de vérification : « 👉 Et l'action que tu détiens, passe-t-elle ce test ? Ne devine plus : lis ses 5 derniers exercices sur campusbourse.com (essai gratuit 7 jours). »
+1. Défi de vérification : « 👉 Et l'action que tu détiens, passe-t-elle ce test ? Ne devine plus : fais le calcul sur campusbourse.com (essai gratuit 7 jours). »
 2. Effet miroir : « 👉 En bourse, ce qu'on ignore coûte souvent plus cher que ce qu'on paie. Avant ton prochain ordre, lis les chiffres de la société sur campusbourse.com (7 jours gratuits). »
-3. Lien titre : « 👉 Les 5 derniers exercices de <Société> ne racontent pas la même histoire que son cours du jour. Lis-les sur https://campusbourse.com/titres/<slug> (essai gratuit 7 jours). »
-4. Commentaire : « 👉 Commente le nom d'une société de la BRVM : la plus demandée sera dans un prochain secret, avec ses vrais chiffres. Ses 5 exercices sont déjà sur campusbourse.com (essai gratuit 7 jours). »
+3. Lien titre : « 👉 Le bénéfice de <Société> depuis 2021 ne raconte pas la même histoire que son cours du jour. Regarde-le sur https://campusbourse.com/titres/<slug> (essai gratuit 7 jours). »
+4. Commentaire : « 👉 Commente le nom d'une société de la BRVM : la plus demandée sera dans un prochain secret, avec ses vrais chiffres. Ses chiffres sont déjà sur campusbourse.com (essai gratuit 7 jours). »
 LinkedIn : mêmes idées en vouvoiement. TikTok : « Commente le nom d'une société 👇 » dans l'accroche.
 INTERDIT dans tout CTA : « vraie note », « score », « vraie valeur », « je te dis si elle est solide », « NE PAS ACHETER », « zone d'achat (sécurisé) »,
 nombre de titres par statut de la plateforme, durée chiffrée non vérifiée (« en 10 secondes »). Les sociétés commentées deviennent des secrets FACTUELS, jamais un avis.
@@ -35,7 +37,7 @@ nombre de titres par statut de la plateforme, durée chiffrée non vérifiée (�
      hashtags, DONT OBLIGATOIREMENT #SecretDeLaBourse (le garde-fou garde le post de 12h qui le porte) : #SecretDeLaBourse #BRVM #Bourse #InvestirEnAfrique #CampusBourse #FinanceTikTok
    - LinkedIn 6b022cbaece6dfde5f4d7f8b, 12:30 : assets [{document:{id, title:"Le secret de la bourse n° N : <titre>"}}] ; texte en VOUVOIEMENT,
      6 à 9 courts paragraphes : le fait, la question, l'explication, le réflexe à retenir, la question en commentaire, mention finale + 4 hashtags.
-     JUSTE AVANT la mention finale, la ligne CTA (22/12/2026) : « Et les sociétés que vous suivez, passent-elles ce test ? Leurs 5 derniers exercices sont sur https://campusbourse.com (essai gratuit de 7 jours, sans carte bancaire). »
+     JUSTE AVANT la mention finale, la ligne CTA (22/12/2026) : un CTA en 2 lignes lié au GESTE du jour (ex. « Faites ce calcul sur les sociétés que vous suivez : https://campusbourse.com, essai gratuit de 7 jours, sans carte bancaire. »), différent de celui de la veille
    - Facebook 6b0708a98541f09ecb9f4370, 13:00 : metadata {facebook:{type:"reel"}}, assets [{video:{id}}] ; texte en TUTOIEMENT : 🔑 accroche,
      « Personne. / La réponse », calcul en 2-3 lignes, « Le secret : … », question + « Réponds en commentaire 👇 », lien vers la fiche
      (https://campusbourse.com/titres/<slug> si une société est citée, sinon https://campusbourse.com/inscription) + « essai gratuit 7 jours, sans carte bancaire »,

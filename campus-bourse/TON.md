@@ -7,7 +7,7 @@ Chaque post active AU MOINS 4 des 7 leviers. Noter les leviers utilisés dans jo
 | E Émotion | la situation du lecteur (son argent, son ordre, sa peur de se tromper, sa fierté d'avoir compris) ; jamais d'émotion inventée prêtée à quelqu'un | « Tu as touché ton dividende. Et pourtant tu as perdu de l'argent. » |
 | C Curiosité | une question ouverte en tête, la réponse plus loin ; une boucle qui ne se ferme qu'à la fin | « Pourquoi 3 sociétés font plus de la moitié des échanges ? » |
 | Co Confiance | dire ce qu'on ne sait pas ; montrer les limites (« constat passé ») ; jamais de promesse | « On ne sait pas où ira le cours. Voici ce que disent les comptes. » |
-| A Autorité | une méthode nommée, un calcul refait devant le lecteur, 5 exercices, données officielles ; jamais « nous sommes les meilleurs » | « Divise le dividende par le bénéfice. Voici ce que ça donne pour 47 sociétés. » |
+| A Autorité | une méthode nommée, un calcul refait devant le lecteur, plusieurs années de comptes, données officielles ; jamais « nous sommes les meilleurs » | « Divise le dividende par le bénéfice. Voici ce que ça donne pour 47 sociétés. » |
 | P Preuve | un vrai chiffre, une vraie date, une vraie société (vérifiés : BOC, classeur, bilan du jour) ; jamais de témoignage ni de chiffre d'utilisateurs inventé | « 638 F versés pour 100 F gagnés. Exercice 2025. » |
 | F Facilité | une idée par post, un chiffre en gros par visuel, phrases ≤ 12 mots, mots simples, un geste concret à faire | « Le réflexe : regarde le nombre d'actions avant le cours. » |
 
@@ -21,3 +21,5 @@ Interdits inchangés : statuts, scores, verdicts, prix sécurisé, prévisions, 
    - Société listée « déjà très citée sur 7 jours » → ne pas en faire la vedette (sauf fiche du jour et constats de séance), en choisir une autre.
 3. Varier aussi la FORME : alterner question, chiffre choc, scène (« Tu ouvres ton relevé… »), contraste (« Vendredi… Lundi… »), défi (« Fais ce calcul »). Jamais deux fois la même forme d'accroche le même jour sur le même réseau.
 4. Varier le CTA parmi les modèles conformes (secrets/PROCEDURE.md) : jamais le même CTA deux jours de suite sur le même créneau.
+5. Formules usées, à ne plus répéter : « 5 exercices » / « 5 derniers exercices » (1 fois par semaine au plus, seulement si c'est le sujet ; noter [5ex]).
+   Toute formule qui revient dans plus de 2 posts sur 7 jours devient usée : la remplacer par le geste concret du jour.

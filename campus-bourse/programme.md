@@ -183,7 +183,7 @@ Objectif : convertir l'audience du jour en essais gratuits et en abonnés Premiu
 Rotation (ne jamais répéter la même fonctionnalité 2 soirs de suite ; varier l'angle) :
 - lundi : UN PROBLÈME → LA SOLUTION Campus Bourse (ex. « Tu passes des heures sur les rapports annuels ? Les fiches société les résument. »)
 - mardi : UNE FONCTIONNALITÉ EN DÉMO (capture réelle de campus-bourse/captures/rendus ou modele/, jamais d'interface inventée)
-- mercredi : AVANT / APRÈS (sans Campus Bourse : rumeurs, calculs à la main ; avec : chiffres sur 5 exercices, comparateur…)
+- mercredi : AVANT / APRÈS (sans Campus Bourse : rumeurs, calculs à la main ; avec : les comptes sur plusieurs années, comparateur…)
 - jeudi : « CE QUE TU OBTIENS » (gratuit vs Premium : uniquement ce qui existe vraiment, prix officiel 4 900 FCFA/mois ou 49 000 FCFA/an)
 - vendredi : FIDÉLISATION (pour les abonnés : une fonctionnalité qu'ils n'utilisent peut-être pas encore, comment en tirer plus, rappel de rester informé chaque jour avec La une et le bilan)
 - samedi : LA MÉTHODE (Comprendre · Analyser · Décider : comment Campus Bourse accompagne chaque étape)

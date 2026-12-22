@@ -34,7 +34,7 @@ chaque bilan explique la séance (valeur d'abord) puis montre en quoi Campus Bou
   inhabituel, écart entre l'indice et la majorité des titres, titres peu liquides…) + « La leçon : … ». Jamais de prévision, jamais d'achat/vente.
 - LA SOLUTION CAMPUS BOURSE : relie le constat à UNE fonctionnalité réelle (campus-bourse/programme.md) :
   baromètre du marché (titres en survente, près du plus bas / plus haut), analyse technique (RSI, Bollinger, volatilité, supports/résistances),
-  fiche société (ROE, PER, taux de distribution, 5 exercices), comparateur, alerte de concentration 35 %, liste de suivi.
+  fiche société (ROE, PER, taux de distribution, historique des comptes), comparateur, alerte de concentration 35 %, liste de suivi.
   Puis le CTA : « Commence gratuitement : ouvre la fiche d'une société que tu suis → https://campusbourse.com » (LinkedIn : vouvoiement).
 - Conformité (bloquant) : aucune source citée (ni brvm.org, ni autre site, ni « Données : … ») ; aucun statut (Acheter/Surveiller/Attendre/Éviter),
   score, note, badge, prix sécurisé ou projection pour une société nommée ; aucune performance passée de la méthode ; pas de « temps réel » ;
