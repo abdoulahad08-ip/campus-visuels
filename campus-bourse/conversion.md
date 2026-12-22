@@ -116,6 +116,19 @@ On éduque, on apporte beaucoup de valeur, de bonnes informations, des réponses
 | Offres (noms officiels) | Campus Bourse Découverte (gratuit) · Campus Bourse Premium Mensuel (4 900 FCFA) · Campus Bourse Premium Annuel (49 000 FCFA, paiement unique, sans renouvellement automatique) · essai Premium 7 jours sans carte bancaire |
 | Accroche d'offre | « Commence gratuitement. Passe au Premium quand tu es prêt. » |
 
+## PSYCHOLOGIE DU LECTEUR : ON VEND CE QU'IL DÉSIRE, PAS LE PRODUIT (décision de l'utilisateur, 22/12/2026) — PRIORITAIRE
+Chaque post vise UNE psychologie, choisie avant d'écrire et notée dans journal.csv : [psy: succes | temps | avenir].
+Le produit n'est jamais le sujet : il est le moyen. On montre ce que la personne devient ou gagne en temps, en clarté, en maîtrise.
+| Psychologie | Ce qu'on lui vend | Ressorts (conformes) | Exemples d'accroche | Canal privilégié |
+|---|---|---|---|---|
+| succes — le bâtisseur ambitieux (profil B, souvent un homme actif qui veut réussir) | L'image de celui qui a réussi parce qu'il décide avec méthode : respecté, autonome, qui ne suit plus les rumeurs | statut, maîtrise, fierté d'avoir compris avant les autres ; « ceux qui lisent les comptes » vs « ceux qui suivent la foule » | « Ceux qui lisent les comptes ne paniquent pas un jour de baisse. » · « Le jour où tu as compris ça, tu n'achètes plus comme avant. » | Facebook, X |
+| temps — le cadre, l'entrepreneur, la personne aisée et pressée (profil C) | Du temps : tout au même endroit, déjà calculé, lisible en quelques minutes ; plus de rapports annuels à éplucher le week-end | efficacité, sérénité, contrôle sans effort ; vouvoiement sur LinkedIn | « Les comptes de toutes les sociétés cotées, sans ouvrir un seul rapport annuel. » · « Votre temps vaut plus que vos tableaux Excel. » | LinkedIn, e-mails |
+| avenir — l'étudiant, le jeune actif (profil A) | Le rêve et l'avenir : la compétence qui le suivra toute sa vie, le projet qu'il construit dès aujourd'hui avec de petits montants | ambition, appartenance à une génération qui comprend l'argent, fierté d'apprendre tôt | « À 22 ans, savoir lire un bilan, c'est 40 ans d'avance. » · « Tes parents n'ont pas appris ça à l'école. Toi, tu peux. » | TikTok, Facebook |
+Règles : sur une même journée, les 3 psychologies sont servies (au moins 1 post chacune) ; jamais la même 3 fois de suite sur un réseau.
+LIMITES (bloquantes) : le « succès », le « rêve » et « l'avenir » se vendent par la compétence, la clarté, l'autonomie et le temps gagné — JAMAIS par l'argent promis :
+aucun gain chiffré ni promis, aucune « liberté financière », aucun « devenir riche », aucune image de luxe (voiture, liasses, villa) liée à la bourse,
+aucun témoignage inventé, aucun « en 10 secondes » non vérifié. Le passé ne garantit rien : le dire quand un chiffre de cours est montré.
+
 ## Cibles (mise à jour du 25 nov 2026 : remplace l'ordre de priorité ci-dessus)
 - **Prioritaire – Profil B, l'investisseur régulier** (connaît les bases, manque de méthode) : Campus Bourse = analyser avec méthode. « Passez de la simple observation des cours à l'analyse structurée des entreprises. »
 - **Acquisition et éducation – Profil A, le débutant** : Campus Bourse = comprendre la bourse. « La Bourse devient plus accessible lorsque l'on comprend les entreprises dans lesquelles on investit. »

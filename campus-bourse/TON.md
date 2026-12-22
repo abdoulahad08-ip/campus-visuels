@@ -1,6 +1,6 @@
 # TON CAMPUS BOURSE — 7 LEVIERS, ZÉRO RÉPÉTITION (demande de l'utilisateur, 22/12/2026) — S'APPLIQUE À TOUT CONTENU
 
-Chaque post active AU MOINS 4 des 7 leviers. Noter les leviers utilisés dans journal.csv : [leviers: S,E,C,Co,A,P,F].
+Chaque post vise UNE psychologie (conversion.md, section PSYCHOLOGIE DU LECTEUR : succes, temps ou avenir) et active AU MOINS 4 des 7 leviers. Noter dans journal.csv : [psy: …] [leviers: S,E,C,Co,A,P,F].
 | Levier | Comment (autorisé) | Exemple d'accroche |
 |---|---|---|
 | S Surprise | un fait vérifié qui contredit une idée reçue ; le chiffre le plus inattendu de la donnée | « Sonatel a perdu 90 % en un week-end. Personne n'a perdu un franc. » |
