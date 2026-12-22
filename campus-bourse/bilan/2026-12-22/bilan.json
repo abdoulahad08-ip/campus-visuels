@@ -1,0 +1,100 @@
+{
+ "date_txt": "Mardi 22 décembre 2026",
+ "titre": "Orange CI porte la hausse",
+ "theme": "clair",
+ "indice": {
+  "niveau": 479.35,
+  "var_pct": 0.59,
+  "var_pts": 2.8,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55,
+   479.35
+  ]
+ },
+ "hausses": 19,
+ "stables": 9,
+ "baisses": 20,
+ "capitaux": "1,35 Md FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": 1.536
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "pts": 0.912
+  },
+  {
+   "sym": "UNLC",
+   "nom": "Unilever CI",
+   "pts": 0.731
+  },
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank ETI",
+   "pts": -0.461
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "UNLC",
+   "nom": "Unilever CI",
+   "var": 7.5,
+   "detail": "Clôture 44 745 F · 4 titres échangés"
+  },
+  {
+   "sym": "SDSC",
+   "nom": "AGL",
+   "var": 6.32,
+   "detail": "Clôture 2 270 F · 17,5 MF échangés"
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "var": 4.71,
+   "detail": "Clôture 14 450 F · 31,0 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "NEIC",
+   "nom": "NEI-CEDA CI",
+   "var": -5.6,
+   "detail": "Clôture 1 600 F · 2,7 MF échangés"
+  },
+  {
+   "sym": "FTSC",
+   "nom": "Filtisac CI",
+   "var": -4.76,
+   "detail": "Clôture 1 400 F · 4,0 MF échangés"
+  },
+  {
+   "sym": "SCRC",
+   "nom": "Sucrivoire CI",
+   "var": -3.08,
+   "detail": "Clôture 1 260 F · 11,8 MF échangés"
+  }
+ ],
+ "lecture": "Unilever CI gagne 7,50 % sur 4 titres échangés, soit 169 620 F. La leçon : une hausse sans volume ne dit rien de la société.",
+ "solution": "Sur Campus Bourse, compare deux sociétés sur leurs comptes. Essai gratuit.",
+ "accroche_video": "+7,50 % en une séance… sur 4 actions échangées"
+}
