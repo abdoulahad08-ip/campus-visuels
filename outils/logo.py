@@ -1,32 +1,51 @@
-"""Logo Campus Bourse (marque/logo_campus_bourse_source.jpg, fourni le 25 nov 2026).
-badge(h, mode) -> RGBA : logo posé sur un badge ivoire arrondi (comme la barre du site), lisible sur fond vert.
-mode "h" = horizontal (icône + CAMPUS BOURSE), "v" = logo complet avec la devise."""
+"""Logo Campus Bourse — NOUVEAUX LOGOS fournis le 22/12/2026 :
+  marque/logo_carre_fond_blanc_source.png      (2048x2048 : icône CB, CAMPUS BOURSE, COMPRENDRE • ANALYSER • DÉCIDER, fond blanc)
+  marque/logo_horizontal_negatif_source.png    (2400x640 : même logo en blanc sur vert #0B4D36)
+badge(h, mode)  -> RGBA : logo sur un badge ivoire arrondi, lisible sur tous les fonds (utilisé par tous les visuels).
+   mode "h" = icône + CAMPUS BOURSE ; "hd" = icône + CAMPUS BOURSE + devise ; "v" = logo carré complet (icône, nom, devise).
+negatif(h, devise=True) -> RGBA transparent : logo blanc (barres or/vert) à poser directement sur un fond vert foncé.
+Ne pas redessiner, recolorer ni déformer le logo : uniquement recadrer et mettre à l'échelle."""
 import os
 from PIL import Image, ImageDraw
-HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "..", "marque", "logo_campus_bourse.png")
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); M = os.path.join(HERE, "..", "marque")
+CARRE = os.path.join(M, "logo_carre_fond_blanc_source.png")
+NEG = os.path.join(M, "logo_horizontal_negatif_source.png")
 CREME = (250, 248, 243)
+VERT_LOGO = (11, 77, 54)
 _cache = {}
+
+def _carre():
+    if "carre" not in _cache:
+        a = np.array(Image.open(CARRE).convert("RGB")).astype(float)
+        t = np.clip((a.min(axis=2) - 225) / 25.0, 0, 1)[..., None]      # blanc -> crème du badge
+        _cache["carre"] = Image.fromarray((a * (1 - t) + np.array(CREME) * t).astype("uint8"))
+    return _cache["carre"]
+
+# zones mesurées sur le fichier carré (2048x2048)
+ICONE = (554, 591, 1495, 1149)
+NOM = (305, 1233, 1741, 1343)
+DEVISE = (301, 1407, 1747, 1459)
 
 def _lockup(mode):
     if mode in _cache: return _cache[mode]
-    im = Image.open(SRC).convert("RGB")
-    import numpy as np
-    a = np.array(im).astype(int); light = a.min(axis=2)
-    t = np.clip((light - 215) / 25.0, 0, 1)[..., None]   # fond clair -> crème uniforme
-    a = a * (1 - t) + np.array(CREME) * t
-    im = Image.fromarray(a.astype("uint8"))
-    d = ImageDraw.Draw(im)
+    im = _carre()
     if mode == "v":
-        out = im.crop((300, 300, 1750, 1720))
+        out = im.crop((250, 540, 1800, 1510))
     else:
-        icon = im.crop((490, 350, 1560, 1140))
-        d.rectangle((340, 1230, 570, 1275), fill=CREME); d.rectangle((1480, 1230, 1710, 1275), fill=CREME)
-        txt = im.crop((345, 1185, 1705, 1595))  # CAMPUS / BOURSE (filets effacés)
-        k = 0.95 * icon.height / txt.height
-        txt = txt.resize((int(txt.width * k), int(txt.height * k)), Image.LANCZOS)
-        out = Image.new("RGB", (icon.width + 60 + txt.width, icon.height), CREME)
-        out.paste(icon, (0, 0)); out.paste(txt, (icon.width + 60, (icon.height - txt.height) // 2))
+        icon = im.crop(ICONE); nom = im.crop(NOM)
+        parts = [nom] + ([im.crop(DEVISE)] if mode == "hd" else [])
+        kn = 0.36 * icon.height / nom.height                         # proportions du logo horizontal officiel
+        nom = nom.resize((int(nom.width * kn), int(nom.height * kn)), Image.LANCZOS)
+        bloc_h = nom.height
+        if mode == "hd":
+            dv = parts[1]; kd = nom.width / dv.width
+            dv = dv.resize((nom.width, int(dv.height * kd)), Image.LANCZOS); bloc_h += int(nom.height * .55) + dv.height
+        gap = int(icon.height * .18)
+        out = Image.new("RGB", (icon.width + gap + nom.width, icon.height), CREME)
+        out.paste(icon, (0, 0)); y = (icon.height - bloc_h) // 2
+        out.paste(nom, (icon.width + gap, y))
+        if mode == "hd": out.paste(dv, (icon.width + gap, y + nom.height + int(nom.height * .55)))
     _cache[mode] = out
     return out
 
@@ -40,5 +59,21 @@ def badge(h, mode="h", pad=None):
     b.paste(lk, ((W - lk.width) // 2, pad))
     return b
 
+def negatif(h, devise=True):
+    """Logo négatif officiel, fond vert rendu transparent (bords adoucis), hauteur h."""
+    key = ("neg", devise)
+    if key not in _cache:
+        a = np.array(Image.open(NEG).convert("RGB")).astype(float)
+        d = np.abs(a - np.array(VERT_LOGO)).sum(axis=2)
+        alpha = np.clip(d / 60.0, 0, 1)
+        rgb = np.where(alpha[..., None] > 0, (a - np.array(VERT_LOGO) * (1 - alpha[..., None])) / np.maximum(alpha[..., None], 1e-3), 0)
+        if not devise: alpha[415:490, 740:2170] = 0                    # devise retirée, icône intacte
+        im = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), alpha * 255]).astype("uint8"), "RGBA")
+        im = im.crop((90, 160, 2160, 515))
+        _cache[key] = im
+    im = _cache[key]; k = h / im.height
+    return im.resize((int(im.width * k), h), Image.LANCZOS)
+
 if __name__ == "__main__":
-    badge(140).save("/tmp/badge_h.png"); badge(400, "v").save("/tmp/badge_v.png")
+    badge(140).save("/tmp/badge_h.png"); badge(160, "hd").save("/tmp/badge_hd.png"); badge(400, "v").save("/tmp/badge_v.png")
+    negatif(200).save("/tmp/negatif.png")

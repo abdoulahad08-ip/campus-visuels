@@ -144,7 +144,7 @@ def s_retenir(c, t, T, h=H):
 
 def s_fin(c, t, T, h=H):
     im = toile(h) if h != H else fond(False); a = ease(t / .6); d = ImageDraw.Draw(im, "RGBA")
-    y0 = int(h * .23); lg = badge(180 if h == H else 150); im.paste(lg, ((W - lg.width) // 2, y0), lg); d = ImageDraw.Draw(im, "RGBA")
+    y0 = int(h * .23); lg = badge(200 if h == H else 170, "hd"); im.paste(lg, ((W - lg.width) // 2, y0), lg); d = ImageDraw.Draw(im, "RGBA")
     y = y0 + lg.height + 90
     f1 = c.get("cta_fin", ["Ne devine plus.", "Vérifie les chiffres de tes sociétés."])
     g1, g2 = F(M, 44), F(MB, 50)
