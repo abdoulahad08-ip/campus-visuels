@@ -1,0 +1,6 @@
+BICICI (BICC) - Tribunal des actions - Facebook 12h00 - 22/12/2026.
+Resultat net 9,60 (2021) 12,39 16,69 26,22 36,52 Md (2025) ; BNPA 576,18 -> 2 191,20 ; capitaux propres 2025 120,57 Md (ROE 30,3 %) : classeur v8 'Donnees historiques' lignes 340-344.
+Dividendes NETS par action (classeur) : 518,40 (ex. 2021), 401,80 (2022, -22,5 %), 540,90, 830,72 (2024, confirme net par lemarche.finance), 1 157,20 (2025 = 1 315 brut x 0,88, montant brut 1 315 F mystocks.africa ; paiement ex. 2025 annonce BRVM/richbourse 17/06/2026).
+Cours : 31/12/2021 7 400 F (historique/mensuel.csv, BOC ; pas de fractionnement depuis 2017, FRACTIONNEMENTS.csv) ; 21/12/2026 28 150 F, 22 titres, 619 250 F (BOC du 21/12, campus-bourse/bilan/2026-12-21/donnees.json ; 'Portefeuille Titres' ligne 8 concordant).
+PER 7 400/576,18 = 12,84 ; 28 150/2 191,20 = 12,85. Rendement net 518,40/7 400 = 7,0 % ; 1 157,20/28 150 = 4,1 %. Calculs : calculs.py.
+Activite : BICI Cote d'Ivoire (banque ivoirienne). Lien profond verifie : https://campusbourse.com/titres/bicici (HTTP 200).

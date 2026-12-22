@@ -1,0 +1,30 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type": "curiosite", "theme": "ivoire", "tag": "Le Tribunal des actions",
+   "title": "BICICI : bénéfice ×3,8. *Cours ×3,8.*",
+   "body": "Bénéfice : 2021 à 2025.\nCours : fin 2021 au 21/12/2026.\nLe procès de l'action est ouvert."},
+  {"type": "solution", "theme": "ivoire", "tag": "Pièce à décharge n°1",
+   "title": "Le bénéfice a presque *quadruplé*", "big": "De 9,6 à 36,5 Md",
+   "body": "En FCFA, de 2021 à 2025. En 2025, 100 F de capitaux propres ont produit 30 F de bénéfice."},
+  {"type": "solution", "theme": "ivoire", "tag": "Pièce à décharge n°2",
+   "title": "Le prix du bénéfice *n'a pas bougé*", "big": "PER : 12,8 puis 12,8",
+   "body": "Fin 2021 : 7 400 F pour 576 F de bénéfice par action.\n21/12/2026 : 28 150 F pour 2 191 F.\nLe cours a suivi les bénéfices."},
+  {"type": "probleme", "theme": "corail", "tag": "Pièce à charge n°1",
+   "title": "Le rendement a *fondu*", "big": "De 7,0 à 4,1 %",
+   "body": "Rendement net du dividende.\nFin 2021 : 518 F, cours 7 400 F.\n21/12/2026 : 1 157 F, cours 28 150 F."},
+  {"type": "probleme", "theme": "foret", "tag": "Pièce à charge n°2",
+   "title": "Le dividende a déjà *reculé*", "big": "−22 % en 2022",
+   "body": "Net par action : 518 F (exercice 2021), puis 402 F (2022).\nIl est remonté ensuite, jusqu'à 1 157 F (2025)."},
+  {"type": "probleme", "theme": "foret", "tag": "Pièce à charge n°3",
+   "title": "22 actions échangées. *Un seul pays.*",
+   "body": "Séance du 21/12 : 22 titres, 619 250 F.\nUne banque, active en Côte d'Ivoire seulement."},
+  {"type": "solution", "theme": "or", "tag": "Avant de juger",
+   "title": "Les *4 questions* à te poser",
+   "body": "1. D'où vient la hausse du bénéfice ?\n2. 4,1 % de rendement te suffisent ?\n3. Tu sais vendre un titre peu échangé ?\n4. Combien de banques ivoiriennes as-tu déjà ?"},
+  {"type": "cta", "tag": "Campus Bourse",
+   "title": "Coupable ou *non coupable* ?",
+   "body": "À toi de juger. Donne ton verdict en commentaire. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"}
+ ]
+}
