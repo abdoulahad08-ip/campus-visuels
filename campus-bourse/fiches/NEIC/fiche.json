@@ -1,0 +1,17 @@
+{
+ "symbole": "NEIC",
+ "secteur": "Édition",
+ "nom": "NEI-CEDA Côte d'Ivoire",
+ "description": "Éditeur ivoirien de manuels scolaires et de livres. Coté à la BRVM depuis avril 2000, flottant d'environ 18 %.",
+ "date_cours": "22/12/2026",
+ "cours": 1600,
+ "nb_actions": 12765825,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [8.87, 8.98, 8.52, 6.74, 5.14],
+ "rn": [0.98, 1.21, 1.167, -0.759, 2.036],
+ "bnpa": [76.79, 94.96, 91.43, -59.48, 159.54],
+ "dividende": [0.0, 35.25, 81.78, 0.0, 140.39],
+ "roe": [26.13, 24.35, 20.7, -20.41, 35.38],
+ "capitaux_propres": [3.75, 4.97, 5.638, 3.718, 5.755],
+ "lecture": "Le bénéfice 2025 (2,04 Md) est le plus haut depuis 2021, juste après une perte. Le PER de 10,0x repose sur lui seul. Sur le bénéfice moyen 2021-2025, il serait de 22,0x. Un PER se refait sur plusieurs années."
+}

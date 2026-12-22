@@ -63,6 +63,7 @@ def barres(titre, sous, vals, annees, unite, c, t, T, rouge_baisse=True):
     x0, x1, yb, yt = 110, W - 110, 1420, 560; n = len(vals); slot = (x1 - x0) / n; bw = slot * .62
     vmax = max(max(vals), 1e-9); vmin = min(0, min(vals))
     zero = yb - (yb - yt) * (0 - vmin) / (vmax - vmin)
+    dy = 70 if vmin < 0 else 0   # barre négative : son libellé passe sous yb, on descend les années (22/12/2026)
     d.line((x0 - 20, zero, x1 + 20, zero), fill=BORD, width=4)
     for i, v in enumerate(vals):
         a = ease((t - .18 * i) / .7)
@@ -74,8 +75,8 @@ def barres(titre, sous, vals, annees, unite, c, t, T, rouge_baisse=True):
         d.rounded_rectangle((cx - bw / 2, top, cx + bw / 2, bot), 18, fill=col)
         if a > .9:
             d.text((cx, (top - 38) if v >= 0 else (bot + 38)), f"{fr(v, 1)}", font=F(MB, 38), fill=col, anchor="mm")
-        d.text((cx, yb + 60), str(annees[i]), font=F(B, 34), fill=FORET, anchor="mm")
-    d.text((W // 2, yb + 130), unite, font=F(M, 28), fill=GRIS, anchor="mm")
+        d.text((cx, yb + 60 + dy), str(annees[i]), font=F(B, 34), fill=FORET, anchor="mm")
+    d.text((W // 2, yb + 130 + dy), unite, font=F(M, 28), fill=GRIS, anchor="mm")
     mention(d); return im
 
 def s_ca(c, t, T):
