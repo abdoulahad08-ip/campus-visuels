@@ -1,0 +1,26 @@
+{
+ "seance": "2026-12-21",
+ "reference": "bilan/2026-12-21/donnees.json (cours officiels de la séance du 21/12, 48 titres, 11 hausses / 27 baisses / 10 stables)",
+ "recoupement": "classeur ligne 21/12 = clôtures officielles (46/46, écart 0 %) ; ligne 18/12 = veille officielle (46/46) ; ligne 22/12 = copie du 21/12, ignorée ; fenêtre de 20 cours (24/11 → 21/12) = classeur sauf ligne 08/12 (26 titres) déjà remplacée par les cours officiels (anomalie connue, cf. une/2026-12-10)",
+ "series": "thermometre/2026-12-18/series.json décalée d'une séance + clôture officielle 21/12 (46 sociétés)",
+ "selection": "AGL +6,22 ; Erium CI −5,72 ; Tractafric −4,94 ; ETI +4,26 ; LNB −3,97 ; Onatel BF −2,53 ; BOA Bénin −2,44 ; BICI CI +2,36 ; Nestlé CI +2,24 ; Uniwax CI −2,02 (var officielles = recalculées)",
+ "accroche_reel": "AGL +6,22 % séance / −20,8 % 1 mois (2 695 → 2 135) = textes",
+ "constat": "4 hausses / 6 baisses ; 9/10 en baisse sur 1 mois (sauf Tractafric +5,9 %) ; LNB 3 505 et BOA Bénin 8 000 = plus bas du mois",
+ "thermo": {
+  "score": 36.76,
+  "zone": "TIÈDE",
+  "n_above": 16,
+  "n": 46,
+  "hausses": 11,
+  "baisses": 27,
+  "stables": 10,
+  "nh": 0,
+  "nl": 7,
+  "veille": "39,92 TIÈDE (18/12)"
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok (2 lignes), TikTok « Pas un conseil en investissement. », sans signature ni site",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
