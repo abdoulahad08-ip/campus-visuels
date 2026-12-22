@@ -33,9 +33,10 @@ nombre de titres par statut de la plateforme, durée chiffrée non vérifiée (�
      hashtags, DONT OBLIGATOIREMENT #SecretDeLaBourse (le garde-fou garde le post de 12h qui le porte) : #SecretDeLaBourse #BRVM #Bourse #InvestirEnAfrique #CampusBourse #FinanceTikTok
    - LinkedIn 6b022cbaece6dfde5f4d7f8b, 12:30 : assets [{document:{id, title:"Le secret de la bourse n° N : <titre>"}}] ; texte en VOUVOIEMENT,
      6 à 9 courts paragraphes : le fait, la question, l'explication, le réflexe à retenir, la question en commentaire, mention finale + 4 hashtags.
+     JUSTE AVANT la mention finale, la ligne CTA (22/12/2026) : « Et les sociétés que vous suivez, passent-elles ce test ? Leurs 5 derniers exercices sont sur https://campusbourse.com (essai gratuit de 7 jours, sans carte bancaire). »
    - Facebook 6b0708a98541f09ecb9f4370, 13:00 : metadata {facebook:{type:"reel"}}, assets [{video:{id}}] ; texte en TUTOIEMENT : 🔑 accroche,
      « Personne. / La réponse », calcul en 2-3 lignes, « Le secret : … », question + « Réponds en commentaire 👇 », lien vers la fiche
-     (https://campusbourse.com/titres/<slug> si une société est citée, sinon https://campusbourse.com/marche) + « Essai gratuit 7 jours »,
+     (https://campusbourse.com/titres/<slug> si une société est citée, sinon https://campusbourse.com/inscription) + « essai gratuit 7 jours, sans carte bancaire »,
      « Le secret de la bourse n° N. Un nouveau chaque jour à 13h. », mention finale.
    Mention finale : « Campus Bourse | La référence de l'analyse fondamentale à la BRVM » puis « Pas un conseil en investissement. ».
 4. VÉRIFIER : list_posts scheduled → les 3 posts existent à la bonne heure. Si l'un manque, le recréer une fois ; sinon le noter dans rapports/problemes.md.
