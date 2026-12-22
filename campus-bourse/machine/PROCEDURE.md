@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 # LA MACHINE À REMONTER LE TEMPS (Reel, nouveau format)
 
 Validé le 15/12/2026 : choix « 1 » de l'utilisateur. Publication unique : Sonatel le mercredi 16/12 à 19h00, sur Facebook (Reel) et TikTok.

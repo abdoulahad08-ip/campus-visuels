@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 # Bilan de séance BRVM — Campus Bourse (jours ouvrables, Facebook + LinkedIn à 17h30 Dakar (grille du 9 déc))
 Créé le 3 déc 2026 à la demande de l'utilisateur. Format inspiré des bilans de séance de la place, mais AU SERVICE DE CAMPUS BOURSE :
 chaque bilan explique la séance (valeur d'abord) puis montre en quoi Campus Bourse aide à la lire (solution). Tout en français.

@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 # La une du jour — Campus Bourse (jours ouvrables, 09h00 Dakar : TikTok + Facebook ; plus LinkedIn depuis le 10 déc)
 Validée par l'utilisateur le 9 déc 2026. Remplace le « chiffre clé » de 07h45. Exemple validé : campus-bourse/une/exemple-2026-12-08/.
 Principe : les 10 titres qui ont le plus bougé à la DERNIÈRE séance, en CONSTATS chiffrés. JAMAIS de prévision, de projection,

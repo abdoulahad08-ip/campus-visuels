@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 # Affiche « Le cours dans le temps » — 2e image de la fiche société du jour (validé le 14/12/2026)
 
 1. Données à jour : si la dernière date de campus-bourse/historique/mensuel.csv est antérieure à la dernière fin de mois

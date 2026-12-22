@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 # ⚠️ DEPUIS LE 17/12/2026 : CARROUSEL DE 3 IMAGES, PLUS DE REEL (décision de l'utilisateur le 16/12, « Carrousel seul »)
 Cette consigne PRIME sur toute mention de « Reel » ou de reel_carte.mp4 dans la tâche planifiée ou plus bas.
 - Rendu : `python3 -I outils/reel_carte.py campus-bourse/bilan/<séance>/donnees.json - --noms campus-bourse/carte/<séance>/noms.json --carrousel campus-bourse/carte/<séance>/carte`

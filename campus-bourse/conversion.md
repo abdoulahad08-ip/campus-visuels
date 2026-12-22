@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 # Méthode de conversion Campus Bourse (décision du 23 nov 2026)
 ## PRIX CONFIRMÉS (11 déc 2026, décision de l'utilisateur) — PRIORITAIRE
 Les prix sont 4 900 FCFA par mois et 49 000 FCFA par an (décision de l'utilisateur du 22/12/2026, identiques au site). Formulation autorisée pour l'annuel :

@@ -1,3 +1,5 @@
+> ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
+
 > ⚠️ DEPUIS LE 18/12/2026 : plus de fiche sur LinkedIn (LinkedIn = 1 post par jour, le Secret du jour à 12h30). La fiche part sur Facebook seulement. Voir campus-bourse/REGLES_TIKTOK.md.
 
 > **15 déc 2026 (décision de l'utilisateur, chiffres de portée à l'appui : Reels ≈ 50 à 240 personnes, posts images ≈ 2) :
