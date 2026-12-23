@@ -1,0 +1,6 @@
+Post du jour 2026-12-23 (mercredi) — fiche NEI-CEDA CI (NEIC), version X manuelle + texte canal WhatsApp. TikTok 09h30 non programmé (REGLES_TIKTOK.md du 16/12, prime sur toute autre consigne) ; aucun post Buffer.
+Classeur v8 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8 (lu le 23/12/2026) :
+- Données historiques NEI CEDA l. 100-104 : RN 2021-2025 = 0,980 / 1,210 / 1,167 / -0,759 / 2,036 Md ; BNPA 2025 159,54 ; dividende 2025 140,39 ; nb actions 12 765 825. Identique à fiches/NEIC/fiche.json.
+- Portefeuille Titres ligne 8 : NEI CEDA 1 600 F (séance du 22/12).
+Calculs Python : PER 2025 = 1 600 / 159,54 = 10,03x ; capitalisation = 20,43 Md ; RN moyen 2021-2025 = 0,9268 Md ; PER moyen = 20,43 / 0,9268 = 22,04x.
+X : 278 caractères pondérés (lien = 23, « … » = 2). anti_repetition.py : score 0,51 avec la fiche du jour elle-même (version déclinée, attendu) ; autres < 0,34.
