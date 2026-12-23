@@ -1,0 +1,5 @@
+Autopsie d'une erreur 23/12/2026 — personnage fictif « Awa », cours réels d'une société NON nommée : SMB (SMBC).
+Cours de clôture de fin de mois : campus-bourse/historique/mensuel.csv (Bulletins officiels de la cote BRVM, brvm.org) :
+30/08/2024 13 800 ; 31/10/2024 12 230 ; 29/11/2024 9 515 ; 28/02/2025 7 195 ; 27/02/2026 13 400 ; 30/11/2026 16 555.
+Aucun fractionnement SMBC (FRACTIONNEMENTS.csv), aucun saut inexpliqué depuis 2021 (sauts.csv). Cours hors dividendes.
+Calculs : calculs.py. Diversification : hypothèse pédagogique (5 lignes égales, 4 autres lignes stables).

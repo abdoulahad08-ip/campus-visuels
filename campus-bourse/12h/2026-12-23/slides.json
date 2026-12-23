@@ -1,0 +1,13 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type":"curiosite","theme":"foret","tag":"L'Autopsie d'une erreur","title":"Elle a vendu au *plus bas*.","body":"Cas d'école — personnage fictif.\nCours réels d'une société cotée, non nommée."},
+  {"type":"probleme","tag":"Fin août 2024","title":"Awa achète *50 actions*","big":"690 000 F","body":"13 800 F l'action.\nToute son épargne sur un seul titre.\nElle a acheté parce que le cours montait."},
+  {"type":"probleme","theme":"corail","tag":"Novembre 2024","title":"Un seul mois : *−22 %*","big":"−31 %","body":"Fin novembre : 9 515 F l'action.\nDepuis son achat : −31 %.\nChaque soir, elle regarde le cours."},
+  {"type":"probleme","tag":"Février 2025","title":"Elle *vend tout*","big":"−330 250 F","body":"Fin février : 7 195 F l'action.\n−47,9 % en six mois.\nElle n'a jamais ouvert les comptes."},
+  {"type":"resultat","tag":"Un an plus tard","title":"Le cours est *revenu*","big":"13 400 F","body":"Fin février 2026 : 13 400 F.\nFin novembre 2026 : 16 555 F.\nHors dividendes. Le passé ne garantit rien."},
+  {"type":"probleme","theme":"foret","tag":"Le vrai problème","title":"Ce n'était pas *le cours*","body":"Elle ne savait pas ce qu'elle possédait.\nSans les comptes, chaque baisse = panique.\nEt tout était sur un seul titre.\nCe cours aurait pu ne jamais remonter."},
+  {"type":"solution","theme":"ivoire","tag":"La même scène, avec méthode","title":"*3 gestes* avant l'ordre","body":"1. Lire les comptes : ventes, bénéfice, dette.\n2. Cinq lignes de 138 000 F, pas une seule.\n3. Écrire sa règle de vente : les comptes, pas la peur.\nMême chute, 5 lignes : −9,6 % du total\n(si les 4 autres lignes ne bougent pas)."},
+  {"type":"cta","tag":"Campus Bourse","title":"Tu aurais vendu ? *OUI ou NON*","body":"Passe par Décider avant ton prochain ordre. Essai gratuit 7 jours.","big":"campusbourse.com"}
+ ]
+}
