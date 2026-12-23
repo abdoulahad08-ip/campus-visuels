@@ -1,0 +1,101 @@
+{
+ "date_txt": "Mercredi 23 décembre 2026",
+ "titre": "Indice stable, ETI en soutien",
+ "theme": "clair",
+ "indice": {
+  "niveau": 479.29,
+  "var_pct": -0.01,
+  "var_pts": -0.06,
+  "serie": [
+   453.57,
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55,
+   479.35,
+   479.29
+  ]
+ },
+ "hausses": 14,
+ "stables": 16,
+ "baisses": 18,
+ "capitaux": "2,53 Md FCFA",
+ "contributions": [
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank ETI",
+   "pts": 0.46
+  },
+  {
+   "sym": "SGBC",
+   "nom": "Société Générale CI",
+   "pts": -0.194
+  },
+  {
+   "sym": "SDCC",
+   "nom": "SODECI",
+   "pts": -0.193
+  },
+  {
+   "sym": "NSBC",
+   "nom": "NSIA Banque CI",
+   "pts": -0.176
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "BNBC",
+   "nom": "Bernabé CI",
+   "var": 7.06,
+   "detail": "Clôture 1 820 F · 0,3 MF échangés"
+  },
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": 6.79,
+   "detail": "Clôture 1 495 F · 0,8 MF échangés"
+  },
+  {
+   "sym": "ONTBF",
+   "nom": "Onatel BF",
+   "var": 3.53,
+   "detail": "Clôture 2 790 F · 33,3 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "SDCC",
+   "nom": "SODECI",
+   "var": -7.5,
+   "detail": "Clôture 10 360 F · 53,9 MF échangés"
+  },
+  {
+   "sym": "PRSC",
+   "nom": "Tractafric Motors CI",
+   "var": -6.53,
+   "detail": "Clôture 3 365 F · 0,3 MF échangés"
+  },
+  {
+   "sym": "NEIC",
+   "nom": "NEI-CEDA CI",
+   "var": -6.25,
+   "detail": "Clôture 1 500 F · 1,1 MF échangés"
+  }
+ ],
+ "lecture": "ETI gagne 1 F (+2,08 %) et apporte environ +0,5 point, plus que toute autre action. La leçon : le poids d'une action, c'est sa capitalisation, pas son prix.",
+ "solution": "Sur Campus Bourse, la fiche société montre ce qu'il y a derrière le cours : bénéfice, PER, ROE.",
+ "accroche_video": "Une action à 49 F a le plus porté l'indice"
+}
