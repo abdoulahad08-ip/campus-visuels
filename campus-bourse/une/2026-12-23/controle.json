@@ -1,0 +1,28 @@
+{
+ "seance": "2026-12-22",
+ "reference": "bilan/2026-12-22/donnees.json (cours officiels de la séance du 22/12, 48 titres, 19 hausses / 20 baisses / 9 stables)",
+ "recoupement": "classeur ligne 22/12 = clôtures officielles (46/46, écart 0 %) ; ligne 21/12 = veille officielle (46/46) ; ligne 23/12 = copie du 22/12, ignorée ; fenêtre de 20 cours (25/11 → 22/12) = classeur sauf ligne 08/12 (19 titres en écart) déjà remplacée par les cours officiels (anomalie connue, cf. une/2026-12-10)",
+ "series": "thermometre/2026-12-21/series.json décalée d'une séance + clôture officielle 22/12 (46 sociétés)",
+ "selection": "Unilever CI +7,50 ; AGL +6,32 ; NEI-CEDA −5,60 ; Filtisac −4,76 ; Ecobank CI +4,71 ; TotalEnergies CI +3,98 ; BOA Niger +3,18 ; Sucrivoire −3,08 ; SIB +2,78 ; LNB +2,71 (var recalculées = officielles)",
+ "accroche_reel": "AGL +6,32 % séance / −15,6 % 1 mois (2 690 → 2 270) ; textes : même titre, +12,9 % en deux séances (2 010 F le 18/12 = plus bas du mois → 2 270 F le 22/12), −15,6 % sur un mois",
+ "anti_repetition": "accroche du Reel « AGL +x % / −y % sur un mois » = REPETITION (0,63, une du 22/12) ; angle des textes changé (rebond de deux séances depuis le plus bas) : A SURVEILLER 0,26 ; accroche du Reel calculée par l'outil, non modifiable",
+ "constat": "7 hausses / 3 baisses ; 7/10 en baisse sur 1 mois (sauf Unilever CI +6,5, Filtisac +2,6, BOA Niger +0,8) ; Sucrivoire 1 260 = plus bas du mois",
+ "thermo": {
+  "score": 41.51,
+  "zone": "TIÈDE",
+  "n_above": 13,
+  "n": 46,
+  "hausses": 19,
+  "baisses": 20,
+  "stables": 9,
+  "nh": 0,
+  "nl": 4,
+  "veille": "36,76 TIÈDE (21/12)"
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok (2 lignes), TikTok « Pas un conseil en investissement. », sans signature ni site",
+ "cta": "Crée ton compte gratuit, puis compare AGL avec Comparer (fonctionnalité de la semaine 2) — différent du CTA du 22/12",
+ "visuels_verifies_read": true,
+ "reel": "29,6 s, 1080x1920, piste audio"
+}
