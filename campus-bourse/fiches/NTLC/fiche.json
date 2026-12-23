@@ -1,0 +1,17 @@
+{
+ "symbole": "NTLC",
+ "secteur": "Consommation",
+ "nom": "Nestlé Côte d'Ivoire",
+ "description": "Filiale ivoirienne du groupe Nestlé : produits alimentaires (bouillons, café, laits, céréales). Cotée à la BRVM depuis 1998.",
+ "date_cours": "23/12/2026",
+ "cours": 11500,
+ "nb_actions": 22070400,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [195.19, 206.73, 203.62, 220.11, 233.26],
+ "rn": [21.26, 16.62, 16.55, 18.15, 18.42],
+ "bnpa": [963.65, 753.36, 750.18, 822.37, 834.91],
+ "dividende": [856.8, 728.1, 675.0, 721.6, 369.6],
+ "roe": [63.77, 57.39, 59.83, 62.05, 62.25],
+ "capitaux_propres": [33.34, 28.96, 27.66, 29.25, 29.588],
+ "lecture": "Les ventes ont gagné 19,5 % de 2021 à 2025, le bénéfice a reculé de 13,4 %. Sur 100 F vendus, il restait 10,9 F de bénéfice en 2021, 7,9 F en 2025. Une croissance se lit aussi dans la marge."
+}
