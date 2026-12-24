@@ -8,6 +8,9 @@ machine.json : {"symbole","nom","date_achat_txt","prix_achat","nb_achat","date_f
 Usage : python3 -I outils/reel_machine.py machine.json out.mp4 [--images prefixe] [--sans-musique]
 """
 import json, os, sys, math, subprocess, tempfile, shutil
+import os as _os, sys as _sys, re
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import essai
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from reel_une import (W, H, F, B, M, MB, FOND, CARTE, BORD, FORET, OR, GRIS, VERT, ROUGE, TAG,
@@ -125,7 +128,7 @@ def s_fin(c, t, T):
     lg = badge(200); im.paste(lg, ((W - lg.width) // 2, 440), lg); d = ImageDraw.Draw(im, "RGBA")
     centre(d, 780, "Toutes les sociétés cotées,", F(M, 46), GRIS, a)
     centre(d, 860, "leur historique et leurs chiffres", F(M, 46), GRIS, a)
-    b = ease((t - .5) / .6); cta = "Essai gratuit 7 jours"; s = 1 + .025 * math.sin(t * 5) * (t > 1.1); fb = F(B, int(50 * s))
+    b = ease((t - .5) / .6); cta = essai.cta(); s = 1 + .025 * math.sin(t * 5) * (t > 1.1); fb = F(B, int(50 * s))
     tw = d.textlength(cta, font=fb)
     d.rounded_rectangle((W / 2 - tw / 2 - 70, 1000, W / 2 + tw / 2 + 70, 1120), 60, fill=FORET + (A(b),))
     d.text((W / 2, 1060), cta, font=fb, fill=OR + (A(b),), anchor="mm")

@@ -15,6 +15,9 @@ x.json = {
 Pas d'emoji ; espaces insécables avant « : ? ! ». Mention légale en bas, fixe.
 """
 import json, os, sys
+import os as _os, sys as _sys, re
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import essai
 from PIL import Image, ImageDraw, ImageFont
 
 import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from logo import badge
@@ -94,7 +97,7 @@ def main():
         d.text((cx + 28, ty), line, font=fx, fill=IVOIRE)
     # bouton CTA + site
     by = cy + ch + 45; fb = F(B, 34)
-    cta = cfg.get("cta", "Essai gratuit 7 jours"); bw = d.textlength(cta, font=fb) + 70
+    cta = (essai.cta() if re.search(r"essai gratuit \d+ jours?", cfg.get("cta", ""), re.I) or not cfg.get("cta") else cfg["cta"]); bw = d.textlength(cta, font=fb) + 70
     d.rounded_rectangle((80, by, 80 + bw, by + 72), 36, fill=OR)
     d.text((80 + 35, by + 14), cta, font=fb, fill=FORET)
     d.text((80 + bw + 30, by + 14), cfg.get("site", "campusbourse.com"), font=fb, fill=OR2)

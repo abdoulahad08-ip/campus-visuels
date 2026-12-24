@@ -17,6 +17,9 @@ Chaque chiffre doit venir d'un BOC, du classeur v8 ou d'un calcul simple sur ces
 Usage : python3 -I outils/reel_secret.py secret.json --reel out.mp4 [--pdf out.pdf] [--images prefixe] [--sans-musique]
 """
 import json, os, sys, math, subprocess, tempfile, shutil
+import os as _os, sys as _sys, re
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import essai
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from reel_une import (W, H, F, B, M, MB, CARTE, BORD, FORET, OR, GRIS, VERT, ROUGE, TAG, ease, back, fond, wrap, encode)
@@ -152,7 +155,7 @@ def s_fin(c, t, T, h=H):
     while d.textlength(f1[1], font=g2) > W - 140: g2 = F(MB, g2.size - 2)
     d.text((W // 2, y), f1[0], font=g1, fill=GRIS + (A(a),), anchor="mm")
     d.text((W // 2, y + 70), f1[1], font=g2, fill=FORET + (A(a),), anchor="mm")
-    b = ease((t - .5) / .6); cta = "Essai gratuit 7 jours"; s = 1 + .025 * math.sin(t * 5) * (t > 1.1) if h == H else 1
+    b = ease((t - .5) / .6); cta = essai.cta(); s = 1 + .025 * math.sin(t * 5) * (t > 1.1) if h == H else 1
     fb = F(B, int(50 * s)); tw = d.textlength(cta, font=fb); yb = y + 180
     d.rounded_rectangle((W / 2 - tw / 2 - 70, yb, W / 2 + tw / 2 + 70, yb + 120), 60, fill=FORET + (A(b),))
     d.text((W / 2, yb + 60), cta, font=fb, fill=OR + (A(b),), anchor="mm")

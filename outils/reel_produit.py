@@ -12,6 +12,9 @@ reel.json = {
 Les captures montrant un statut, un verdict, un score ou un prix pour une société nommée sont INTERDITES dans les posts.
 """
 import json, os, sys, math, subprocess, tempfile, shutil, datetime, wave
+import os as _os, sys as _sys, re
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import essai
 from PIL import Image, ImageDraw, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from reel_une import (W, H, FPS, F, B, M, MB, FOND, CARTE, BORD, FORET, OR, GRIS, VERT, ROUGE, TAG,
@@ -96,7 +99,7 @@ def s_fin(c, t, T):
     lg = badge(200); im.paste(lg, ((W - lg.width) // 2, 420), lg); d = ImageDraw.Draw(im, "RGBA")
     d.text((W // 2, 760), "Les sociétés cotées à la BRVM,", font=F(M, 44), fill=GRIS + (int(255 * a),), anchor="mm")
     d.text((W // 2, 840), "analysées pour toi", font=F(MB, 76), fill=FORET + (int(255 * a),), anchor="mm")
-    b = ease((t - .5) / .6); cta = c.get("fin", "Essai gratuit 7 jours"); fb = F(B, 50); tw = d.textlength(cta, font=fb)
+    b = ease((t - .5) / .6); cta = (essai.cta() if re.search(r"essai gratuit \d+ jours?", c.get("fin", ""), re.I) or not c.get("fin") else c["fin"]); fb = F(B, 50); tw = d.textlength(cta, font=fb)
     s = 1 + .025 * math.sin(t * 5) * (t > 1.1); w2 = (tw + 140) * s / 2
     d.rounded_rectangle((W / 2 - w2, 990, W / 2 + w2, 1110), 60, fill=FORET + (int(255 * b),))
     d.text((W / 2, 1050), cta, font=F(B, int(50 * s)), fill=OR + (int(255 * b),), anchor="mm")

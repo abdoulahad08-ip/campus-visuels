@@ -9,6 +9,9 @@ Scènes : accroche · 4 chiffres clés · chiffre d'affaires · résultat net ·
 (image 2, si fournie) · fin.
 """
 import json, os, sys, math, subprocess, tempfile, shutil, wave
+import os as _os, sys as _sys, re
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import essai
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from reel_une import (W, H, F, B, M, MB, FOND, CARTE, BORD, FORET, OR, GRIS, VERT, ROUGE, TAG,
@@ -108,7 +111,7 @@ def s_fin(c, t, T):
     lg = badge(200); im.paste(lg, ((W - lg.width) // 2, 420), lg); d = ImageDraw.Draw(im, "RGBA")
     d.text((W // 2, 760), "Les 5 exercices de chaque société cotée", font=F(M, 44), fill=GRIS + (int(255 * a),), anchor="mm")
     d.text((W // 2, 850), "Une fiche par jour", font=F(MB, 80), fill=FORET + (int(255 * a),), anchor="mm")
-    b = ease((t - .5) / .6); cta = "Essai gratuit 7 jours"; tw = d.textlength(cta, font=F(B, 50))
+    b = ease((t - .5) / .6); cta = essai.cta(); tw = d.textlength(cta, font=F(B, 50))
     s = 1 + .025 * math.sin(t * 5) * (t > 1.1); w2 = (tw + 140) * s / 2
     d.rounded_rectangle((W / 2 - w2, 1000, W / 2 + w2, 1120), 60, fill=FORET + (int(255 * b),))
     d.text((W / 2, 1060), cta, font=F(B, int(50 * s)), fill=OR + (int(255 * b),), anchor="mm")

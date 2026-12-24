@@ -9,6 +9,9 @@ Scènes : accroche · la carte (tous les titres, triés par variation) · où so
 proportionnelles à la valeur échangée) · les extrêmes · fin.
 """
 import json, os, sys, math, subprocess, tempfile, shutil, datetime, wave
+import os as _os, sys as _sys, re
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import essai
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from reel_une import (W, H, FPS, F, B, M, MB, FOND, CARTE, BORD, FORET, OR, GRIS, VERT, ROUGE, TAG,
@@ -144,7 +147,7 @@ def s_fin(c, t, T):
     lg = badge(200); im.paste(lg, ((W - lg.width) // 2, 420), lg); d = ImageDraw.Draw(im, "RGBA")
     d.text((W // 2, 760), "Toute la cote, en une image", font=F(M, 46), fill=GRIS + (int(255 * a),), anchor="mm")
     d.text((W // 2, 850), "La carte de la cote", font=F(MB, 80), fill=FORET + (int(255 * a),), anchor="mm")
-    b = ease((t - .5) / .6); cta = "Essai gratuit 7 jours"; tw = d.textlength(cta, font=F(B, 50))
+    b = ease((t - .5) / .6); cta = essai.cta(); tw = d.textlength(cta, font=F(B, 50))
     s = 1 + .025 * math.sin(t * 5) * (t > 1.1); w2 = (tw + 140) * s / 2
     d.rounded_rectangle((W / 2 - w2, 1000, W / 2 + w2, 1120), 60, fill=FORET + (int(255 * b),))
     d.text((W / 2, 1060), cta, font=F(B, int(50 * s)), fill=OR + (int(255 * b),), anchor="mm")
@@ -222,7 +225,7 @@ def carrousel(c, pre):
     im.save(f"{pre}_2.jpg", quality=92)
     # 3 · les extrêmes + fin
     im = base.copy(); b, m = _bande(c, s_extremes, sc["s_extremes"], 280, 1500); _poser(im, b, m, 140, 1040); d = ImageDraw.Draw(im)
-    cta = "Essai gratuit 7 jours"; fb = F(B, 40); tw = d.textlength(cta, font=fb)
+    cta = essai.cta(); fb = F(B, 40); tw = d.textlength(cta, font=fb)
     d.rounded_rectangle((W / 2 - tw / 2 - 50, 1065, W / 2 + tw / 2 + 50, 1145), 40, fill=FORET)
     d.text((W / 2, 1105), cta, font=fb, fill=OR, anchor="mm")
     d.text((W // 2, 1190), "campusbourse.com", font=F(MB, 40), fill=FORET, anchor="mm")

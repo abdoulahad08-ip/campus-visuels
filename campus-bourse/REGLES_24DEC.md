@@ -31,3 +31,12 @@ projections, portefeuille, Académie, lexique, tableau de bord), une fonctionnal
 ni de donnée personnelle. Une capture qui montre une décision suit la règle 2. Captures fournies par l'utilisateur (compte Premium) dans captures/premium-2026-12-24/ : lire CATALOGUE.md (ce qui est utilisable et ce qu'il faut masquer) avant tout usage.
 
 ## 5. COMPTE GRATUIT : modèle Freemium permanent + essai Premium 7 jours (décision produit, à mettre en œuvre dans le site par l'utilisateur).
+
+## 6. DURÉE DE L'ESSAI GRATUIT : RÉGLABLE (décision de l'utilisateur, 24/12/2026)
+La durée est réglée dans /admin du site (0 à 30 jours, 7 par défaut ; 0 = pas d'essai, compte gratuit).
+SOURCE UNIQUE côté contenus : campus-bourse/ESSAI_JOURS.txt (un entier). Les outils de visuels la lisent via outils/essai.py.
+Dans TOUS les textes : ne jamais écrire « 7 jours » en dur pour l'essai ; écrire la valeur du fichier (« 1 jour » au singulier).
+À 0 : ne plus parler d'essai ; CTA « Créer mon accès gratuit » ; la page Premium reste la seule voie payante.
+Mise à jour du fichier : la tâche du dimanche lit le réglage du site en LECTURE SEULE (Lovable query_database, SELECT sur la table de
+réglages, jamais d'écriture) dès qu'il existe, et met à jour ESSAI_JOURS.txt ; l'utilisateur peut aussi donner la nouvelle valeur.
+Un post déjà programmé avec l'ancienne durée est signalé à l'utilisateur (pas modifié d'office).
