@@ -1,0 +1,27 @@
+{
+ "seance": "2026-12-23",
+ "reference": "bilan/2026-12-23/donnees.json (cours officiels de la séance du 23/12, 48 titres, 14 hausses / 18 baisses / 16 stables)",
+ "recoupement": "classeur ligne 23/12 = clôtures officielles (46/46, écart 0 %) ; ligne 22/12 = veille officielle (46/46) ; ligne 24/12 = copie du 23/12, ignorée ; SEMC et SICC hors classeur (non échangés)",
+ "series": "thermometre/2026-12-22/series.json décalée d'une séance + clôture officielle 23/12 (46 sociétés) ; fenêtre 25/11 → 23/12",
+ "selection": "SODECI −7,50 ; Bernabé CI +7,06 ; Erium CI +6,79 ; Tractafric −6,53 ; NEI-CEDA −6,25 ; Onatel BF +3,53 ; SOGB +3,38 ; Sucrivoire +3,17 ; Oragroup −3,08 ; SETAO CI +2,56 (var recalculées = officielles)",
+ "accroche_reel": "Oragroup −3,08 % séance / +12,0 % 1 mois (2 250 → 2 520) ; textes : même titre, mêmes chiffres, + chemin 2 250 → 2 780 (plus haut) → 2 520",
+ "anti_repetition": "OK (0,17)",
+ "constat": "6 hausses / 4 baisses ; 6/10 en hausse sur 1 mois (SODECI, Bernabé CI, Erium CI, Tractafric, SOGB, Oragroup) ; NEI-CEDA 1 500 = plus bas du mois ; SOGB 7 800 = plus haut du mois",
+ "thermo": {
+  "score": 39.44,
+  "zone": "TIÈDE",
+  "n_above": 10,
+  "n": 46,
+  "hausses": 14,
+  "baisses": 18,
+  "stables": 16,
+  "nh": 1,
+  "nl": 3,
+  "veille": "41,51 TIÈDE (22/12)"
+ },
+ "prevision": "aucune",
+ "source_citee": "aucune",
+ "mention_finale": "FB ok (2 lignes), TikTok « Pas un conseil en investissement. », sans signature ni site",
+ "cta": "Crée ton compte gratuit, puis ouvre Comparer avec Oragroup et une autre banque (fonctionnalité de la semaine 2) — formulation différente du 23/12",
+ "visuels_verifies_read": true
+}
