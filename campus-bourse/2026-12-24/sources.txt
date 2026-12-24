@@ -1,0 +1,7 @@
+Post du jour 2026-12-24 (jeudi) — fiche Nestlé Côte d'Ivoire (NTLC), version X manuelle + texte WhatsApp (boucle du jeudi). TikTok 09h30 non programmé (REGLES_TIKTOK.md du 16/12, prime sur toute autre consigne) ; aucun post Buffer (Facebook 16h00 = tâche fiche, LinkedIn exclu).
+Classeur v8 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8 (lu le 24/12/2026) :
+- Données historiques NESTLE l. 112-116 : BNPA 2021-2025 = 963,65 / 753,36 / 750,18 / 822,37 / 834,91 ; dividende = 856,8 / 728,1 / 675,0 / 721,6 / 369,6 ; capitaux propres 33,34 -> 29,588 Md ; RN 2025 18,42 Md ; ROE 2025 62,25 %. Identique à fiches/NTLC/fiche.json.
+- Portefeuille Titres ligne 8 (col. V) : NESTLE 11 500 F (séance du 23/12).
+Calculs Python : taux de distribution 88,9 / 96,6 / 90,0 / 87,7 % (2021-2024) ; 2025 = 44,3 % NON utilisé (dividende 2025 du classeur jugé suspect par la tâche fiche, −48,8 % avec RN +1,5 %). ROE 2025 = 18,42 / 29,588 = 62,25 %.
+Angle changé : marge nette (angle de la fiche) = REPETITION 0,45 (Coris 15/12) ; ROE + taux de distribution = A SURVEILLER 0,25 (angle nouveau pour Nestlé).
+X : 274 caractères pondérés (lien = 23, « … » = 2). WhatsApp : 699 caractères.
