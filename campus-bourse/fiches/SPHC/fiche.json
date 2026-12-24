@@ -1,0 +1,17 @@
+{
+ "symbole": "SPHC",
+ "secteur": "Agro-industrie",
+ "nom": "SAPH Côte d'Ivoire",
+ "description": "Plantations d'hévéas, transformation et vente de caoutchouc naturel en Côte d'Ivoire. Filiale du groupe SIFCA depuis 1999, cotée à la BRVM depuis 1996.",
+ "date_cours": "24/12/2026",
+ "cours": 7550,
+ "nb_actions": 25558005,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [208.79, 224.42, 206.46, 279.43, 340.83],
+ "rn": [20.75, 16.70, 3.63, 18.79, 24.97],
+ "bnpa": [811.90, 653.44, 142.23, 735.20, 977.07],
+ "dividende": [365.40, 294.30, 64.80, 323.84, 430.32],
+ "roe": [19.99, 15.16, 3.44, 15.36, 18.10],
+ "capitaux_propres": [103.81, 110.14, 105.42, 122.37, 137.93],
+ "lecture": "De 2021 à 2025, SAPH verse 44 à 46 % de son bénéfice par action. Quand le bénéfice chute de 78,3 % en 2023, le dividende tombe à 64,8 F. Un taux de distribution stable donne un dividende qui suit le bénéfice."
+}
