@@ -1,0 +1,13 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type":"curiosite","tag":"Ce que les graphiques cachent","title":"Même action. *Deux acheteurs.* Deux risques.","body":"Société Z.\nSociété fictive, chiffres d'exemple."},
+  {"type":"solution","theme":"ivoire","tag":"Le graphique","title":"+67 % en un an. *Tout est vert.*","body":"Cours de Z : 3 600 F → 6 000 F.\nA achète au début, à 3 600 F.\nB achète un an plus tard, à 6 000 F."},
+  {"type":"solution","theme":"ivoire","tag":"Ce qu'il cache","title":"Le bénéfice *n'a pas bougé*","body":"Bénéfice par action : 500 F.\nL'an dernier. Cette année.\nSeul le prix a monté."},
+  {"type":"probleme","theme":"foret","tag":"La valeur estimée","title":"Même société. *Même valeur.*","body":"Hypothèse : 12 fois le bénéfice.\n12 × 500 F = 6 000 F.\nA paie 3 600 F. B paie 6 000 F."},
+  {"type":"resultat","tag":"La marge de sécurité","title":"A a un coussin. *B n'en a pas.*","big":"A : 40 %  |  B : 0","body":"A : (6 000 − 3 600) ÷ 6 000 = 40 %.\nB paie exactement la valeur estimée."},
+  {"type":"probleme","theme":"foret","tag":"Le choc","title":"Le bénéfice *baisse de 20 %*","big":"A : 25 %  |  B : −25 %","body":"500 F → 400 F. Valeur : 4 800 F.\nA garde 25 % de marge.\nB paie 25 % au-dessus de la valeur."},
+  {"type":"solution","theme":"ivoire","tag":"La limite","title":"Le multiple, *c'est une hypothèse*","body":"À 10 fois le bénéfice : 5 000 F.\nA garde 28 %. B paie 20 % de trop.\nTeste deux multiples.\nPuis relis plusieurs années de bénéfices."},
+  {"type":"cta","tag":"Campus Bourse","title":"Tu achètes une courbe *ou une marge ?*","body":"La marge de sécurité calculée société par société. Essai gratuit 7 jours.\nPas un conseil en investissement.","big":"campusbourse.com"}
+ ]
+}
