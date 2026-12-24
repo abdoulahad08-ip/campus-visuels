@@ -1,0 +1,101 @@
+{
+ "date_txt": "Jeudi 24 décembre 2026",
+ "titre": "Coris Bank pèse sur l'indice",
+ "theme": "clair",
+ "indice": {
+  "niveau": 475.96,
+  "var_pct": -0.69,
+  "var_pts": -3.33,
+  "serie": [
+   453.34,
+   456.03,
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55,
+   479.35,
+   479.29,
+   475.96
+  ]
+ },
+ "hausses": 21,
+ "stables": 11,
+ "baisses": 16,
+ "capitaux": "1,24 Md FCFA",
+ "contributions": [
+  {
+   "sym": "CBIBF",
+   "nom": "Coris Bank BF",
+   "pts": -1.633
+  },
+  {
+   "sym": "SGBC",
+   "nom": "Société Générale CI",
+   "pts": -1.23
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "pts": -1.038
+  },
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank ETI",
+   "pts": 0.461
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "SDSC",
+   "nom": "AGL",
+   "var": 6.9,
+   "detail": "Clôture 2 400 F · 29,8 MF échangés"
+  },
+  {
+   "sym": "NEIC",
+   "nom": "NEI-CEDA CI",
+   "var": 6.67,
+   "detail": "Clôture 1 600 F · 6,5 MF échangés"
+  },
+  {
+   "sym": "SDCC",
+   "nom": "SODECI",
+   "var": 6.18,
+   "detail": "Clôture 11 000 F · 1,2 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "CBIBF",
+   "nom": "Coris Bank BF",
+   "var": -7.41,
+   "detail": "Clôture 25 000 F · 65,3 MF échangés"
+  },
+  {
+   "sym": "SCRC",
+   "nom": "Sucrivoire",
+   "var": -7.31,
+   "detail": "Clôture 1 205 F · 17,6 MF échangés"
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "var": -5.12,
+   "detail": "Clôture 13 700 F · 152,4 MF échangés"
+  }
+ ],
+ "lecture": "Coris Bank BF (−7,41 %) retire environ 1,6 point : près de la moitié du recul. La leçon : l'indice compte en capitalisation, pas en nombre de hausses.",
+ "solution": "Sur Campus Bourse, ton portefeuille t'alerte si un secteur dépasse 35 % du total.",
+ "accroche_video": "21 actions montent… et l'indice baisse quand même"
+}
