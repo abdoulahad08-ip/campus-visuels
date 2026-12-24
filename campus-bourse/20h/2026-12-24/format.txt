@@ -1,0 +1,9 @@
+Reel 20h — jeudi 24 déc 2026
+Angle commercial : présentation de la lecture à 5 et 10 ans (la fonction ; « projections de modèle, non garanties » ; aucune société nommée). Fonctionnalité de la semaine 2 : Comparer (montrée mardi 22/12).
+Angle différent du 17/12 (« Sur quelle base ? ») : le contraste cours du jour / projet à 10 ans ; la lecture met les hypothèses à plat (croissance implicite, coût du capital exigé du secteur, confiance).
+Fonctionnalité : lecture long terme (5 et 10 ans) de la fiche société — essai 7 jours / Premium.
+Capture : captures/sources/lecture-long-terme.png (capture réelle fournie par l'utilisateur, REGLES_24DEC §4), réagencée en colonne dans 20h/2026-12-24/lecture-long-terme.png ; société non nommée ; « Valeur projetée » et « Opportunité long terme » masqués (« Réservé Premium ») ; l'avertissement du site reste visible. Ajoutée à CAPTURES_AUTORISEES de outils/reel_produit.py. Pas dans les 2 derniers Reels de 20h (m_tendance_volatilite, m_barometre).
+Lien : https://campusbourse.com/inscription (essai).
+Fin du Reel : « Essai gratuit 7 jours » (« Crée ton compte gratuit » utilisé le 23/12).
+Réseaux : TikTok 20h00 + Reel Facebook 20h00.
+Cible : jeune actif / investisseur régulier · psy : avenir · leviers : C,Co,A,P,F · src : aucune (aucun fait chiffré cité ; capture réelle du site).

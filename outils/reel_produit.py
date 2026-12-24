@@ -19,7 +19,8 @@ from reel_une import (W, H, FPS, F, B, M, MB, FOND, CARTE, BORD, FORET, OR, GRIS
 from logo import badge
 
 CAPTURES_AUTORISEES = {"m_cours_evolution.jpg", "m_indices_brvm.jpg", "m_barometre.jpg", "m_volatilite_support.jpg",
-                       "m_tendance_volatilite.jpg", "trajectoire-5-ans.png", "dividende-rendement.png", "portefeuille-synthese.png"}
+                       "m_tendance_volatilite.jpg", "trajectoire-5-ans.png", "dividende-rendement.png", "portefeuille-synthese.png",
+                       "lecture-long-terme.png"}  # capture réelle de l'utilisateur (captures/sources), valeur projetée et verdict masqués
 MENT = "Pas un conseil en investissement."
 LAB = "CAMPUS BOURSE"
 
