@@ -21,3 +21,7 @@ Dernière mise à jour : 16 nov 2026 (semaine du 9 au 15 nov). Facebook non mesu
 
 Les lignes « Hypothèse » viennent de nos sujets, pas encore de vrais retours : le rapport les confirme ou les retire selon les données.
 Une ligne sans nouveau signal pendant 4 semaines passe en « retiré ».
+
+## 2026-12-24 — Secret du jour (signalement, rien d échoué)
+- Secret n° 5 créé (ordre.csv vide) et programmé normalement.
+- À vérifier par l utilisateur : le post Facebook 12h00 « Ce que les graphiques cachent » (programmé par une autre tâche, Société Z fictive) contient « Marge de sécurité : A 40 %, B 0 » et « Valeur estimée à 12 fois le bénéfice » dans ses visuels/texte. « marge de sécurité » figure dans les contraintes permanentes interdites. Non modifié par cette tâche.
