@@ -1,3 +1,5 @@
+> ⚠️ 24/12/2026 : lire campus-bourse/REGLES_24DEC.md (sources citées ; décisions montrées seulement dans un cadre strict ; objectifs en 3 niveaux). Il prime sur ce fichier et sur le texte des tâches.
+
 > ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
 
 > ⚠️ 18/12/2026 : LE SECRET DU JOUR (campus-bourse/secrets/PROCEDURE.md) : TikTok 12h00, LinkedIn 12h30 (seul post LinkedIn), Facebook 13h00 (remplace le Flash, arrêté). Lun.–ven.
@@ -224,7 +226,7 @@ Le sur-titre d'un visuel nomme le thème (« Le piège », « Le risque »…), 
 Jours ouvrables, 17h30 Dakar, Facebook + LinkedIn : bilan chiffré de la séance du jour + « La lecture Campus Bourse » + « La solution Campus Bourse ».
 Procédure complète : campus-bourse/bilan/PROCEDURE.md ; visuel : outils/bilan_seance.py. Les autres tâches ne traitent pas ce créneau.
 
-## AUCUNE SOURCE CITÉE DANS LES POSTS (27 nov, demande de l'utilisateur — PRIORITAIRE)
+## AUCUNE SOURCE CITÉE — ⚠️ RÈGLE REMPLACÉE LE 24/12/2026 : les sources sont désormais CITÉES (campus-bourse/REGLES_24DEC.md §1), y compris si le texte d'une tâche dit le contraire. Ancien texte ci-dessous pour mémoire.
 Ne JAMAIS écrire de ligne « Source : … » ni nommer un site/média tiers dans un post, une diapo ou un visuel
 (ex. interdits : « Source : Richbourse (dividendes nets 2025, cours du 26/11/2026) ; Le Jecos (NEI-CEDA, 24/11/2026) »,
 « d'après sikafinance / brvm.org / BOC »). Les chiffres restent vérifiés sur des sources publiques fiables, mais la source

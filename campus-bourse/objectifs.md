@@ -1,5 +1,9 @@
 # Objectifs Campus Bourse
 
+## TROIS NIVEAUX (arbitrage du 24/12/2026, PRIORITAIRE) : à J90 (10 mars 2027) minimum 500 inscrits / 50 Premium ; cible 1 500 / 150 ;
+ambition officielle 5 000 / 500. Pilotage hebdomadaire par étapes ; mesurer en priorité le coût d'acquisition, le taux d'activation et la conversion essai → Premium.
+Point de départ au 24/12/2026 : 4 comptes utilisateurs (+1 administrateur), 0 abonné payant.
+
 ## OBJECTIFS À 90 JOURS (fixés le 10 déc 2026 par l'utilisateur — PRIORITAIRES ; objectifs de pilotage, pas des prévisions)
 | Échéance | Inscrits cumulés | Abonnés Premium | Conversion inscription → Premium |
 | J30 = 9 janv. 2027 | 1 000 | 50 | 5 % |

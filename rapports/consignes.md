@@ -1,3 +1,5 @@
+> ⚠️ 24/12/2026 : SOURCES CITÉES dans les posts (campus-bourse/REGLES_24DEC.md §1), même si ce fichier ou le texte de la tâche dit « aucune source ». Décisions de sociétés : seulement dans le cadre §2.
+
 > ⚠️ AVANT D'ÉCRIRE : lire campus-bourse/TON.md (7 leviers : surprise, émotion, curiosité, confiance, autorité, preuves, facilité) et passer l'accroche dans `python3 -I outils/anti_repetition.py "<accroche + idée>"` — REPETITION = changer d'angle. Bloquant (22/12/2026).
 
 > ⚠️ TIKTOK : 4 posts par jour maximum (9h00, 12h00, 17h30, 19h/20h). Voir campus-bourse/REGLES_TIKTOK.md, qui prime sur ce fichier.

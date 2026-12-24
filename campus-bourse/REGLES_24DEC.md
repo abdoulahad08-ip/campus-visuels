@@ -1,0 +1,33 @@
+# ARBITRAGES DE L'UTILISATEUR DU 24/12/2026 — PRIMENT SUR TOUTE RÈGLE ANTÉRIEURE CONTRAIRE (fichiers ET texte des tâches planifiées)
+
+## 1. SOURCES : CITÉES pour tout contenu factuel (remplace « aucune source citée » du 27 nov.)
+Une ligne courte, en bas du carrousel / du visuel ou à la fin de la légende, avant la mention finale :
+- Données de marché : « Source : BRVM, séance du JJ/MM/AAAA. »
+- Comptes des sociétés : « Source : états financiers publiés par <Société>, exercice AAAA. » (ou « … des sociétés » si plusieurs)
+- Actualités : « Source : <média ou organisme d'origine>, JJ/MM/AAAA. »
+- Analyse Campus Bourse : « Analyse Campus Bourse au JJ/MM/AAAA (méthode : campusbourse.com/methode). »
+- Exemple fictif : « Exemple pédagogique fictif. »
+Jamais de lien vers un site tiers dans le post (le nom suffit). TikTok : la ligne source va dans la légende, avant « Pas un conseil en investissement. ».
+On ne cite que la source réellement utilisée et vérifiée. journal.csv garde aussi [src: …].
+
+## 2. DÉCISIONS CAMPUS BOURSE SUR UNE SOCIÉTÉ NOMMÉE : autorisées UNIQUEMENT dans le cadre strict suivant
+Une décision (ACHETABLE, ATTENDRE, SURVEILLER, À ÉVITER), un score, une valeur centrale ou un prix d'achat sécurisé peuvent être MONTRÉS
+comme le résultat de la méthode, jamais comme un conseil. Obligatoire dans le même post :
+- la date de l'analyse (« Lecture Campus Bourse au JJ/MM/AAAA ») ;
+- les critères qui mènent au résultat (ex. « cours 36 900 F > valeur centrale 22 968 F → ATTENDRE ») ;
+- le lien vers la méthode (campusbourse.com/methode) ;
+- « Résultat d'une méthode, pas une recommandation personnalisée. Pas un conseil en investissement. »
+Interdits maintenus : « achetez / vendez », « aubaine », « bonne affaire », toute promesse ou estimation de gain, toute prévision de cours,
+la performance passée de la méthode, du backtest ou du Portefeuille de Fer, sortir une décision de son contexte de valorisation.
+Chiffres = ceux affichés par le site/classeur à la date indiquée, jamais recalculés à la main.
+DÉPLOIEMENT : uniquement dans les formats qui le prévoient explicitement (à créer dans le calendrier éditorial, livrables 4-5).
+Tant qu'une procédure ne le prévoit pas, sa règle « jamais de statut / score » reste appliquée.
+Note de prudence : faire relire ce cadre par une personne compétente en réglementation AMF-UMOA dès que possible.
+
+## 3. OBJECTIFS À 90 JOURS : 3 niveaux (voir objectifs.md) — minimum 500 / 50, cible 1 500 / 150, ambition officielle 5 000 / 500.
+
+## 4. ÉCRANS EN VIDÉO : tous les écrans réels utiles (Décider, fiche, Comparer, Top BRVM, valorisation, dividendes, données historiques,
+projections, portefeuille, Académie, lexique, tableau de bord), une fonctionnalité par vidéo, données réelles et datées, jamais d'écran admin
+ni de donnée personnelle. Une capture qui montre une décision suit la règle 2. Captures fournies par l'utilisateur (compte Premium) dans captures/.
+
+## 5. COMPTE GRATUIT : modèle Freemium permanent + essai Premium 7 jours (décision produit, à mettre en œuvre dans le site par l'utilisateur).
