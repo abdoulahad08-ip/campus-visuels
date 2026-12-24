@@ -28,6 +28,6 @@ Note de prudence : faire relire ce cadre par une personne compétente en réglem
 
 ## 4. ÉCRANS EN VIDÉO : tous les écrans réels utiles (Décider, fiche, Comparer, Top BRVM, valorisation, dividendes, données historiques,
 projections, portefeuille, Académie, lexique, tableau de bord), une fonctionnalité par vidéo, données réelles et datées, jamais d'écran admin
-ni de donnée personnelle. Une capture qui montre une décision suit la règle 2. Captures fournies par l'utilisateur (compte Premium) dans captures/.
+ni de donnée personnelle. Une capture qui montre une décision suit la règle 2. Captures fournies par l'utilisateur (compte Premium) dans captures/premium-2026-12-24/ : lire CATALOGUE.md (ce qui est utilisable et ce qu'il faut masquer) avant tout usage.
 
 ## 5. COMPTE GRATUIT : modèle Freemium permanent + essai Premium 7 jours (décision produit, à mettre en œuvre dans le site par l'utilisateur).
