@@ -1,7 +1,7 @@
 """Reel « La une du jour » (1080x1920, 30 i/s, ~26 s, thème clair, musique douce originale).
 
 Usage : python3 -I outils/reel_une.py <une.json> <sortie.mp4> [--images <prefixe>] [--sans-musique]
-une.json = celui de outils/une_du_jour.py (date_txt, titres[nom, cours, var, v1m, bas, haut, vol, serie]).
+une.json = celui de outils/une_du_jour.py (+ "source" optionnel : ligne affichée en bas de chaque scène) (date_txt, titres[nom, cours, var, v1m, bas, haut, vol, serie]).
 Constats uniquement (jamais de prévision). L'accroche est calculée : le titre dont la séance et le mois vont en sens
 inverse avec le plus gros écart sur un mois ; à défaut, la plus forte variation de la séance.
 Scènes : accroche (visible dès la 1re image) · titre · hausses · baisses · zoom sur le titre de l'accroche · lecture ·
@@ -54,7 +54,11 @@ def fond(entete=True, label="LA UNE DU JOUR"):
         d.text((W - 56, 96), label, font=F(B, 24), fill=OR, anchor="rm")
     return im
 
-def mention(d, a=1.0, txt="Constats sur les cours de clôture, pas des prévisions. Pas un conseil en investissement."):
+SOURCE = None  # ligne source (REGLES_24DEC §1), lue dans une.json["source"], ex. « Source : BRVM, séance du 24/12/2026. »
+
+def mention(d, a=1.0, txt="Constats sur les cours de clôture, pas des prévisions. Pas un conseil en investissement.", ys=H - 104):
+    if SOURCE:
+        d.text((W // 2, ys), SOURCE, font=F(M, 19), fill=GRIS + (int(255 * a),), anchor="mm")
     d.text((W // 2, H - 70), txt,
            font=F(M, 19), fill=GRIS + (int(255 * a),), anchor="mm")
 
@@ -177,7 +181,7 @@ def s_fin(c, t, T):
     d.text((W // 2, 1210), "campusbourse.com", font=F(MB, 54), fill=FORET + (int(255 * b),), anchor="mm")
     d.text((W // 2, H - 150), "Investissez avec méthode. Construisez avec vision.", font=F(B, 30), fill=OR, anchor="mm")
     d.text((W // 2, H - 110), TAG, font=F(B, 22), fill=FORET, anchor="mm")
-    mention(d); return im
+    mention(d, ys=H - 200); return im
 
 def s_thermo(c, t, T):
     """Scène « Le Thermomètre BRVM » (si une.json contient "thermo", calculé par outils/thermometre.py --calcul)."""
@@ -221,7 +225,8 @@ def scenes(c):
     return L
 
 def main(src, out, musique=True):
-    c = json.load(open(src, encoding="utf-8")); c["titres"] = c["titres"][:10]; tmpd = tempfile.mkdtemp(); files = []
+    global SOURCE
+    c = json.load(open(src, encoding="utf-8")); SOURCE = c.get("source"); c["titres"] = c["titres"][:10]; tmpd = tempfile.mkdtemp(); files = []
     SC = scenes(c)
     for k, (f, T) in enumerate(SC):
         o = os.path.join(tmpd, f"s{k}.mp4"); encode(lambda t, TT, f=f: f(c, t, TT), T, o, k > 0, k < len(SC) - 1); files.append(o)
@@ -242,7 +247,7 @@ def main(src, out, musique=True):
 if __name__ == "__main__":
     a = sys.argv
     if "--images" in a:
-        c = json.load(open(a[1], encoding="utf-8")); pre = a[a.index("--images") + 1]
+        c = json.load(open(a[1], encoding="utf-8")); SOURCE = c.get("source"); pre = a[a.index("--images") + 1]
         for k, (f, T) in enumerate(scenes(c)): f(c, T - .05 if k else .02, T).convert("RGB").save(f"{pre}_{k}.jpg", quality=88)
         print("ok")
     else:

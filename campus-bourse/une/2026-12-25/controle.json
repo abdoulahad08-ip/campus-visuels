@@ -1,0 +1,17 @@
+{
+ "seance": "2026-12-24",
+ "reference": "bilan/2026-12-24/donnees.json (cours officiels BRVM de la séance du 24/12, 48 titres, 21 hausses / 16 baisses / 11 stables)",
+ "recoupement": "classeur ligne 24/12 = clôtures officielles (46/46, écart 0 %) ; ligne 23/12 = veille officielle (46/46) ; ligne 25/12 = copie du 24/12 (jour férié), ignorée ; SEMC et SICC hors classeur (non échangés). Le classeur n'a pas de lignes du 01/12 au 09/12 : séries reprises de thermometre/2026-12-23/series.json (officielles)",
+ "series": "thermometre/2026-12-23/series.json décalée d'une séance + clôture officielle 24/12 (46 sociétés) ; fenêtre 26/11 → 24/12 (20 cours)",
+ "selection": "Coris Bank −7,41 ; Sucrivoire −7,31 ; AGL +6,90 ; NEI-CEDA +6,67 ; SODECI +6,18 ; TotalEnergies CI +6,13 ; Ecobank CI −5,12 ; SETAO CI +5,00 ; SICABLE CI +4,83 ; CIE CI +4,76 (var recalculées = officielles)",
+ "accroche_reel": "AGL +6,90 % séance / −12,9 % 1 mois (2 755 → 2 400)",
+ "accroche_textes": "AGL : +390 F en quatre séances (2 010 F le 18/12 → 2 400 F le 24/12), encore 355 F sous le premier cours de la fenêtre (2 755 F) ; mêmes chiffres +6,90 % / −12,9 % dans le corps",
+ "anti_repetition": "OK (0,18)",
+ "constat": "7 hausses / 3 baisses ; 6/10 en baisse sur 1 mois (Sucrivoire, AGL, NEI-CEDA, Ecobank CI, SETAO CI, CIE CI) ; Sucrivoire 1 205 et Ecobank CI 13 700 = plus bas du mois",
+ "thermo": {"score": 46.37, "zone": "TIÈDE", "n_above": 17, "n": 46, "hausses": 21, "baisses": 16, "stables": 11, "nh": 2, "nl": 4, "veille": "39,44 TIÈDE (23/12)"},
+ "prevision": "aucune",
+ "source_citee": "Source : BRVM, séance du 24/12/2026. (fin de légende FB et TikTok + bas de chaque scène du Reel, outils/reel_une.py clé \"source\")",
+ "mention_finale": "FB ok (2 lignes), TikTok « Pas un conseil en investissement. », sans signature ni site",
+ "cta": "Crée ton compte gratuit et ouvre la fiche AGL (comptes à côté du cours) + essai gratuit de 7 jours (ESSAI_JOURS.txt = 7) — différent du CTA Comparer du 24/12 ; lien accueil (slug AGL non vérifié)",
+ "visuels_verifies_read": true
+}
