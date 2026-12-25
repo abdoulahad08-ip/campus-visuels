@@ -1,0 +1,7 @@
+2026-12-25 — 100 000 FCFA par mois (Facebook 12h00, vendredi : Facebook seulement, consigne du 18/12)
+Aucune donnée de marché, aucune société nommée. A et B : personnages fictifs (lettres). Calculs : calculs.py (sortie : calculs_sortie.txt).
+Versements de 100 000 F en fin de mois ; taux annuels effectifs 3,5 / 7 / 10 % convertis en taux mensuel (1+r)^(1/12)-1 ; avant frais et impôts.
+B = 5 ans de versements : 6 537 545 / 7 119 586 / 7 656 123 F. A = même montant capitalisé 5 ans de plus : 7 764 553 / 9 985 587 / 12 330 263 F.
+Écarts : 1 227 008 / 2 866 002 / 4 674 140 F. Gains à 7 % : A 3 985 587 F, B 1 119 586 F (×3,56).
+Ligne source dans le post : « Source : calculs Campus Bourse. Exemple pédagogique fictif. » (REGLES_24DEC §1).
+Lien CTA : https://campusbourse.com/decider (HTTP 200 le 25/12/2026 09h50 UTC).

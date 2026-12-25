@@ -1,0 +1,30 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type": "curiosite", "tag": "100 000 FCFA par mois",
+   "title": "Même *6 millions* versés. Pas le même résultat.",
+   "body": "A et B : exemple pédagogique fictif.\nHypothèses de taux, pas une promesse."},
+  {"type": "solution", "theme": "ivoire", "tag": "Deux plans",
+   "title": "A commence. *B attend.*",
+   "body": "A : 100 000 F par mois pendant 5 ans.\nPuis il arrête et laisse placé 5 ans.\n\nB : attend 5 ans.\nPuis verse 100 000 F par mois 5 ans.\n\nChacun verse 6 000 000 F."},
+  {"type": "probleme", "theme": "foret", "tag": "3 hypothèses de taux",
+   "title": "Qui a le plus *après 10 ans ?*",
+   "body": "Taux annuels supposés :\n3,5 % · 7 % · 10 %.\nAvant frais et impôts.\n\nDevine avant de glisser."},
+  {"type": "resultat", "tag": "Hypothèse 7 % par an",
+   "title": "A finit *devant*", "big": "+2,87 M F",
+   "body": "A : 9,99 M F\nB : 7,12 M F\nMême effort : 6 M F versés chacun."},
+  {"type": "resultat", "theme": "corail", "tag": "Les 3 hypothèses",
+   "title": "Plus le taux monte, *plus l'écart grandit*", "big": "1,2 à 4,7 M F",
+   "body": "3,5 % : A 7,76 M F · B 6,54 M F\n7 % : A 9,99 M F · B 7,12 M F\n10 % : A 12,33 M F · B 7,66 M F"},
+  {"type": "probleme", "theme": "foret", "tag": "Le vrai moteur",
+   "title": "A n'a rien versé *pendant 5 ans*",
+   "body": "Ses gains ont produit des gains.\nÀ 7 % : 3,99 M F de gains pour A.\n1,12 M F pour B.\nPrès de 3,6 fois plus. Même effort."},
+  {"type": "solution", "theme": "ivoire", "tag": "La limite",
+   "title": "Aucun taux *n'est garanti*",
+   "body": "Une action peut baisser.\nUn dividende peut être réduit.\nLe temps aide celui qui a lu\nles comptes avant d'acheter.\n\nSource : calculs Campus Bourse.\nExemple pédagogique fictif."},
+  {"type": "cta", "tag": "Campus Bourse",
+   "title": "Tu es *A ou B ?*",
+   "body": "Lis les comptes des sociétés cotées\navant ton premier versement.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"}
+ ]
+}
