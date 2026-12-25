@@ -1,0 +1,9 @@
+Reel 20h — vendredi 25 déc 2026
+Angle commercial : invitation à l'essai gratuit de 7 jours (ESSAI_JOURS.txt = 7) ; gratuit vs Premium aux prix officiels (Pass 30 jours 4 900 FCFA, Pass 365 jours 49 000 FCFA, soit 2 mois offerts, paiement unique sans reconduction) ; astuce abonnés (ouvrir Mon portefeuille après chaque achat).
+Fonctionnalité : Mon portefeuille, répartition sectorielle et alerte personnelle de concentration (plafond prudentiel 35 %) — fonctionnalité réelle (programme.md). Semaine 2 (Comparer) : aucune capture autorisée ne montre Comparer sans score ; Comparer déjà montré mardi 22/12.
+Choix : les deux derniers vendredis (11/12, 18/12) étaient sur Dividende & rendement ; les 2 derniers Reels de 20h : Décider (m_barometre) et lecture 5/10 ans (lecture-long-terme). Angle nouveau : l'illusion de diversification (4 titres, 1 secteur). anti_repetition : A SURVEILLER 0,33 (carte de la cote du 11/12, sujet différent : concentration des capitaux de la séance).
+Capture : captures/sources/tableau-de-bord.png (capture réelle fournie par l'utilisateur), seule la partie « Répartition sectorielle de mon portefeuille » est gardée et réagencée en colonne (20h/2026-12-25/repartition-sectorielle.png) ; valorisation, plus-value, titres éligibles et « Score moyen portefeuille » EXCLUS ; aucune société nommée, aucun montant. Ajoutée à CAPTURES_AUTORISEES de outils/reel_produit.py.
+Lien : https://campusbourse.com/inscription (essai).
+Fin du Reel : « Essai gratuit 7 jours ».
+Réseaux : TikTok 20h00 + Reel Facebook 20h00.
+Cible : investisseur régulier (profil B) / cadre pressé · psy : temps · leviers : S,E,C,Co,A,F · soncas : S · src : aucune (aucun fait chiffré de marché ; capture réelle du site).

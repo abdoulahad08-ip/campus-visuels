@@ -1,0 +1,15 @@
+{
+ "accroche": "4 banques dans ton compte : 4 paris ou 1 seul ?",
+ "probleme": [
+  "4 lignes, mais un seul secteur",
+  "Un choc du secteur peut toutes les toucher"
+ ],
+ "solution": "Mon portefeuille : ton poids par secteur, et une alerte au-delà de 35 %",
+ "capture": "campus-bourse/20h/2026-12-25/repartition-sectorielle.png",
+ "benefices": [
+  "Ton poids par secteur, calculé",
+  "Alerte au-delà de 35 % par secteur",
+  "Essai 7 jours, sans carte"
+ ],
+ "fin": "Essai gratuit 7 jours"
+}
