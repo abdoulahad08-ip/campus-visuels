@@ -40,3 +40,7 @@ Dans TOUS les textes : ne jamais écrire « 7 jours » en dur pour l'essai ; éc
 Mise à jour du fichier : la tâche du dimanche lit le réglage du site en LECTURE SEULE (Lovable query_database, SELECT sur la table de
 réglages, jamais d'écriture) dès qu'il existe, et met à jour ESSAI_JOURS.txt ; l'utilisateur peut aussi donner la nouvelle valeur.
 Un post déjà programmé avec l'ancienne durée est signalé à l'utilisateur (pas modifié d'office).
+
+## 7. RENDEMENT ANNUEL DE LA MÉTHODE : ABANDONNÉ (décision de l'utilisateur, 25/12/2026)
+Aucun chiffre du type « la méthode rapporte X % par an », ni en publication, ni en projet de fonctionnalité. Idée close : ne pas la reproposer.
+Restent autorisés : rendement en dividendes d'une société (faits publiés, sourcés, datés) ; coût des frais sur exemple fictif ; machine à remonter le temps (cours passés réels, « pas un résultat de la méthode »).
