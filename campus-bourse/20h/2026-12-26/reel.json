@@ -1,0 +1,6 @@
+{"accroche": "Deux banques. Tu choisis sur un seul chiffre ?",
+ "probleme": ["Un PER bas, et tu crois avoir trouvé", "Un seul ratio peut te tromper"],
+ "solution": "Comparer met deux sociétés face à face, ratio par ratio",
+ "capture": "campus-bourse/20h/2026-12-26/comparer-ratios.png",
+ "benefices": ["ROE, PER et PEG côte à côte", "Le taux de distribution en clair", "Deux sociétés, un seul écran"],
+ "fin": "Essai gratuit 7 jours"}

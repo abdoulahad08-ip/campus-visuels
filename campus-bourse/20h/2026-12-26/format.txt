@@ -1,0 +1,5 @@
+Samedi 26/12/2026 — angle commercial : démo d'une fonctionnalité (fonctionnalité de la semaine 2 : Comparer).
+Fonctionnalité : Comparer (deux sociétés face à face, ratio par ratio).
+Angle : un seul ratio peut tromper ; même PER et même taux de distribution, ROE différent.
+Capture : captures/premium-2026-12-24/09_comparer_ratios.png réagencée (20h/2026-12-26/comparer-ratios.png) : lignes Secteur, ROE, taux de distribution, PER, PEG ; noms des sociétés, Variation YTD et scores (Moat, Confidence, Combiné, Conviction) exclus.
+[psy: succes] [leviers: S,C,Co,A,P,F]
