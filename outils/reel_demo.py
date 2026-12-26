@@ -1,6 +1,7 @@
 """Reel « La démo » : montage pro sur les VRAIS écrans du site (captures Premium), 1080x1920, 30 i/s, thème sombre, logo officiel.
 
-Usage : python3 -I outils/reel_demo.py demo.json sortie.mp4 [--images prefixe] [--sans-musique]
+Usage : python3 -I outils/reel_demo.py demo.json sortie.mp4 [--clair] [--images prefixe] [--sans-musique]
+(--clair ou "theme": "clair" : fond ivoire, logo couleur ; les écrans du site restent sombres, en contraste)
 demo.json :
   accroche   : [2 à 4 lignes]                      (scène 1, la 1re ligne est visible dès la 1re image)
   etapes     : [{ "image": chemin, "crop": [x0,y0,x1,y1] (zone montrée, jamais une zone interdite),
@@ -18,7 +19,9 @@ from PIL import Image, ImageDraw, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import essai
 from reel_une import F, B, M, MB, OR, VERT, ROUGE, wrap, ease, back, TAG
-from logo import negatif
+from logo import negatif, badge
+from reel_une import FORET as _FORET, GRIS as _GRIS
+CLAIR = False
 
 W, H, FPS = 1080, 1920, 30
 BG, BG2 = (10, 20, 17), (18, 36, 30)
@@ -34,9 +37,10 @@ def fond():
     global _BGI
     if _BGI is None:
         y = np.linspace(0, 1, H)[:, None, None]
-        im = (np.array(BG) * (1 - y) + np.array(BG2) * y).astype(np.uint8) * np.ones((1, W, 1), np.uint8)
+        b1, b2 = ((247, 243, 234), (238, 232, 218)) if CLAIR else (BG, BG2)
+        im = (np.array(b1) * (1 - y) + np.array(b2) * y).astype(np.uint8) * np.ones((1, W, 1), np.uint8)
         im = Image.fromarray(im); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        d.ellipse((W - 560, -380, W + 380, 520), fill=(40, 120, 90, 70)); d.ellipse((-420, H - 560, 420, H + 300), fill=OR + (40,))
+        d.ellipse((W - 560, -380, W + 380, 520), fill=(24, 78, 60, 40) if CLAIR else (40, 120, 90, 70)); d.ellipse((-420, H - 560, 420, H + 300), fill=OR + (40,))
         lay = lay.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(22)).resize((W, H)); im.paste(lay, (0, 0), lay)
         _BGI = im
     return _BGI.copy()
@@ -44,9 +48,9 @@ def fond():
 LOGO = None
 def entete(im, prog):
     global LOGO
-    if LOGO is None: LOGO = negatif(74, devise=False)
-    im.paste(LOGO, ((W - LOGO.width) // 2, 96), LOGO)
-    d = ImageDraw.Draw(im, "RGBA"); d.rounded_rectangle((60, 52, W - 60, 60), 4, fill=(255, 255, 255, 30))
+    if LOGO is None: LOGO = badge(84, "h") if CLAIR else negatif(74, devise=False)
+    im.paste(LOGO, ((W - LOGO.width) // 2, 86 if CLAIR else 96), LOGO)
+    d = ImageDraw.Draw(im, "RGBA"); d.rounded_rectangle((60, 52, W - 60, 60), 4, fill=(14, 42, 35, 30) if CLAIR else (255, 255, 255, 30))
     d.rounded_rectangle((60, 52, 60 + max(8, (W - 120) * prog), 60), 4, fill=OR2 + (255,))
 
 def pied(d, c):
@@ -145,7 +149,7 @@ def s_retenir(c, t, T, prog):
 
 def s_fin(c, t, T, prog):
     im = fond(); entete(im, 1.0); d = ImageDraw.Draw(im, "RGBA"); a = ease(t / .5)
-    lg = negatif(150, devise=True); lay = Image.new("RGBA", lg.size); lay.paste(lg, (0, 0))
+    lg = badge(190, "hd") if CLAIR else negatif(150, devise=True); lay = Image.new("RGBA", lg.size); lay.paste(lg, (0, 0))
     lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a))); im.paste(lay, ((W - lg.width) // 2, 560), lay); d = ImageDraw.Draw(im, "RGBA")
     l1, l2 = c.get("cta_fin", ["Arrête de deviner.", "Vois ce que les chiffres disent."])
     g1, g2 = F(M, 44), F(MB, 54)
@@ -209,6 +213,8 @@ def images(c, pre):
 
 if __name__ == "__main__":
     a = sys.argv[1:]; c = json.load(open(a[0], encoding="utf-8")); verifier(c)
+    if "--clair" in a or c.get("theme") == "clair":
+        CLAIR = True; BLANC, PALE, OR2, BG = _FORET, _GRIS, OR, (247, 243, 234)
     base = os.path.dirname(os.path.abspath(a[0]))
     for e in c["etapes"]:
         if not os.path.isabs(e["image"]): e["image"] = os.path.normpath(os.path.join(base, e["image"]))
