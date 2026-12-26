@@ -1,0 +1,21 @@
+{
+ "accroche": ["40,6 % d'un portefeuille", "dans un seul secteur.", "Qui te prévient ?"],
+ "etapes": [
+  {"image": "../../../captures/premium-2026-12-24/18_portefeuille_repartition_alerte.png", "crop": [60, 60, 1786, 400],
+   "focus": [80, 300, 875, 392], "rouge": true,
+   "titre": "Ta répartition, secteur par secteur",
+   "texte": "Le Télécom pèse 40,6 % pour un plafond de 35 %. L'alerte s'affiche toute seule."},
+  {"image": "../../../captures/premium-2026-12-24/01_decider_coeur_satellite_plafonds.png", "crop": [72, 0, 700, 734],
+   "focus": [80, 400, 640, 530],
+   "titre": "Une limite pour chaque ligne",
+   "texte": "15 % au plus pour une valeur « Cœur », 5 % pour une « Satellite ». Tu sais toujours où tu en es."},
+  {"image": "../../../captures/premium-2026-12-24/07_decider_verdict_du_jour.png", "crop": [90, 0, 1743, 560],
+   "focus": [96, 380, 486, 556],
+   "titre": "Et une méthode qui ose dire non",
+   "texte": "Au 23/12, aucun des 50 titres suivis ne passait tous les critères. Attendre, c'est aussi une décision."}
+ ],
+ "retenir": "Le risque ne se voit pas dans un titre. Il se voit dans l'ensemble du portefeuille.",
+ "cta_fin": ["Ton portefeuille a peut-être un angle mort.", "Vois-le en un coup d'œil."],
+ "source": "Source : écrans Campus Bourse, données au 23/12/2026.",
+ "mention": "Portefeuille réel, montants masqués. Pas un conseil en investissement."
+}
