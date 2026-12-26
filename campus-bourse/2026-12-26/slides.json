@@ -1,0 +1,57 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "foret",
+   "tag": "Simulation long terme",
+   "title": "*8 %* contre *3 %*. En 20 ans, qui verse le plus ?",
+   "body": "Deux sociétés fictives. Même cours : 10 000 FCFA l'action."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Les hypothèses",
+   "title": "A : *gros dividende*. B : *dividende qui grandit*",
+   "body": "A verse 800 F par an, bénéfice stable. B verse 300 F, bénéfice et dividende +10 % par an. 1 action, montants bruts, sans impôts, frais ni réinvestissement."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Année 12",
+   "title": "Le dividende de B *dépasse* celui de A",
+   "big": "856 F",
+   "body": "Contre 800 F pour A. Mais A a déjà versé bien plus au total."
+  },
+  {
+   "type": "resultat",
+   "theme": "ivoire",
+   "tag": "Le total reçu",
+   "title": "B *passe devant* la 19e année",
+   "big": "18 ans",
+   "body": "Pendant 18 ans, A a versé plus au total. B semble le mauvais choix."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Après 20 ans",
+   "title": "B devant, *de peu*",
+   "big": "+1 182 F",
+   "body": "A : 16 000 F reçus. B : 17 182 F. Seulement si le bénéfice de B grandit 20 ans de suite. S'il cale, A garde l'avantage."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La leçon",
+   "title": "Le rendement du jour *ne dit pas* demain",
+   "body": "Avant de choisir au rendement, regarde si le bénéfice grandit sur plusieurs exercices."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Bénéfice et dividende *sur 5 exercices*",
+   "body": "Dans chaque fiche société. Essai gratuit 7 jours. Exemple pédagogique fictif.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
