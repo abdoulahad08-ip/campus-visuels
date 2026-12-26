@@ -20,3 +20,7 @@ Une tâche « Garde-fou TikTok » supprime chaque jour à 9h10 et 17h10 tout pos
 Le garde-fou supprime tout autre post LinkedIn programmé.
 
 # FACEBOOK 13h00 : LE SECRET DU JOUR (Reel) remplace le Flash infos à partir du 18/12/2026. Le Flash est arrêté.
+
+## LA DÉMO (décision de l'utilisateur du 26/12/2026)
+Lundi, mercredi, vendredi : le Reel de 20h00 (Facebook + TikTok) est « La démo » (campus-bourse/demos/PROCEDURE.md) ; la tâche du Reel de 20h ne tourne plus ces jours-là.
+Mercredi : LinkedIn 12h30 = la démo en vidéo (version claire) À LA PLACE du PDF du Secret. Toujours 1 post LinkedIn par jour, 4 posts TikTok par jour.
