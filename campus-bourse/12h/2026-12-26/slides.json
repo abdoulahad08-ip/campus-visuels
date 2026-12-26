@@ -1,0 +1,60 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Le test du crash",
+   "title": "Une action : *−53 %* en 3 mois.",
+   "body": "Février à avril 2020, début du Covid.\nVrais cours de la BRVM.\nTon portefeuille aurait tenu ?"
+  },
+  {
+   "type": "probleme",
+   "tag": "Du 31/01 au 30/04/2020",
+   "title": "*33 actions sur 43* ont baissé",
+   "body": "Cours de fin de mois, hors dividendes.\nFévrier : −6,1 % en moyenne.\nMars : −7,3 % de plus."
+  },
+  {
+   "type": "resultat",
+   "tag": "La pire chute",
+   "title": "Palm CI",
+   "big": "−52,6 %",
+   "body": "2 320 F fin janvier 2020.\n1 100 F fin avril 2020.\nEn 3 mois."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Avec 1 000 000 F",
+   "title": "Tout sur *une seule* action ?",
+   "body": "Tout sur Palm CI fin janvier :\n474 138 F fin avril.\n\nRéparti à parts égales sur les 43 :\n870 197 F.\n\nCalcul d'exemple, hors frais et dividendes."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Toute la cote",
+   "title": "Le panier entier",
+   "big": "−13,0 %",
+   "body": "Moyenne des 43 actions, à parts égales.\n10 actions ont tenu ou monté.\nLa meilleure : +14,6 %."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Le piège du pays",
+   "title": "Un seul pays, *un seul choc*",
+   "body": "32 actions ivoiriennes :\n−15,9 % en moyenne.\n\n11 actions des 6 autres pays :\n−4,6 % en moyenne."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "La limite",
+   "title": "Diversifier *n'évite pas* la baisse",
+   "body": "Le panier a perdu 13 % lui aussi.\nIl a retrouvé son niveau fin janvier 2021.\nLe passé ne garantit rien.\n\nSource : BRVM, cotes officielles\ndu 31/01/2020 au 30/04/2020.\nCalculs Campus Bourse."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Ton portefeuille passe *le test ?*",
+   "body": "Mon portefeuille t'alerte si un secteur\ndépasse 35 % de ton capital.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

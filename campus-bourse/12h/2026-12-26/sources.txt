@@ -1,0 +1,12 @@
+2026-12-26 — Le test du crash (samedi, 12h00 : Facebook + TikTok + LinkedIn, 1 seul post LinkedIn ce jour)
+Données : campus-bourse/historique/mensuel.csv (cours de clôture de fin de mois des Bulletins officiels de la cote BRVM, brvm.org, liste SOURCES_BOC.txt), ajustés de FRACTIONNEMENTS.csv via outils/detention.series ; cours HORS dividendes.
+Fenêtre : 31/01/2020 -> 30/04/2020 (début de la crise du Covid-19). Calculs : calculs.py (sortie : calculs_sortie.txt).
+45 actions cotées aux deux dates ; exclues car saut mensuel > 50 % non expliqué dans la fenêtre : UNLC, NSBC -> 43 actions (fonds exclus).
+33 en baisse ; moyenne à parts égales −12,98 % ; médiane −10,00 % ; février −6,10 %, mars −7,33 %, avril −0,26 % (moyennes mensuelles).
+Pire : Palm CI (PALC) 2 320 -> 1 100 F (−52,6 %) ; puis BICICI −48,9 %, Uniwax −35,4 %. Meilleure : +14,6 % (ONTBF, non nommée).
+1 000 000 F : Palm CI 474 138 F ; panier égal 870 197 F (calcul d'exemple, hors frais et dividendes).
+Pays (suffixe du symbole) : 32 actions CI −15,9 % ; 11 actions des 6 autres pays −4,6 %.
+Retour au niveau du 31/01/2020 : Palm CI 3 150 F fin janvier 2021 ; panier (moyenne des rapports) 1,019 fin janvier 2021.
+Ligne source publiée : « Source : BRVM, cotes officielles du 31/01/2020 au 30/04/2020. Calculs Campus Bourse. » (REGLES_24DEC §1).
+Aucun statut, score, prix sécurisé, prévision ni résultat du Portefeuille de Fer. Anti-répétition : OK (0,18).
+CTA Facebook : https://campusbourse.com/tableau-de-bord (HTTP 200 le 26/12/2026 09h46 UTC). LinkedIn : lien en premier commentaire à poster à la main.

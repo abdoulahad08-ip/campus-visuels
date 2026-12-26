@@ -1,0 +1,17 @@
+titres 45 exclus (saut non expliqué) ['UNLC', 'NSBC']
+n 43 baisses 33 moyenne -12.98% mediane -10.00%
+5 pires [('PALC', -52.6, 2320.0, 1100.0), ('BICC', -48.9, 6000.0, 3065.0), ('UNXC', -35.4, 1950.0, 1260.0), ('FTSC', -33.3, 1200.0, 800.0), ('SHEC', -32.2, 885.0, 600.0)]
+5 meilleurs [('CABC', 1.6, 640.0, 650.0), ('SLBC', 5.4, 4270.0, 4500.0), ('BOAN', 6.2, 2250.0, 2390.625), ('SIVC', 10.4, 240.0, 265.0), ('ONTBF', 14.6, 2845.0, 3260.0)]
+1 M dans le pire -> 474138  1 M réparti égal -> 870197
+mois 20200131 20200228 moyenne -6.10% n 43
+mois 20200228 20200331 moyenne -7.33% n 43
+mois 20200331 20200430 moyenne -0.26% n 43
+retour PALC 20210129 3150.0
+retour panier (moyenne des rapports) 20210129 1.0189 43
+Côte d'Ivoire 32 -15.9%
+Mali 1 -20.8%
+Burkina Faso 3 -0.2%
+Sénégal 3 -9.4%
+Bénin 1 -5.1%
+Togo 2 -0.8%
+Niger 1 6.2%
