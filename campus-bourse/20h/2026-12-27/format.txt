@@ -1,0 +1,9 @@
+Reel 20h — dimanche 27 déc 2026
+Angle commercial : récapitulatif de la semaine et conversion (thème du dimanche : bilan et enseignements de la semaine).
+Fonctionnalité : la page Marché (indices de la BRVM : Composite, BRVM 30, indices sectoriels, variation de la dernière séance). Une seule fonctionnalité ; différente des 2 derniers Reels de 20h (Mon portefeuille 25/12, Comparer 26/12).
+Angle : « la moyenne cache les secteurs » — 23/12 : Composite −0,01 %, Services publics −2,42 % ; semaine 476,88 → 475,96 (−0,19 % sur 4 séances).
+Capture : captures/premium-2026-12-24/13_marche_indices.png réagencée (20h/2026-12-27/marche-indices.png : 6 cartes Composite, BRVM 30, Télécoms, Consommation de base, Consommation discrétionnaire, Services publics ; lignes « Depuis le 31/12/2025 » EXCLUES selon CATALOGUE.md), ajoutée à CAPTURES_AUTORISEES.
+Sources : BRVM séance du 23/12/2026 (indices affichés par Campus Bourse) ; Composite 18/12 et 24/12 : bilan/historique.csv + 2026-12-27/sources.txt (brvm.org).
+Fin : « Essai gratuit 7 jours » ; lien https://campusbourse.com/inscription (200) ; /marche répond 200.
+[psy: succes] [leviers: S,C,Co,A,P,F] [investisseur régulier (profil B) / statut + sécurité / solution] [soncas: O]
+Réseaux : TikTok 20h00 + Reel Facebook 20h00.
