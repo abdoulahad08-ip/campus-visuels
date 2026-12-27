@@ -1,0 +1,23 @@
+{
+ "nom": "cap_b",
+ "source": "campus-bourse/captures/sources/dividende-rendement.png",
+ "masquer": [],
+ "tag": "Minutes 5 à 7",
+ "titre": "Le dividende *tient-il* ?",
+ "sous_titre": "Part du bénéfice versée, régularité sur 5 ans",
+ "etiquette_masque": "Réservé Premium",
+ "empiler": [
+  [
+   90,
+   30,
+   915,
+   200
+  ],
+  [
+   915,
+   30,
+   1760,
+   200
+  ]
+ ]
+}

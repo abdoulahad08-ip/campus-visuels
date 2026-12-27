@@ -1,0 +1,10 @@
+2026-12-27 — Le défi 10 minutes par mois (dimanche, 12h00 : Facebook + TikTok + LinkedIn document PDF, seul post LinkedIn du jour ; texte WhatsApp envoyé à l'utilisateur)
+Rituel mensuel en 3 étapes montré avec des captures RÉELLES du site, uniquement de CAPTURES_AUTORISEES (outils/reel_produit.py) :
+- trajectoire-5-ans.png (chiffre d'affaires + résultat net 2021-2025, société non nommée) — cadrage de captures/rendus/01_trajectoire ;
+- dividende-rendement.png (dernier dividende validé, rendement, payout, régularité 5/5, société non nommée) — cadrage de captures/rendus/02_dividende ;
+- portefeuille-synthese.png (synthèse Mon portefeuille, plus-value / gain / performance masqués « Réservé Premium ») — cadrage de captures/rendus/07_portefeuille_synthese.
+Mis en forme avec outils/capture_cadre.py (build/cap_*.json, nouveaux titres), dernière utilisation de ces rendus > 14 jours.
+Aucune société nommée, aucun statut, score, prix sécurisé, projection, prévision ni performance de la méthode / du Portefeuille de Fer ; aucun chiffre de marché cité dans les textes.
+Ligne source publiée (REGLES_24DEC §1) : « Source : captures réelles de campusbourse.com, d'après les états financiers publiés par les sociétés. »
+Essai : ESSAI_JOURS.txt = 7. CTA Facebook/WhatsApp : https://campusbourse.com/inscription (HTTP 200 le 27/12/2026 09h50 UTC). LinkedIn : lien en premier commentaire à poster à la main.
+Anti-répétition : « 10 minutes par mois. Montre en main. Défi : 3 écrans… » OK (0,20).

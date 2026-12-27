@@ -1,0 +1,40 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Le défi 10 minutes",
+   "title": "10 minutes par mois. *Montre en main.*",
+   "body": "Pas besoin de fixer la cote chaque jour.\nUne fois par mois, 3 écrans.\nTu relèves le défi ?"
+  },
+  {
+   "type": "probleme",
+   "tag": "Le piège",
+   "title": "Regarder le cours *tous les jours*",
+   "body": "Le cours bouge à chaque séance.\nLes comptes, une fois par an.\nTu fixes le mauvais écran."
+  },
+  {"capture": "build/cap_a"},
+  {"capture": "build/cap_b"},
+  {"capture": "build/cap_c"},
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "La règle",
+   "title": "*3 réponses* notées, chaque mois",
+   "body": "1. Le bénéfice monte ou baisse ?\n2. Le dividende est couvert par le bénéfice ?\n3. Un secteur dépasse 35 % ?\n\nUn « non » ? Tu creuses avant ton prochain ordre."
+  },
+  {
+   "type": "promesse",
+   "tag": "Ce que l'écran ne fait pas",
+   "title": "Il ne décide pas *à ta place*",
+   "body": "Il ne prédit pas le cours.\nIl ne te dit pas quoi acheter.\nIl te rend 10 minutes claires.\n\nSource : captures réelles de campusbourse.com,\nd'après les états financiers publiés."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Tu relèves *le défi ?*",
+   "body": "Crée ton compte gratuit.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

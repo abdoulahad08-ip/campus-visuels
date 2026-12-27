@@ -1,0 +1,30 @@
+{
+ "nom": "cap_c",
+ "source": "campus-bourse/captures/sources/portefeuille-synthese.png",
+ "masquer": [
+  [
+   640,
+   490,
+   915,
+   660
+  ]
+ ],
+ "tag": "Minutes 8 à 10",
+ "titre": "Ton portefeuille *d'un seul regard*",
+ "sous_titre": "Valeur au cours affiché et dividendes attendus",
+ "etiquette_masque": "Réservé Premium",
+ "empiler": [
+  [
+   130,
+   340,
+   935,
+   730
+  ],
+  [
+   935,
+   420,
+   1735,
+   730
+  ]
+ ]
+}

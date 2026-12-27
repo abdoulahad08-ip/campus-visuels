@@ -1,0 +1,15 @@
+{
+ "nom": "cap_a",
+ "source": "campus-bourse/captures/sources/trajectoire-5-ans.png",
+ "masquer": [],
+ "tag": "Minutes 1 à 4",
+ "titre": "Le bénéfice *suit-il* les ventes ?",
+ "sous_titre": "Chiffre d'affaires et résultat net, 5 exercices",
+ "etiquette_masque": "Réservé Premium",
+ "crop": [
+  130,
+  150,
+  1740,
+  650
+ ]
+}
