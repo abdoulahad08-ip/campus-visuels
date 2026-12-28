@@ -1,0 +1,7 @@
+symbole,date_publication,statut,note
+ORAC,2027-01-03,programmee,"106 % reverse en 2023 puis dividende -15 % (FB 6b32e57e7cf40506c8589607 | LI 6b32e58387798c4a5e5da691)"
+SNTS,,a_faire,"part reversee 66 % -> 51 % ; prototype pret (affiche.json) ; Sonatel tres citee : attendre que anti_repetition dise OK"
+SGBC,,a_faire,"part reversee 46 % -> 70 % en 2025, dividende 1 639 -> 2 293 F : verifier le dividende 2025 dans les etats financiers avant usage"
+SPHC,,a_faire,"dividende tombe a 64,8 F en 2023 quand le benefice chute de 78 % ; part reversee stable ~45 %"
+NSBC,,a_faire,"pas de dividende sur l'exercice 2021 puis 364 -> 676 F ; part reversee 28 % -> 41 %"
+NTLC,,bloque,"dividende 2025 (369,6 F) juge SUSPECT le 24/12 : ne pas utiliser avant verification"

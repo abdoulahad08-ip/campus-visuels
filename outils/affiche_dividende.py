@@ -60,7 +60,7 @@ def main(src, out):
     for l in La: d.text((84, y + 26), l, font=fa, fill=FORET, anchor="ls"); y += 40
     # carte chiffres
     y += 20; ch = c["chiffres"]; hist = c.get("historique")
-    hc = 88 + 80 * len(ch) + (128 if hist else 0)
+    hc = 88 + 80 * len(ch) + (146 if hist else 0)
     d.rounded_rectangle((56, y, W - 56, y + hc), 26, fill=CARTE, outline=BORD, width=2)
     d.text((88, y + 52), "Les chiffres à avoir en tête", font=F(B, 34), fill=FORET, anchor="ls")
     vmax = max(abs(e["valeur"]) for e in ch if e.get("barre", True)) or 1
@@ -82,11 +82,11 @@ def main(src, out):
         d.text((88, yy + 30), hist["titre"], font=F(B, 24), fill=FORET, anchor="ls")
         n = len(hist["valeurs"]); vm = max(hist["valeurs"]); bw = 120; gap = (W - 176 - n * bw) / (n - 1)
         for k, (a, v) in enumerate(zip(hist["annees"], hist["valeurs"])):
-            x0 = 88 + k * (bw + gap); hh = int(46 * v / vm); base = yy + 104
+            x0 = 88 + k * (bw + gap); hh = int(40 * v / vm); base = yy + 112
             d.rounded_rectangle((x0, base - hh, x0 + bw, base), 6, fill=OR if k == n - 1 else (226, 196, 140))
             d.text((x0 + bw / 2, base - hh - 8), fr(v, 1 if v % 1 else 0), font=F(MB, 21), fill=FORET, anchor="ms")
             d.text((x0 + bw / 2, base + 24), str(a), font=F(M, 19), fill=GRIS, anchor="ms")
-        yy += 128
+        yy += 146
     y += hc + 18
     # à retenir
     R = c["retenir"]; hr = 64 + 42 * len(R)

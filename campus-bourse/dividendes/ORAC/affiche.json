@@ -1,0 +1,15 @@
+{
+ "surtitre": "ORANGE CÔTE D'IVOIRE · DIVIDENDE VERSÉ EN 2027", "symbole": "ORAC",
+ "titre": ["Quel dividende pour", "*Orange CI* en 2027 ?"],
+ "accroche": "En 2023, Orange CI t'a versé plus qu'elle n'avait gagné. L'année suivante, ton dividende a baissé de 15 %.",
+ "chiffres": [
+  {"label": "Résultat net 2025", "sous": "exercice clos (110,45 Mds en 2023)", "valeur": 129.1, "unite": "Mds", "fmt": 2, "couleur": "vert"},
+  {"label": "Part du bénéfice reversée", "sous": "en 2025 (106 % en 2023)", "valeur": 82, "unite": "%", "fmt": 0, "couleur": "rouge", "barre": false}
+ ],
+ "historique": {"titre": "Dividende net par action (FCFA, exercices 2021 à 2025)", "annees": [2021, 2022, 2023, 2024, 2025], "valeurs": [717, 752.76, 780, 660, 704]},
+ "retenir": ["2023 : **106 %** du bénéfice reversé aux actionnaires.", "Exercice suivant : dividende **−15 %** (780 F puis 660 F).", "2025 : **82 %** du bénéfice reversé, dividende **704 F**."],
+ "question": "Ton estimation ?",
+ "choix": ["< 700 F", "700-750 F", "> 750 F"],
+ "destination": "La part reversée de chaque société, côte à côte : l'outil Comparer.",
+ "source": "Source : états financiers publiés par Orange Côte d'Ivoire, exercices 2021-2025."
+}

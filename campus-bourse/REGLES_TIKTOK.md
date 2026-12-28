@@ -24,3 +24,6 @@ Le garde-fou supprime tout autre post LinkedIn programmé.
 ## LA DÉMO (décision de l'utilisateur du 26/12/2026)
 Lundi, mercredi, vendredi : le Reel de 20h00 (Facebook + TikTok) est « La démo » (campus-bourse/demos/PROCEDURE.md) ; la tâche du Reel de 20h ne tourne plus ces jours-là.
 Mercredi : LinkedIn 12h30 = la démo en vidéo (version claire) À LA PLACE du PDF du Secret. Toujours 1 post LinkedIn par jour, 4 posts TikTok par jour.
+
+## LA QUESTION DIVIDENDE (28/12/2026)
+Dimanche 19h00 : affiche « La question dividende » sur Facebook + LinkedIn (c'est LE post LinkedIn du dimanche). Pas de TikTok.
