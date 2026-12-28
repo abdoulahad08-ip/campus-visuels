@@ -23,3 +23,17 @@ Interdits inchangés : statuts, scores, verdicts, prix sécurisé, prévisions, 
 4. Varier le CTA parmi les modèles conformes (secrets/PROCEDURE.md) : jamais le même CTA deux jours de suite sur le même créneau.
 5. Formules usées, à ne plus répéter : « 5 exercices » / « 5 derniers exercices » (1 fois par semaine au plus, seulement si c'est le sujet ; noter [5ex]).
    Toute formule qui revient dans plus de 2 posts sur 7 jours devient usée : la remplacer par le geste concret du jour.
+
+## AVERSION À LA PERTE + VENDRE LA DESTINATION (décision de l'utilisateur du 28/12/2026) — PRIORITAIRE SUR LE TON
+Principe : on perd plus de sommeil pour 100 000 F perdus qu'on ne gagne de joie pour 100 000 F gagnés. Chaque post ouvre sur CE QUE
+L'INVESTISSEUR RISQUE DE PERDRE SANS NOUS (argent, temps, sérénité, crédibilité), puis montre la DESTINATION (l'investisseur qui sait,
+qui décide seul, qui dort tranquille), jamais le voyage (les écrans, les ratios, la méthode viennent ensuite, comme preuve).
+- Accroche = la perte, concrète et VRAIE : « Tu as peut-être acheté au plus haut sans le savoir. », « 40,6 % dans un seul secteur : une mauvaise nouvelle et tout ton portefeuille encaisse. »,
+  « Frais de courtage 0,75 à 1 %, droits de garde 0,2 à 0,5 % par an : ce que tu paies sans le voir. », « Une perte de 50 % demande +100 % pour revenir à zéro. »,
+  « Sucrivoire : −9,72 Mds FCFA de résultat cumulé à fin septembre 2026. Tu l'aurais vu avant d'acheter ? » (faits publiés, sourcés, datés).
+- Corps = le coût de ne rien faire (deviner, suivre un tuyau WhatsApp, acheter sur la rumeur) → la destination : « Tu sais pourquoi tu achètes. Tu sais quand attendre. Tu ne dépends plus des tuyaux. »
+- CTA = la destination à portée : « Vérifie avant d'acheter. », « Ne rachète plus jamais à l'aveugle. », « Arrête de payer pour apprendre. »
+LIMITES (non négociables) : la perte décrite est RÉELLE et SOURCÉE (ou un exemple pédagogique fictif annoncé comme tel) ; aucune panique sur le marché ni
+prédiction de chute ; jamais « tu vas perdre » ni menace ; aucune fausse urgence (compte à rebours, « dernières places ») ; aucune société moquée ni
+présentée comme une arnaque ; la destination n'est JAMAIS l'argent promis (pas de rendement, pas de « riche ») mais la compétence, la clarté, l'autonomie, le temps et la sérénité.
+Dosage : au moins 1 post sur 2 ouvre sur une perte évitable ; jamais 3 posts « perte » de suite sur un même réseau sans un post « destination » (preuve, réussite de méthode, soulagement).
