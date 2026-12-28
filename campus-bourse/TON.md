@@ -37,3 +37,14 @@ LIMITES (non négociables) : la perte décrite est RÉELLE et SOURCÉE (ou un ex
 prédiction de chute ; jamais « tu vas perdre » ni menace ; aucune fausse urgence (compte à rebours, « dernières places ») ; aucune société moquée ni
 présentée comme une arnaque ; la destination n'est JAMAIS l'argent promis (pas de rendement, pas de « riche ») mais la compétence, la clarté, l'autonomie, le temps et la sérénité.
 Dosage : au moins 1 post sur 2 ouvre sur une perte évitable ; jamais 3 posts « perte » de suite sur un même réseau sans un post « destination » (preuve, réussite de méthode, soulagement).
+
+## CHANGER DE CHAISE (décision de l'utilisateur du 28/12/2026)
+Objectif : que l'investisseur QUITTE sa façon actuelle de décider et vienne chez nous. Ses « chaises » actuelles : le tuyau WhatsApp, le conseil
+d'un proche, le forum, le titre « qui a beaucoup monté », le tableau Excel bricolé, la lecture des seuls cours, attendre le dividende sans lire le bénéfice.
+Les 4 forces du changement, à travailler toutes :
+1. POUSSER hors de la chaise : le coût réel de la méthode actuelle (perte vraie et sourcée, TON « AVERSION À LA PERTE »).
+2. TIRER vers nous : la destination (savoir pourquoi on achète, quand attendre, ne plus dépendre des tuyaux, gagner du temps).
+3. LEVER LA PEUR de changer : compte gratuit, essai sans carte bancaire (durée = ESSAI_JOURS.txt), paiement unique sans reconduction, « tu vois les vrais écrans avant de payer ».
+4. CASSER L'HABITUDE : un premier geste en 2 minutes (« crée ton compte, ouvre la fiche de l'action que tu détiens »), jamais « apprends la bourse ».
+Format « Avant / Avec Campus Bourse » : à gauche la chaise actuelle (sans jamais nommer ni dénigrer un concurrent, un site, une SGI ou une personne),
+à droite le même geste avec l'outil (écran réel). Jamais de promesse de gain. Au moins 1 post « changer de chaise » par semaine et par réseau.
