@@ -1,0 +1,58 @@
+{
+ "surtitre": "SONATEL · DIVIDENDE VERSÉ EN 2027",
+ "symbole": "SNTS",
+ "titre": [
+  "Quel dividende pour",
+  "*Sonatel* en 2027 ?"
+ ],
+ "accroche": "Sur chaque 100 F de bénéfice, Sonatel te reversait 66 F en 2021. Pour 2025 : 51 F.",
+ "chiffres": [
+  {
+   "label": "Résultat net 2025",
+   "sous": "exercice clos (211,05 Mds en 2021)",
+   "valeur": 341.96,
+   "unite": "Mds",
+   "fmt": 2,
+   "couleur": "vert"
+  },
+  {
+   "label": "Part du bénéfice reversée",
+   "sous": "en 2025 (66 % en 2021)",
+   "valeur": 51,
+   "unite": "%",
+   "fmt": 0,
+   "couleur": "rouge",
+   "barre": false
+  }
+ ],
+ "historique": {
+  "titre": "Dividende net par action (FCFA, exercices 2021 à 2025)",
+  "annees": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "valeurs": [
+   140,
+   150,
+   157.5,
+   165.5,
+   174
+  ]
+ },
+ "retenir": [
+  "Bénéfice par action : **+62 %** de 2021 à 2025.",
+  "Dividende : **+24 %** sur la même période.",
+  "Part reversée : de **66 %** à **51 %** du bénéfice."
+ ],
+ "question": "Ton estimation ?",
+ "choix": [
+  "< 180 F",
+  "180-190 F",
+  "> 190 F"
+ ],
+ "destination": "La part reversée de chaque société, côte à côte : l'outil Comparer.",
+ "source": "Source : états financiers publiés par Sonatel, 2021-2025 ; par action, après division par 10."
+}
