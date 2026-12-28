@@ -1,0 +1,7 @@
+Post du jour 2026-12-28 (lundi) — fiche CIE CI (CIEC), version X manuelle (pilier du lundi : TikTok, LinkedIn, X ; pas de WhatsApp le lundi). Aucun post Buffer (jour ouvrable).
+Dossier fiches/CIEC absent (ordre.csv « a_faire ») : chiffres lus directement dans le classeur v8 1QjS_sotkJCKsdwQwPIxeZ5Jg9qqexiTc_40vxIVk4K8 le 28/12/2026 à 07h4x :
+- Données historiques CIEC 2021-2025 : CA 231,78 / 238,85 / 257,22 / 263,29 / 302,32 Md ; RN 9,75 / 9,82 / 10,63 / 10,10 / 13,12 Md ; BNPA 174,23 / 175,34 / 189,88 / 180,38 / 234,41 ; dividende 153,16 / 157,50 / 171,00 / 158,40 / 205,92 ; nb actions 56 000 000 ; ROE 2025 36,50 %.
+- Portefeuille Titres ligne 8 : CIEC 4 185 F (dernière séance saisie 24/12/2026) — non utilisé dans le post.
+Calcul Python : BNPA 2025 / 2024 − 1 = +29,95 % -> « +30 % ». Aucune valeur suspecte (saut < 80 %, dividende < BNPA, nb d'actions constant).
+anti_repetition : marge nette = REPETITION 0,45 ; série du BNPA (« un an ne fait pas une tendance ») = A SURVEILLER 0,29, angle neuf -> retenu.
+X : 280 caractères pondérés (lien = 23). TikTok 09h30 non produit (REGLES_TIKTOK.md du 16/12).
