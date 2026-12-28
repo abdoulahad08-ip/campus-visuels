@@ -1,0 +1,17 @@
+{
+ "symbole": "TTLS",
+ "secteur": "Distribution",
+ "nom": "TotalEnergies Marketing Sénégal",
+ "description": "Distribution de produits pétroliers au Sénégal (carburants, lubrifiants, gaz), filiale du groupe TotalEnergies. Cotée à la BRVM depuis 2015, flottant d'environ 30,9 %.",
+ "date_cours": "28/12/2026",
+ "cours": 3400,
+ "nb_actions": 32577700,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [395.450, 477.810, 499.190, 484.945, 455.209],
+ "rn": [4.693, 8.475, 4.222, 7.091, 6.147],
+ "bnpa": [144.05, 260.15, 129.61, 217.66, 188.67],
+ "dividende": [187.30, 234.13, 207.58, 222.40, 176.65],
+ "roe": [18.88, 31.81, 18.86, 31.86, 29.68],
+ "capitaux_propres": [24.860, 26.640, 22.390, 22.260, 20.710],
+ "lecture": "En 2021, 2023 et 2024, le dividende net dépasse le bénéfice par action (160 % en 2023). Les capitaux propres passent de 26,6 à 20,7 Md de 2022 à 2025. Compare dividende et bénéfice de la même année."
+}
