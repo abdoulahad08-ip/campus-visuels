@@ -1,0 +1,28 @@
+{
+ "date_txt": "Lundi 28 décembre 2026",
+ "titre": "Le plus échangé finit en baisse",
+ "theme": "clair",
+ "indice": {"niveau": 480.78, "var_pct": 1.01, "var_pts": 4.82,
+  "serie": [456.03,468.75,480.43,485.62,488.53,485.85,486.21,486.28,483.73,483.06,483.9,485.24,482.45,475.71,476.88,476.55,479.35,479.29,475.96,480.78]},
+ "hausses": 18, "stables": 10, "baisses": 20,
+ "capitaux": "1,92 Md FCFA",
+ "contributions": [
+  {"sym": "ORAC", "nom": "Orange CI", "pts": 1.706},
+  {"sym": "SGBC", "nom": "Société Générale CI", "pts": 1.391},
+  {"sym": "CBIBF", "nom": "Coris Bank BF", "pts": 1.216},
+  {"sym": "SNTS", "nom": "Sonatel", "pts": -0.255}
+ ],
+ "hausses_top": [
+  {"sym": "SDSC", "nom": "AGL", "var": 6.88, "detail": "Clôture 2 565 F · 41,0 MF échangés"},
+  {"sym": "NEIC", "nom": "NEI-CEDA CI", "var": 6.25, "detail": "Clôture 1 700 F · 0,9 MF échangés"},
+  {"sym": "CBIBF", "nom": "Coris Bank BF", "var": 5.96, "detail": "Clôture 26 490 F · 13,6 MF échangés"}
+ ],
+ "baisses_top": [
+  {"sym": "TTLC", "nom": "TotalEnergies CI", "var": -4.92, "detail": "Clôture 2 800 F · 10,9 MF échangés"},
+  {"sym": "BOAS", "nom": "BOA Sénégal", "var": -2.92, "detail": "Clôture 7 650 F · 60,6 MF échangés"},
+  {"sym": "BOAB", "nom": "BOA Bénin", "var": -2.47, "detail": "Clôture 7 900 F · 60,2 MF échangés"}
+ ],
+ "lecture": "BIIC Bénin : 533 M F échangés (28 %), cours −1,41 %. Orange CI : 12 M F seulement, mais ≈ 1,7 point d'indice. La leçon : le volume ne dit pas le sens.",
+ "solution": "Sur Campus Bourse, la fiche société met le cours face aux comptes : ROE, PER, dividendes.",
+ "accroche_video": "533 M F sur une action… et elle a baissé"
+}
