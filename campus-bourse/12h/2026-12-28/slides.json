@@ -1,0 +1,32 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type": "curiosite", "tag": "L'Enquête silencieuse",
+   "title": "Activité stable. *Bénéfice en baisse.*",
+   "body": "BOA Burkina Faso, exercice 2025.\nTrois signaux dans les comptes."},
+  {"type": "solution", "theme": "ivoire", "tag": "Ce que tout le monde a vu",
+   "title": "Le métier *tient bon*",
+   "body": "Produit net bancaire : 57,5 → 57,8 Md F.\nRésultat brut d'exploitation : +1,8 %.\n\nPourtant, le bénéfice recule de 14 %."},
+  {"type": "resultat", "theme": "corail", "tag": "Signal 1",
+   "title": "Le coût du risque *a presque doublé*",
+   "big": "×1,94",
+   "body": "2024 : 4,30 Md F. 2025 : 8,36 Md F.\nL'argent mis de côté pour les crédits\nqui risquent de ne pas être remboursés."},
+  {"type": "probleme", "theme": "foret", "tag": "Signal 2",
+   "title": "Crédits aux clients : *−19 %*",
+   "body": "Fin 2024 : 587 Md F.\nFin 2025 : 474 Md F.\n\nLa banque prête moins.\nPrêts aux autres banques : 54 → 213 Md F."},
+  {"type": "probleme", "theme": "foret", "tag": "Signal 3",
+   "title": "Le dividende *dépasse le bénéfice*",
+   "body": "Distribué : 19,97 Md F.\nBénéfice 2025 : 19,25 Md F.\n\nLe report à nouveau baisse :\n10,07 → 7,12 Md F."},
+  {"type": "resultat", "tag": "Le chiffre qui résume",
+   "title": "Le risque absorbe *plus d'un quart*",
+   "big": "27 %",
+   "body": "du résultat brut d'exploitation en 2025.\nEn 2024 : 14 %."},
+  {"type": "solution", "theme": "ivoire", "tag": "Ton réflexe banque",
+   "title": "3 lignes *avant le dividende*",
+   "body": "1. Coût du risque : stable ou en hausse ?\n2. Crédits aux clients : ils montent ?\n3. Dividende : couvert par le bénéfice ?\n\nSource : états financiers publiés par\nBOA Burkina Faso, exercice 2025."},
+  {"type": "cta", "tag": "Campus Bourse",
+   "title": "Lis la banque *avant son dividende*",
+   "body": "Les comptes des sociétés cotées\nà la BRVM, sur 5 exercices.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"}
+ ]
+}

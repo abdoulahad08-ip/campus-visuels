@@ -1,0 +1,10 @@
+L'Enquête silencieuse - 28/12/2026 (lundi) - BOA Burkina Faso (BOABF). Facebook seulement (consigne du 18/12, REGLES_TIKTOK.md).
+- États financiers 2025 publiés (brvm.org, 20260323_-_etats_financiers_-_exercice_2025_-_boa_bf.pdf), lus le 28/12/2026 :
+  PNB 57 489 834 311 -> 57 819 599 384 ; RBE 30 000 143 863 -> 30 536 861 597 ; coût du risque -4 302 883 480 -> -8 355 052 420 ;
+  résultat d'exploitation 25 697 260 383 -> 22 181 809 177 ; résultat net 22 419 223 685 -> 19 252 015 161 ;
+  créances clientèle 587 385 207 702 -> 474 063 826 349 ; créances interbancaires 53 994 269 264 -> 213 132 072 944 ;
+  report à nouveau 10 074 844 931 -> 7 122 800 590.
+- Dividende : 19,97 Md F distribués, 397,25 F net par action (IRVM 12,5 %) => 454 F brut x 44 000 000 = 19,976 Md F ; financé en partie par le report à nouveau (Agence Ecofin, 26/03/2026 ; cohérent avec madisinvest, onlybenki : paiement le 23/04/2026).
+- Recoupé avec le classeur v8, 'Données historiques' l. 268-272 (PNB, RN, dividende 397, capitaux propres) : concordant.
+- Lien https://campusbourse.com/titres/boa-bf vérifié le 28/12 (200 ; slug inexistant = 404).
+Calculs : calculs.py.
