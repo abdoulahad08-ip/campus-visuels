@@ -1,0 +1,27 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {"type": "curiosite", "tag": "Le Tribunal des actions",
+   "title": "Palm CI : mêmes ventes. *Bénéfice −63 %.*",
+   "body": "Ventes : 195,7 Md F (2021),\n197,6 Md F (2025).\nBénéfice par action : 2 747 F, puis 1 003 F.\nLe procès de l'action est ouvert."},
+  {"type": "solution", "theme": "ivoire", "tag": "Pièce à décharge n°1",
+   "title": "Le dividende ne dépasse *jamais* le bénéfice", "big": "44 à 45 %",
+   "body": "Part du bénéfice versée en dividende,\nchaque année de 2021 à 2025.\nLe reste est gardé dans l'entreprise."},
+  {"type": "solution", "theme": "ivoire", "tag": "Pièce à décharge n°2",
+   "title": "Les fonds propres *grossissent*", "big": "109,9 à 142,6 Md",
+   "body": "Capitaux propres : +30\u00a0% en 4 ans.\nDette nette 2025 : 5,4 Md F.\nMoins de 4 % des capitaux propres."},
+  {"type": "probleme", "theme": "corail", "tag": "Pièce à charge n°1",
+   "title": "Sur 100 F de ventes, il reste *beaucoup moins*", "big": "21,7 F à 7,9 F",
+   "body": "Bénéfice net pour 100 F de ventes, 2021 puis 2025.\nLe dividende a suivi : 1 236 F, puis 441 F par action."},
+  {"type": "probleme", "theme": "foret", "tag": "Pièce à charge n°2",
+   "title": "Un cours en *montagnes russes*", "big": "−64 % en 32 mois",
+   "body": "12 795 F fin mai 2022. 4 650 F fin janvier 2025.\n7 550 F le 28/12/2026.\nUn produit principal : l'huile de palme."},
+  {"type": "solution", "theme": "or", "tag": "Avant de juger",
+   "title": "Les *4 questions* à te poser",
+   "body": "1. 2021 était-il normal ou exceptionnel ?\n2. Pourquoi les ventes tiennent, pas le bénéfice ?\n3. Tu tiens si ton cours fait −64 % ?\n4. Combien d'agro-industrie as-tu déjà ?\n\nSource : états financiers publiés\npar Palm CI, exercices 2021-2025 ;\nBRVM, séance du 28/12/2026."},
+  {"type": "cta", "tag": "Campus Bourse",
+   "title": "Coupable ou *non coupable* ?",
+   "body": "À toi de juger. Donne ton verdict en commentaire. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"}
+ ]
+}

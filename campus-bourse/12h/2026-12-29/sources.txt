@@ -1,0 +1,5 @@
+PALM CI (PALC) - Tribunal des actions - Facebook 12h00 - 29/12/2026.
+Comptes 2021-2025 (classeur v8 'Donnees historiques' lignes 316-320) : CA 195,66 / 232,71 / 206,24 / 172,18 / 197,63 Md ; RN 42,47 / 41,69 / 19,35 / 15,86 / 15,51 Md ; BNPA 2 747,41 -> 1 003,00 F (-63,5 %) ; dividende/action 1 236,34 -> 441,40 F (-64,3 %) ; taux de distribution 45,0 / 45,0 / 45,0 / 44,0 / 44,0 % ; capitaux propres 109,91 -> 142,64 Md (+29,8 %) ; dette nette 2025 5,355 Md (3,8 % des CP) ; marge nette 21,7 % -> 7,85 %. Nombre d'actions 15 459 316 constant.
+Cours : 28/12/2026 7 550 F, 1 000 titres (BOC du 28/12, campus-bourse/bilan/2026-12-28/donnees.json ; 'Portefeuille Titres' ligne 8 concordant) ; fins de mois historique/mensuel.csv (BOC) : 31/12/2021 6 990 F, 31/05/2022 12 795 F (plus haut de fin de mois), 31/01/2025 4 650 F (plus bas) -> -63,7 % ; pas de fractionnement depuis 2017 (FRACTIONNEMENTS.csv).
+Calculs : calculs.py. Lien profond verifie : https://campusbourse.com/titres/palm-ci (HTTP 200 ; slug inexistant = 404).
+Activite : Palm CI, production d'huile de palme en Cote d'Ivoire (agro-industrie). Aucun verdict, statut, score ni prix securise.
