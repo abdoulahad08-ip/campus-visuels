@@ -1,0 +1,101 @@
+{
+ "date_txt": "Mardi 29 décembre 2026",
+ "titre": "28 hausses : le piège du vert",
+ "theme": "clair",
+ "indice": {
+  "niveau": 485.99,
+  "var_pct": 1.08,
+  "var_pts": 5.21,
+  "serie": [
+   468.75,
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55,
+   479.35,
+   479.29,
+   475.96,
+   480.78,
+   485.99
+  ]
+ },
+ "hausses": 28,
+ "stables": 8,
+ "baisses": 12,
+ "capitaux": "1,36 Md FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": 2.129
+  },
+  {
+   "sym": "CBIBF",
+   "nom": "Coris Bank BF",
+   "pts": 0.813
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "pts": 0.708
+  },
+  {
+   "sym": "UNLC",
+   "nom": "Unilever CI",
+   "pts": -0.773
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "PRSC",
+   "nom": "Tractafric Motors",
+   "var": 7.04,
+   "detail": "Clôture 3 650 F · 0,6 MF échangés"
+  },
+  {
+   "sym": "CFAC",
+   "nom": "CFAO Motors CI",
+   "var": 6.78,
+   "detail": "Clôture 1 260 F · 0,5 MF échangés"
+  },
+  {
+   "sym": "FTSC",
+   "nom": "Filtisac CI",
+   "var": 6.67,
+   "detail": "Clôture 1 440 F · 0,5 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "UNLC",
+   "nom": "Unilever CI",
+   "var": -7.42,
+   "detail": "Clôture 41 200 F · 0,4 MF échangés"
+  },
+  {
+   "sym": "CABC",
+   "nom": "Sicable CI",
+   "var": -7.34,
+   "detail": "Clôture 2 400 F · 5,1 MF échangés"
+  },
+  {
+   "sym": "LNBB",
+   "nom": "LNB Bénin",
+   "var": -6.13,
+   "detail": "Clôture 3 520 F · 6,3 MF échangés"
+  }
+ ],
+ "lecture": "Les 3 plus fortes hausses : 1,5 M F échangés au total. La leçon : un cours qui monte ne dit pas ce que vaut la société.",
+ "solution": "Sur Campus Bourse, le baromètre montre les titres près de leur plus haut.",
+ "accroche_video": "28 actions montent. Le piège d'une journée verte"
+}
