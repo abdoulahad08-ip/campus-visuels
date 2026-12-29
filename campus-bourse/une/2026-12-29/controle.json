@@ -1,0 +1,18 @@
+{
+ "seance": "2026-12-28",
+ "reference": "bilan/2026-12-28/donnees.json (cours officiels BRVM, 48 titres, 18 hausses / 20 baisses / 10 stables)",
+ "recoupement": "classeur ligne 28/12 = clôtures officielles (46/46, écart 0 %) ; ligne 24/12 = veille officielle (46/46) ; close_veille du bilan = dernier cours de thermometre/2026-12-24/series.json (46/46) ; ligne 29/12 = copie (cours du jour non figé), ignorée ; SEMC et SICC hors classeur",
+ "series": "thermometre/2026-12-24/series.json décalée d'une séance + clôture officielle 28/12 ; var recalculées = var officielles (46/46)",
+ "selection": "AGL +6.88; NEI-CEDA +6.25; Coris Bank +5.96; Ecobank CI +5.80; SGBCI +4.96; TotalEnergies CI -4.92; BOA Niger +4.44; SMB CI +3.82; SICABLE CI +3.81; LNB +3.02",
+ "accroche_reel": "AGL +6,88 % séance / −5,9 % 1 mois (2 725 → 2 565)",
+ "accroche_textes": "Tu as acheté AGL à 2 725 F il y a un mois ? +27,6 % depuis le plus bas (2 010 F, 18/12), encore −5,9 %",
+ "anti_repetition": "A SURVEILLER (0,27) : angle neuf (point de vue de l'acheteur d'il y a un mois, perte évitable) ; AGL imposé par le calcul du Reel (constat de séance)",
+ "constat": "9 hausses / 1 baisse ; 7/10 en hausse sur 1 mois ; NEI-CEDA, Ecobank CI, BOA Niger au plus haut du mois",
+ "thermo": {
+  "score": 46.24,
+  "zone": "TIÈDE",
+  "n_above": 19,
+  "n": 46
+ },
+ "controles": "images Reel (8) et thermometre.png vérifiées ; ffprobe 29,6 s 1080x1920 + audio ; source + mention finale présentes ; FB tutoiement ; TikTok sans signature ni site ; aucune prévision ; CTA = ouvrir la fiche (pas /dividendes)"
+}
