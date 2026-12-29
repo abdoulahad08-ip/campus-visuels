@@ -1,0 +1,5 @@
+Mardi 29/12/2026 — angle commercial : présentation de Comparer (semaine 3, fonctionnalité de la semaine : Décider ; le mardi reste Comparer).
+Fonctionnalité : Comparer (deux sociétés face à face, ratio par ratio).
+Angle : « changer de chaise » — le tableau Excel bricolé (une soirée, une case mal recopiée) vs un écran ; taux de croissance interne = ROE × part gardée, calcul refait (26,4 % × 43,2 % ≈ 11,4 %), « un repère, pas une prévision ».
+Capture : captures/premium-2026-12-24/09_comparer_ratios.png réagencée (20h/2026-12-29/comparer-croissance.png) : lignes Secteur, ROE, taux de distribution, taux de croissance interne ; noms, PER/PEG, Variation YTD, scores et indices exclus.
+[psy: temps] [leviers: S,E,C,Co,A,P,F]
