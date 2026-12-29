@@ -1,0 +1,60 @@
+{
+ "symbole": "TTLC",
+ "secteur": "Distribution",
+ "nom": "TotalEnergies Marketing Côte d'Ivoire",
+ "description": "Distribution et commercialisation de produits pétroliers en Côte d'Ivoire, avec un réseau de stations-service. Filiale du groupe TotalEnergies.",
+ "date_cours": "29/12/2026",
+ "cours": 2805,
+ "nb_actions": 62961600,
+ "annees": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ca": [
+  494.43,
+  573.13,
+  578.92,
+  621.04,
+  588.7
+ ],
+ "rn": [
+  11.14,
+  12.27,
+  8.7,
+  9.37,
+  9.08
+ ],
+ "bnpa": [
+  176.98,
+  195.02,
+  138.32,
+  148.88,
+  144.33
+ ],
+ "dividende": [
+  159.29,
+  175.53,
+  200.0,
+  195.67,
+  140.0
+ ],
+ "roe": [
+  23.15,
+  24.9,
+  19.04,
+  22.79,
+  25.08
+ ],
+ "capitaux_propres": [
+  48.13,
+  49.27,
+  45.69,
+  41.11,
+  36.2
+ ],
+ "lecture": "Dividende par action : 195,67 F pour 2024, puis 140 F pour 2025 (−28,5 %). En 2023 et 2024, il dépassait le bénéfice par action. Calcule le rendement avec le dernier dividende, puis compare-le au BNPA.",
+ "per_sur_bnpa": true
+}
