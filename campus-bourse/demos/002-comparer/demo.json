@@ -1,0 +1,67 @@
+{
+ "accroche": [
+  "Deux banques.",
+  "Le même PER.",
+  "Tu choisis à pile ou face ?"
+ ],
+ "etapes": [
+  {
+   "image": "comparer_ratios_serre.png",
+   "crop": [
+    0,
+    0,
+    1290,
+    582
+   ],
+   "focus": [
+    6,
+    352,
+    1284,
+    462
+   ],
+   "titre": "Sur ce chiffre, des jumelles",
+   "texte": "PER 12,4 contre 12,6. Même pays, même secteur. Rien ne les sépare… en apparence."
+  },
+  {
+   "image": "comparer_ratios_serre.png",
+   "crop": [
+    0,
+    0,
+    1290,
+    582
+   ],
+   "focus": [
+    6,
+    120,
+    1284,
+    230
+   ],
+   "rouge": true,
+   "titre": "Une ligne plus haut, l'écart",
+   "texte": "ROE 26,4 % contre 21,3 %. Pour 100 F de fonds propres, 5 F de bénéfice en plus."
+  },
+  {
+   "image": "../../../captures/premium-2026-12-24/11_comparer_radar.png",
+   "crop": [
+    560,
+    130,
+    1180,
+    495
+   ],
+   "focus": [
+    690,
+    140,
+    1050,
+    485
+   ],
+   "titre": "Six axes, un seul coup d'œil",
+   "texte": "Comparer superpose les deux profils. Là où les formes s'écartent, tu sais quoi lire."
+  }
+ ],
+ "retenir": "Un ratio seul ne fait pas une comparaison. Mets les profils côte à côte.",
+ "cta_fin": [
+  "Ne choisis plus sur un seul chiffre.",
+  "Compare avant d'acheter."
+ ],
+ "source": "Source : écrans Campus Bourse, données au 23/12/2026 ; états financiers publiés."
+}
