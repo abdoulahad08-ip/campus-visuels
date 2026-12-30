@@ -1,0 +1,18 @@
+{
+ "seance": "2026-12-29",
+ "reference": "bilan/2026-12-29/donnees.json (cours officiels BRVM, 48 titres, 28 hausses / 12 baisses / 8 stables)",
+ "recoupement": "classeur ligne 29/12 = clôtures officielles (46/46, écart 0 %) ; ligne 28/12 = veille officielle (46/46) ; close_veille du bilan = dernier cours de thermometre/2026-12-28/series.json (46/46) ; ligne 30/12 = copie (cours du jour non figé), ignorée ; SEMC et SICC hors classeur (0 %)",
+ "series": "thermometre/2026-12-28/series.json décalée d'une séance + clôture officielle 29/12 ; var recalculées = var officielles (46/46)",
+ "selection": "Unilever CI -7.42; SICABLE CI -7.34; Tractafric +7.04; CFAO CI +6.78; Filtisac +6.67; AGL +6.24; LNB -6.13; NEI-CEDA +5.88; BICI CI +4.07; Coris Bank +3.76",
+ "accroche_reel": "Unilever CI −7,42 % séance / +6,0 % 1 mois (38 850 → 41 200)",
+ "accroche_textes": "Unilever CI −7,42 % mardi ; acheté à 45 000 F (plus haut du mois) −8,4 % ; acheté à 38 850 F il y a un mois +6,0 %",
+ "anti_repetition": "A SURVEILLER (0,23) : forme contraste (deux acheteurs), différente de la question d'hier ; Unilever imposé par le calcul du Reel (constat de séance)",
+ "constat": "7 hausses / 3 baisses ; 5/10 en hausse sur 1 mois ; AGL et NEI-CEDA au plus haut du mois",
+ "thermo": {
+  "score": 53.76850061767992,
+  "zone": "TIÈDE",
+  "n_above": 19,
+  "n": 46
+ },
+ "controles": "images Reel (accroche, hausses, zoom, thermomètre) et thermometre.png vérifiées ; ffprobe 29,6 s 1080x1920 + audio ; source + mention finale présentes ; FB tutoiement ; TikTok sans signature ni site ; aucune prévision ; CTA = ouvrir la fiche (pas /dividendes)"
+}
