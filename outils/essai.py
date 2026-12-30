@@ -14,7 +14,8 @@ def duree(n=None):
     n = jours() if n is None else n
     return "1 jour" if n == 1 else f"{n} jours"
 def cta():
-    n = jours(); return "Créer mon accès gratuit" if n == 0 else f"Essai gratuit {duree(n)}"
+    """Bouton de fin des visuels (court). Décision du 30/12/2026 : « Crée ton compte gratuit »."""
+    return "Crée ton compte gratuit"
 def phrase():
     n = jours(); return "accès gratuit" if n == 0 else ("essai gratuit d'1 jour" if n == 1 else f"essai gratuit de {n} jours")
 if __name__ == "__main__":

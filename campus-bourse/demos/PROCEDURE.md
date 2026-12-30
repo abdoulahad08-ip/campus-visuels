@@ -1,3 +1,5 @@
+> **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**
+
 # « LA DÉMO » — vidéo pro sur les vrais écrans du site (décision de l'utilisateur du 26/12/2026)
 
 GRILLE : lundi, mercredi, vendredi à 20h00 (heure de Dakar), À LA PLACE du Reel de 20h ces jours-là.

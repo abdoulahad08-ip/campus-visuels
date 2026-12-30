@@ -61,3 +61,15 @@ Format « Avant / Avec Campus Bourse » : à gauche la chaise actuelle (sans jam
   (ex. https://campusbourse.com/inscription?utm_source=facebook&utm_medium=organic&utm_campaign=uemoa_posts). TikTok : le lien de la bio porte utm_source=tiktok.
   utm_campaign NORMALISÉ PAR SEMAINE ET PAR SUJET : <sujet>_<mois>_uemoa (ex. boc_dec_uemoa, dividende_jan_uemoa, demo_jan_uemoa) pour comparer formats et pays.
 - Dossier lié à un pays (Sonatel, Palm CI…) : le pays d'origine reste dans l'exemple chiffré, la conclusion porte sur l'épargnant de toute la zone.
+
+## CTA UNIQUE « CRÉE TON COMPTE GRATUIT » (décision de l'utilisateur du 30/12/2026) — PARTOUT, PRIORITAIRE SUR TOUT AUTRE MODÈLE DE CTA
+Forme : « 👉 Crée ton compte gratuit et <geste concret lié AU SUJET du post> <bénéfice / valeur> <curiosité ou perte évitée>. » + lien UTM.
+- Le geste = ce que le lecteur fera vraiment en arrivant, en lien direct avec le post (compare les comptes de chaque filiale, suis les sociétés que tu détiens,
+  vois la part du bénéfice reversée, lis les 5 derniers exercices, repère l'alerte de concentration…). Uniquement des fonctionnalités réelles.
+- La valeur / curiosité : « avant d'investir », « ton argent mérite mieux que le hasard », « découvre ce que le cours ne dit pas », « vérifie avant ton prochain ordre ».
+  Varier la fin à chaque post (anti-répétition) ; jamais deux fois la même phrase de CTA dans la journée sur un même réseau.
+- Honnêteté : quand le geste promis est Premium (Comparer, liste de suivi, Décider, projections, portefeuille), ajouter « (<N> jours d'accès complet offerts) » avec N = ESSAI_JOURS.txt
+  (à 0 : promettre seulement ce que le compte gratuit montre). Jamais « gratuit pour toujours » sur une fonction Premium.
+- LinkedIn : vouvoiement (« 👉 Créez votre compte gratuit et … »). TikTok : « Crée ton compte gratuit, lien en bio » + une fin courte.
+- Exemple validé : « 👉 Crée ton compte gratuit (7 jours d'accès complet offerts), compare les comptes de chaque filiale et suis les sociétés avant d'investir. Ton argent mérite mieux que le hasard. »
+Remplace « Essai gratuit 7 jours » et les CTA en 2 lignes antérieurs dans les TEXTES. Sur les visuels, le bouton de fin reste court (outils/essai.py).

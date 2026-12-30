@@ -1,3 +1,5 @@
+> **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**
+
 # « LA QUESTION DIVIDENDE » — affiche 4:5 (outil : outils/affiche_dividende.py), validée le 28/12/2026 : CHAQUE DIMANCHE 19h00, Facebook (post image) + LinkedIn (le post LinkedIn du dimanche)
 Inspiration : format « quel dividende pour X ? » (question + 4 chiffres + à retenir + sondage en commentaire). On reprend le PRINCIPE, jamais la mise en page d'un autre.
 - Accroche = une perte réelle et sourcée (TON.md, aversion à la perte). Chiffres = états financiers publiés (classeur v8 / campus-bourse/fiches/<SYMBOLE>/fiche.json), recalculés.
