@@ -1,0 +1,101 @@
+{
+ "date_txt": "Mercredi 30 décembre 2026",
+ "titre": "L'indice monte, 31 actions non",
+ "theme": "clair",
+ "indice": {
+  "niveau": 491.79,
+  "var_pct": 1.19,
+  "var_pts": 5.8,
+  "serie": [
+   480.43,
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55,
+   479.35,
+   479.29,
+   475.96,
+   480.78,
+   485.99,
+   491.79
+  ]
+ },
+ "hausses": 17,
+ "stables": 12,
+ "baisses": 19,
+ "capitaux": "2,96 Md FCFA",
+ "contributions": [
+  {
+   "sym": "SNTS",
+   "nom": "Sonatel",
+   "pts": 2.679
+  },
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": 1.154
+  },
+  {
+   "sym": "ECOC",
+   "nom": "Ecobank CI",
+   "pts": 0.701
+  },
+  {
+   "sym": "SLBC",
+   "nom": "Solibra CI",
+   "pts": -0.211
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "PRSC",
+   "nom": "Tractafric Motors",
+   "var": 6.85,
+   "detail": "Clôture 3 900 F · 2,6 MF échangés"
+  },
+  {
+   "sym": "LNBB",
+   "nom": "LNB Bénin",
+   "var": 5.97,
+   "detail": "Clôture 3 730 F · 0,6 MF échangés"
+  },
+  {
+   "sym": "BOAC",
+   "nom": "BOA CI",
+   "var": 3.96,
+   "detail": "Clôture 11 540 F · 83,7 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "SIVC",
+   "nom": "Erium CI",
+   "var": -7.33,
+   "detail": "Clôture 1 390 F · 4,4 MF échangés"
+  },
+  {
+   "sym": "CABC",
+   "nom": "Sicable CI",
+   "var": -4.17,
+   "detail": "Clôture 2 300 F · 5,9 MF échangés"
+  },
+  {
+   "sym": "SCRC",
+   "nom": "Sucrivoire",
+   "var": -2.58,
+   "detail": "Clôture 1 135 F · 8,4 MF échangés"
+  }
+ ],
+ "lecture": "Sonatel apporte à elle seule 2,7 des 5,8 points gagnés. La leçon : l'indice suit les plus grosses sociétés, pas ton portefeuille.",
+ "solution": "Sur Campus Bourse, ta liste de suivi montre tes titres, pas seulement l'indice.",
+ "accroche_video": "BRVM +1,19 %… mais 31 actions sur 48 n'ont pas monté"
+}
