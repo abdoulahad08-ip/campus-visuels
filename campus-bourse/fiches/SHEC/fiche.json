@@ -1,0 +1,60 @@
+{
+ "symbole": "SHEC",
+ "secteur": "Distribution",
+ "nom": "Vivo Energy Côte d'Ivoire",
+ "description": "Distribution de carburants et lubrifiants de marque Shell en Côte d'Ivoire. Filiale de Vivo Energy CI Holdings (66,67 %), flottant de 28,33 %, cotée depuis 1998.",
+ "date_cours": "30/12/2026",
+ "cours": 1980,
+ "nb_actions": 63000000,
+ "annees": [
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ca": [
+  366.64,
+  488.9,
+  550.7,
+  600.71,
+  604.98
+ ],
+ "rn": [
+  2.36,
+  3.55,
+  4.01,
+  5.35,
+  6.03
+ ],
+ "bnpa": [
+  37.46,
+  56.35,
+  63.65,
+  84.92,
+  95.71
+ ],
+ "dividende": [
+  28.57,
+  53.0,
+  57.0,
+  75.29,
+  85.07
+ ],
+ "roe": [
+  11.03,
+  15.5,
+  15.62,
+  20.17,
+  22.2
+ ],
+ "capitaux_propres": [
+  21.39,
+  22.9,
+  25.68,
+  26.52,
+  27.16
+ ],
+ "lecture": "De 2021 à 2025, le bénéfice par action passe de 37,46 F à 95,71 F, en hausse chaque année. Le cours suit son propre rythme : lis le BNPA sur plusieurs années avant de juger une action à son cours.",
+ "per_sur_bnpa": true
+}
