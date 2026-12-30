@@ -27,3 +27,6 @@ Mercredi : LinkedIn 12h30 = la démo en vidéo (version claire) À LA PLACE du P
 
 ## LA QUESTION DIVIDENDE (28/12/2026)
 Dimanche 19h00 : affiche « La question dividende » sur Facebook + LinkedIn (c'est LE post LinkedIn du dimanche). Pas de TikTok.
+
+## FACEBOOK ≤ 4 POSTS PAR JOUR (30/12/2026)
+Semaine : 13h00 Secret, 16h00 fiche, 17h30 bilan, 20h00 démo/Reel. Plus de 9h00, 12h00 (sauf week-end) ni 18h30 sur Facebook. Le garde-fou supprime un post Facebook programmé par une tâche à 09:00, à 12:00 (lundi-vendredi) ou à 18:30.

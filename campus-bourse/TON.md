@@ -73,3 +73,12 @@ Forme : « 👉 Crée ton compte gratuit et <geste concret lié AU SUJET du post
 - LinkedIn : vouvoiement (« 👉 Créez votre compte gratuit et … »). TikTok : « Crée ton compte gratuit, lien en bio » + une fin courte.
 - Exemple validé : « 👉 Crée ton compte gratuit (7 jours d'accès complet offerts), compare les comptes de chaque filiale et suis les sociétés avant d'investir. Ton argent mérite mieux que le hasard. »
 Remplace « Essai gratuit 7 jours » et les CTA en 2 lignes antérieurs dans les TEXTES. Sur les visuels, le bouton de fin reste court (outils/essai.py).
+
+## FACEBOOK : 4 POSTS PAR JOUR AU PLUS, RARES, FUSIONNÉS ET CHOCS (décision de l'utilisateur du 30/12/2026)
+Grille Facebook en semaine (4) : 13h00 Secret du jour · 16h00 fiche société · 17h30 bilan de séance (Reel) · 20h00 démo / Reel du soir.
+Arrêtés sur Facebook : la une de 9h (reste sur TikTok), le format signature de 12h en semaine (week-end seulement), la carte de la cote de 18h30.
+Week-end : 12h format signature · 19h question dividende (dimanche) · 20h Reel · (samedi : post du samedi) — toujours ≤ 4.
+Chaque post Facebook FUSIONNE dans cet ordre : 1. le fait choc (vrai, chiffré, sourcé : une perte évitable, un écart, une surprise) ·
+2. l'information (ce qui s'est passé, où dans l'UEMOA) · 3. le secret / la leçon (le mécanisme que peu de gens voient) · 4. la valeur pour le lecteur
+(ce qu'il évite ou gagne en compétence, temps, sérénité) · 5. la solution : CTA « 👉 Crée ton compte gratuit et … » + lien UTM.
+Test avant publication : si l'accroche ne surprendrait pas un investisseur de la BRVM qui lit la cote tous les jours, change-la. Pas de post « de remplissage ».
