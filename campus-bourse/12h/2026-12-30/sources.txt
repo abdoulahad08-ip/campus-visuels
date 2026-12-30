@@ -1,0 +1,7 @@
+Autopsie d'une erreur 30/12/2026 — personnage fictif « Moussa » (rachats à la baisse), cours réels d'une société NON nommée : Oragroup (ORGT).
+Cours de clôture de fin de mois : campus-bourse/historique/mensuel.csv (Bulletins officiels de la cote BRVM, brvm.org) :
+31/12/2021 4 190 ; 30/11/2022 2 940 ; 31/05/2023 2 340 ; 31/05/2024 1 800 ; 28/02/2025 1 550.
+Aucun fractionnement ORGT (FRACTIONNEMENTS.csv). Seul saut > 35 % (sauts.csv) : 29/08/2025 -> 30/09/2025, après la période utilisée.
+Cours hors dividendes. Calculs : calculs.py (400 actions, 1 127 000 F engagés, prix moyen 2 817,5 F, valeur 620 000 F, −507 000 F (−45,0 %) ;
+un seul achat : −264 000 F (−63,0 %) ; rapport 1,92 ; hausse nécessaire pour revenir au prix moyen +81,8 %).
+Ligne source visible : diapo 7 et légende Facebook.

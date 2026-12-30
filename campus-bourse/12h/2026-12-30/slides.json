@@ -1,0 +1,61 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "L'Autopsie d'une erreur",
+   "title": "Il a racheté *à chaque baisse*.",
+   "body": "Cas d'école — personnage fictif.\nCours réels d'une société cotée, non nommée."
+  },
+  {
+   "type": "probleme",
+   "tag": "Fin décembre 2021",
+   "title": "Moussa achète *100 actions*",
+   "big": "419 000 F",
+   "body": "4 190 F l'action.\nIl n'a regardé qu'une chose : le cours.\nSa règle : « Si ça baisse, je rachète. »"
+  },
+  {
+   "type": "probleme",
+   "theme": "corail",
+   "tag": "Nov. 2022 · mai 2023 · mai 2024",
+   "title": "Il rachète *3 fois*",
+   "big": "2 940 · 2 340 · 1 800 F",
+   "body": "100 actions à chaque fois.\nSon prix moyen descend : 2 818 F.\nIl pense rattraper le marché."
+  },
+  {
+   "type": "probleme",
+   "tag": "Fin février 2025",
+   "title": "Le cours tombe *à 1 550 F*",
+   "big": "−507 000 F",
+   "body": "400 actions = 620 000 F.\nIl a engagé 1 127 000 F.\n−45 % sur tout l'argent mis."
+  },
+  {
+   "type": "resultat",
+   "tag": "Le calcul qui fâche",
+   "title": "Sans les rachats : *2 fois moins*",
+   "big": "−264 000 F",
+   "body": "Un seul achat de 100 actions : −264 000 F.\nAvec les 3 rachats : −507 000 F.\nPrix moyen plus bas, perte 1,9 fois plus lourde."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Le vrai problème",
+   "title": "Ce n'était pas *le prix moyen*",
+   "body": "Il rachetait un cours, pas une entreprise.\nIl n'a jamais vérifié si les comptes tenaient.\nChaque rachat grossissait une seule ligne.\nCours hors dividendes. Le passé ne garantit rien."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "La même scène, avec méthode",
+   "title": "*3 questions* avant de racheter",
+   "body": "1. Les ventes et le bénéfice tiennent-ils ?\n2. Pourquoi le cours baisse-t-il ?\n3. Cette ligne dépasse-t-elle ton plafond ?\nPas de réponse claire : pas de rachat.\n\nSource : BRVM, cours de fin de mois,\ndéc. 2021 à fév. 2025. Exemple pédagogique fictif."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Tu rachètes quand ça baisse ? *OUI ou NON*",
+   "body": "Passe par Décider avant ton prochain rachat. Essai gratuit 7 jours.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
