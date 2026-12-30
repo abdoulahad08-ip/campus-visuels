@@ -59,3 +59,5 @@ Format « Avant / Avec Campus Bourse » : à gauche la chaise actuelle (sans jam
 - Format court : accroche 1-2 lignes · corps 3 puces ou paragraphes brefs · 1 ligne de prudence · CTA discret vers l'essai gratuit (durée = ESSAI_JOURS.txt, sans carte bancaire).
 - LIEN TRACKÉ OBLIGATOIRE dans tout lien vers le site : ?utm_source=<facebook|linkedin|tiktok|whatsapp|x>&utm_medium=organic&utm_campaign=uemoa_posts
   (ex. https://campusbourse.com/inscription?utm_source=facebook&utm_medium=organic&utm_campaign=uemoa_posts). TikTok : le lien de la bio porte utm_source=tiktok.
+  utm_campaign NORMALISÉ PAR SEMAINE ET PAR SUJET : <sujet>_<mois>_uemoa (ex. boc_dec_uemoa, dividende_jan_uemoa, demo_jan_uemoa) pour comparer formats et pays.
+- Dossier lié à un pays (Sonatel, Palm CI…) : le pays d'origine reste dans l'exemple chiffré, la conclusion porte sur l'épargnant de toute la zone.
