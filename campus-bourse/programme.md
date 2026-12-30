@@ -186,7 +186,7 @@ Rotation (ne jamais répéter la même fonctionnalité 2 soirs de suite ; varier
 - lundi : UN PROBLÈME → LA SOLUTION Campus Bourse (ex. « Tu passes des heures sur les rapports annuels ? Les fiches société les résument. »)
 - mardi : UNE FONCTIONNALITÉ EN DÉMO (capture réelle de campus-bourse/captures/rendus ou modele/, jamais d'interface inventée)
 - mercredi : AVANT / APRÈS (sans Campus Bourse : rumeurs, calculs à la main ; avec : les comptes sur plusieurs années, comparateur…)
-- jeudi : « CE QUE TU OBTIENS » (gratuit vs Premium : uniquement ce qui existe vraiment, prix officiel 4 900 FCFA/mois ou 49 000 FCFA/an)
+- jeudi : « CE QUE TU OBTIENS » (gratuit vs Premium : uniquement ce qui existe vraiment, prix officiel 2 900 FCFA/mois ou 29 000 FCFA/an)
 - vendredi : FIDÉLISATION (pour les abonnés : une fonctionnalité qu'ils n'utilisent peut-être pas encore, comment en tirer plus, rappel de rester informé chaque jour avec La une et le bilan)
 - samedi : LA MÉTHODE (Comprendre · Analyser · Décider : comment Campus Bourse accompagne chaque étape)
 - dimanche : RÉCAP DE LA SEMAINE (ce que Campus Bourse a publié cette semaine + invitation à l'essai gratuit 7 jours)
@@ -315,7 +315,7 @@ Noms à ne PAS utiliser (n'existent pas dans le produit) : « Score de Convictio
 - Calendrier des dividendes ; ratios PER, ROE, PEG ; Académie BRVM (BRVM Composite, BRVM 30, carnet d'ordres, ratios).
 - Couverture par secteur : Banque 17, Industrie 7, Distribution 6, Consommation 5, Agro-industrie 4, Télécoms 3, Transport 2, Services publics 2 (= 46).
 - Contenus pédagogiques : Comprendre la bourse, Fondamentaux (action, obligations, FCP, cours, dividende).
-- Offres : Découverte gratuite ; essai Premium 7 jours sans carte bancaire (activation après confirmation de l'e-mail, un essai par personne) ; Premium 4 900 FCFA / mois ou 49 000 FCFA / an (paiement unique, sans renouvellement automatique).
+- Offres : Découverte gratuite ; essai Premium 7 jours sans carte bancaire (activation après confirmation de l'e-mail, un essai par personne) ; Premium 2 900 FCFA / mois ou 29 000 FCFA / an (paiement unique, sans renouvellement automatique).
 
 ## Interdits (bloquants)
 - Ne JAMAIS publier les décisions de la plateforme (ACHETER, CONSERVER, RÉDUIRE…), un score ou un « prix maximum » pour une société nommée : ce serait un conseil en investissement.

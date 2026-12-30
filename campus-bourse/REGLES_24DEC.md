@@ -44,3 +44,7 @@ Un post déjà programmé avec l'ancienne durée est signalé à l'utilisateur (
 ## 7. RENDEMENT ANNUEL DE LA MÉTHODE : ABANDONNÉ (décision de l'utilisateur, 25/12/2026)
 Aucun chiffre du type « la méthode rapporte X % par an », ni en publication, ni en projet de fonctionnalité. Idée close : ne pas la reproposer.
 Restent autorisés : rendement en dividendes d'une société (faits publiés, sourcés, datés) ; coût des frais sur exemple fictif ; machine à remonter le temps (cours passés réels, « pas un résultat de la méthode »).
+
+## 8. NOUVEAUX PRIX (décision de l'utilisateur du 30/12/2026) — REMPLACENT 4 900 / 49 000 PARTOUT
+2 900 FCFA par mois (Pass 30 jours) · 29 000 FCFA par an (Pass 365 jours), « soit 2 mois offerts par rapport au mensuel » (12 × 2 900 = 34 800 ; économie 5 800 = 2 mois).
+Paiement unique, sans reconduction automatique. Aucune autre remise. Tout texte, visuel ou prompt qui cite 4 900 ou 49 000 est périmé.
