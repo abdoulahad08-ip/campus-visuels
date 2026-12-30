@@ -1,0 +1,6 @@
+Post du jour 2026-12-30 (mercredi) — fiche TotalEnergies Marketing Côte d'Ivoire (TTLC), version X manuelle + texte canal WhatsApp. Aucun post Buffer.
+fiches/TTLC/fiche.json : capitaux propres 2025 = 36,20 Md F ; nb actions 62 961 600 ; ROE 2025 25,08 % ; cours 2 805 F (séance du 29/12/2026).
+Calculs Python : fonds propres par action = 36,20e9 / 62 961 600 = 574,95 F ; cours / FP par action = 2 805 / 574,95 = 4,88x (= capitalisation 176,61 Md / 36,20 Md).
+Angles écartés : marge nette (SAPH 25/12, même mécanique), dividende/rendement (Reel Facebook du jour), ROE + capitaux propres en baisse (TTLS 29/12), PER normalisé (NEIC 23/12).
+anti_repetition : angle « fonds propres en baisse » REPETITION 0,38 -> angle valeur comptable / multiple A SURVEILLER 0,22.
+X : 280 caractères pondérés (lien = 23). WhatsApp : 697 caractères. Lien /titres/total-ci : HTTP 200.
