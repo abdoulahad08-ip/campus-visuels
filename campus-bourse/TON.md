@@ -48,3 +48,14 @@ Les 4 forces du changement, à travailler toutes :
 4. CASSER L'HABITUDE : un premier geste en 2 minutes (« crée ton compte, ouvre la fiche de l'action que tu détiens »), jamais « apprends la bourse ».
 Format « Avant / Avec Campus Bourse » : à gauche la chaise actuelle (sans jamais nommer ni dénigrer un concurrent, un site, une SGI ou une personne),
 à droite le même geste avec l'outil (écran réel). Jamais de promesse de gain. Au moins 1 post « changer de chaise » par semaine et par réseau.
+
+## CIBLAGE RÉGIONAL BRVM / UEMOA + LIENS UTM (décision de l'utilisateur du 30/12/2026)
+- Public = tout l'espace BRVM : les 8 pays de l'UEMOA (Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo), jamais le seul Sénégal.
+  Interdit : « chez nous au Sénégal », « investisseurs sénégalais » comme public unique. Repères locaux variés selon le sujet (Abidjan, Cotonou, Dakar, Lomé,
+  Ouagadougou, Niamey, Bamako), naturels, sans bourrage géographique (1 ou 2 repères par post au plus, liés au sujet : le siège ou le pays de la société citée).
+- Ton sobre, défensif, pédagogique, orienté protection du capital ; horizon long (5 ans). Signal technique ≠ décision fondamentale : jamais l'un présenté comme l'autre ;
+  une actu macro ou un signal technique n'est jamais un conseil d'achat. Statuts de fiabilité du site (FIABLE / IMPUTÉ / PROVISOIRE) respectés quand un chiffre en dépend.
+- Frais : citer seulement des chiffres vérifiés (courtage 0,75 à 1 %, droits de garde 0,2 à 0,5 % par an selon la SGI, annuaire du site) ; « 0,30 %/an » non vérifié = ne pas l'écrire.
+- Format court : accroche 1-2 lignes · corps 3 puces ou paragraphes brefs · 1 ligne de prudence · CTA discret vers l'essai gratuit (durée = ESSAI_JOURS.txt, sans carte bancaire).
+- LIEN TRACKÉ OBLIGATOIRE dans tout lien vers le site : ?utm_source=<facebook|linkedin|tiktok|whatsapp|x>&utm_medium=organic&utm_campaign=uemoa_posts
+  (ex. https://campusbourse.com/inscription?utm_source=facebook&utm_medium=organic&utm_campaign=uemoa_posts). TikTok : le lien de la bio porte utm_source=tiktok.
