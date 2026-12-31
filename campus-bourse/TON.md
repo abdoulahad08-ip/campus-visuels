@@ -82,3 +82,5 @@ Chaque post Facebook FUSIONNE dans cet ordre : 1. le fait choc (vrai, chiffré, 
 2. l'information (ce qui s'est passé, où dans l'UEMOA) · 3. le secret / la leçon (le mécanisme que peu de gens voient) · 4. la valeur pour le lecteur
 (ce qu'il évite ou gagne en compétence, temps, sérénité) · 5. la solution : CTA « 👉 Crée ton compte gratuit et … » + lien UTM.
 Test avant publication : si l'accroche ne surprendrait pas un investisseur de la BRVM qui lit la cote tous les jours, change-la. Pas de post « de remplissage ».
+
+## 31/12/2026 : NE PLUS POSTER SUR NOTRE MÉTHODE (REGLES_24DEC §9). Modèle apprécié : la fiche Vivo Energy CI du 31/12 (évolution chiffrée surprenante sur 5 ans + leçon de lecture).

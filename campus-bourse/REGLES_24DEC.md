@@ -48,3 +48,11 @@ Restent autorisés : rendement en dividendes d'une société (faits publiés, so
 ## 8. NOUVEAUX PRIX (décision de l'utilisateur du 30/12/2026) — REMPLACENT 4 900 / 49 000 PARTOUT
 2 900 FCFA par mois (Pass 30 jours) · 29 000 FCFA par an (Pass 365 jours), « soit 2 mois offerts par rapport au mensuel » (12 × 2 900 = 34 800 ; économie 5 800 = 2 mois).
 Paiement unique, sans reconduction automatique. Aucune autre remise. Tout texte, visuel ou prompt qui cite 4 900 ou 49 000 est périmé.
+
+## 9. PLUS AUCUN POST SUR NOTRE MÉTHODE (décision de l'utilisateur, 31/12/2026) — REMPLACE le format « La méthode en action » (§2)
+On ne publie plus de contenu dont le sujet est la méthode Campus Bourse : ni ses critères, ni comment elle note ou décide, ni la « vérification avant décision »,
+ni le moteur, ni le test historique, ni les décisions/scores de sociétés nommées comme sujet d'un post. Le format « La méthode en action » est ARRÊTÉ.
+Restent permis : les faits de marché et des sociétés (sources citées), l'éducation (Secrets, leçons, dividendes), les démos des FONCTIONNALITÉS
+(ce que l'outil permet de faire), avec les zones de décision masquées comme avant. Le lien campusbourse.com/methode n'est plus cité dans les posts.
+Le mot « méthode » ne sert plus de titre de diapo (le Secret dit « Vérifie-le toi-même »).
+Ce qui a plu (31/12/2026) : la fiche Vivo Energy CI (dividende ×3 en 4 ans, BNPA ×2,6, part versée 76 % → 89 %) : modèle à reproduire = une société, une évolution chiffrée surprenante sur 5 ans, une leçon de lecture.

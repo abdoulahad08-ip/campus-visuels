@@ -114,10 +114,10 @@ def s_secret(c, t, T, h=H):
     pied(d, h, c); return im
 
 def s_methode(c, t, T, h=H):
-    """Diapo « LA MÉTHODE CAMPUS BOURSE » : comment on vérifie ce mécanisme (faits, fonctionnalités réelles, aucun verdict)."""
+    """Diapo « VÉRIFIE-LE TOI-MÊME » (ex-« La méthode Campus Bourse », renommée le 31/12/2026) : comment on vérifie ce mécanisme (faits, fonctionnalités réelles, aucun verdict)."""
     im = toile(h); d = ImageDraw.Draw(im, "RGBA"); y0 = int(h * (.3 if h == H else .2))
     a = ease(t / .4)
-    d.text((W // 2, y0), "LA MÉTHODE CAMPUS BOURSE", font=F(B, 36), fill=OR + (A(a),), anchor="mm")
+    d.text((W // 2, y0), "VÉRIFIE-LE TOI-MÊME", font=F(B, 36), fill=OR + (A(a),), anchor="mm")
     d.line((W / 2 - 140, y0 + 40, W / 2 + 140, y0 + 40), fill=OR + (A(a),), width=4)
     y = y0 + 120
     for k, l in enumerate(c["methode"]):
