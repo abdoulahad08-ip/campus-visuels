@@ -1,0 +1,18 @@
+{
+ "symbole": "SCRC",
+ "secteur": "Agro-industrie",
+ "nom": "Sucrivoire",
+ "description": "Production et vente de sucre de canne en Côte d'Ivoire (Borotou-Koro et Zuénoula). Filiale du groupe SIFCA (51,5 %), Ivoirel 25,5 %, flottant de 23 %, cotée depuis 2016.",
+ "date_cours": "31/12/2026",
+ "cours": 1140,
+ "nb_actions": 19600000,
+ "annees": [2021, 2022, 2023, 2024, 2025],
+ "ca": [62.5, 68.64, 68.13, 87.219, 80.569],
+ "rn": [-6.57, -8.76, -10.32, 2.474, -7.954],
+ "bnpa": [-335.34, -446.72, -526.74, 126.21, -405.81],
+ "dividende": [0.0, 0.0, 0.0, 0.0, 0.0],
+ "roe": [-18.03, -31.64, -59.45, 9.9, -46.13],
+ "capitaux_propres": [36.44, 27.69, 17.36, 24.985, 17.243],
+ "lecture": "De 2021 à 2025 : 4 exercices en perte sur 5, −31,1 Md cumulés et aucun dividende. Une année bénéficiaire ne fait pas un redressement : additionne les résultats sur plusieurs années.",
+ "per_sur_bnpa": true
+}

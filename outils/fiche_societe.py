@@ -67,6 +67,7 @@ def render(c, out):
     per_prec = cap / c["rn"][-2] if c["rn"][-2] > 0 else None
     if c.get("per_sur_bnpa"):   # nb d'actions cotées à la BRVM ≠ nb total d'actions (ex. ETI, triple cotation)
         per, per_prec = (c["cours"] / b if b > 0 else None for b in (c["bnpa"][-1], c["bnpa"][-2]))
+    if per is None: per_prec = None   # dernier exercice en perte : pas de PER flatteur d'une autre année (31/12/2026)
     tiles = [(f"COURS AU {c['date_cours']}", fr(c["cours"], 0), "FCFA", IV),
              (c.get("libelle_cap", "CAPITALISATION"), fr(cap, 1), "Md FCFA", IV),
              (f"PER (RN {c['annees'][-1]})", (fr(per, 1) + "x") if per else "n.s.", f"{fr(per_prec,1)}x sur RN {c['annees'][-2]}" if per_prec else "", ROUGE if per and per > 25 else IV),
@@ -91,8 +92,12 @@ def render(c, out):
     d.text((m + 26, y + 56), fr(vca, 1, True) + " %", font=F(MB, 30), fill=VERT if vca >= 0 else ROUGE)
     d.text((m + 26 + d.textlength(fr(vca, 1, True) + " %  ", font=F(MB, 30)), y + 66), f"{aca} {a0}-{a1}", font=F(M, 17), fill=GRIS)
     x2 = m + 380
-    d.text((x2, y + 56), fr(vrn, 1, True) + " %", font=F(MB, 30), fill=VERT if vrn >= 0 else ROUGE)
-    d.text((x2 + d.textlength(fr(vrn, 1, True) + " %  ", font=F(MB, 30)), y + 66), f"Résultat net {a0}-{a1}", font=F(M, 17), fill=GRIS)
+    if c["rn"][0] > 0 and c["rn"][-1] > 0:
+        trn, lrn, crn = fr(vrn, 1, True) + " %", f"Résultat net {a0}-{a1}", VERT if vrn >= 0 else ROUGE
+    else:   # une perte en début ou en fin : une variation en % n'a pas de sens -> cumul (31/12/2026)
+        cum = sum(c["rn"]); trn, lrn, crn = fr(cum, 1, True) + " Md", f"Résultat net cumulé {a0}-{a1}", VERT if cum >= 0 else ROUGE
+    d.text((x2, y + 56), trn, font=F(MB, 30), fill=crn)
+    d.text((x2 + d.textlength(trn + "  ", font=F(MB, 30)), y + 66), lrn, font=F(M, 17), fill=GRIS)
     # légende
     lx = W - m - 26
     for lab, col in (("Résultat net", OR), (lca, BARRE_CA)):
@@ -126,6 +131,7 @@ def render(c, out):
                     bx = cx - bw_ - 2 + j * (bw_ + 4); top = gy1_ - (gy1_ - gy0_) * max(v, 0) / mxv
                     d.rounded_rectangle((bx, top, bx + bw_, gy1_), 4 if gy1_ - top > 8 else 0, fill=col)
                     if j == 1: d.text((bx + bw_ / 2, top - 4), fr(v, 1 if 0 < v < 10 else 0), font=F(B, 13), fill=OR, anchor="ms")
+                    elif v < 0: d.text((bx + bw_ / 2, top - 4), fr(v, 0), font=F(B, 13), fill=ROUGE, anchor="ms")   # BNPA négatif (31/12/2026)
                 d.text((cx, gy1_ + 10), str(c["annees"][i]), font=F(B, 14), fill=GRIS, anchor="ma")
             for jj, (lab, col) in enumerate((("dividende", OR), ("bénéfice / action", BARRE_CA))):
                 tl = d.textlength(lab, font=F(M, 14)); yy_ = y + 50 + jj * 20

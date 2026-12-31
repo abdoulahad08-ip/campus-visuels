@@ -45,7 +45,7 @@ def s_cles(c, t, T):
     im = fond(label=LABEL); d = ImageDraw.Draw(im, "RGBA")
     d.text((W // 2, 300), c["nom"], font=F(MB, 52), fill=FORET, anchor="mm")
     d.text((W // 2, 360), f"Cours du {c['date_cours']}", font=F(M, 32), fill=GRIS, anchor="mm")
-    tiles = [("COURS", c["cours"], lambda v: f"{fr(v, 0)} F"), ("PER", c["per"], lambda v: f"{fr(v, 1)}x"),
+    tiles = [("COURS", c["cours"], lambda v: f"{fr(v, 0)} F"), ("PER", c["per"], (lambda v: f"{fr(v, 1)}x") if c["per"] > 0 else (lambda v: "n.s.")),
              ("RENDEMENT", c["rdt"], lambda v: f"{fr(v, 1)} %"), (f"ROE {c['annees'][-1]}", c["roe"][-1], lambda v: f"{fr(v, 1)} %")]
     for i, (lab, val, f) in enumerate(tiles):
         a = back((t - .15 * i) / .5)
