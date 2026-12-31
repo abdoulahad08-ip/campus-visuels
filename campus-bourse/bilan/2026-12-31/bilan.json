@@ -1,0 +1,101 @@
+{
+ "date_txt": "Jeudi 31 décembre 2026",
+ "titre": "+6 %… soit 3 francs",
+ "theme": "clair",
+ "indice": {
+  "niveau": 501.11,
+  "var_pct": 1.9,
+  "var_pts": 9.32,
+  "serie": [
+   485.62,
+   488.53,
+   485.85,
+   486.21,
+   486.28,
+   483.73,
+   483.06,
+   483.9,
+   485.24,
+   482.45,
+   475.71,
+   476.88,
+   476.55,
+   479.35,
+   479.29,
+   475.96,
+   480.78,
+   485.99,
+   491.79,
+   501.11
+  ]
+ },
+ "hausses": 21,
+ "stables": 16,
+ "baisses": 11,
+ "capitaux": "1,55 Md FCFA",
+ "contributions": [
+  {
+   "sym": "ORAC",
+   "nom": "Orange CI",
+   "pts": 3.838
+  },
+  {
+   "sym": "CBIBF",
+   "nom": "Coris Bank BF",
+   "pts": 1.681
+  },
+  {
+   "sym": "ETIT",
+   "nom": "Ecobank Transnational",
+   "pts": 1.383
+  },
+  {
+   "sym": "CIEC",
+   "nom": "CIE CI",
+   "pts": -0.393
+  }
+ ],
+ "hausses_top": [
+  {
+   "sym": "CBIBF",
+   "nom": "Coris Bank BF",
+   "var": 7.49,
+   "detail": "Clôture 29 560 F · 152,0 MF échangés"
+  },
+  {
+   "sym": "BOAN",
+   "nom": "BOA Niger",
+   "var": 7.45,
+   "detail": "Clôture 5 045 F · 94,0 MF échangés"
+  },
+  {
+   "sym": "SLBC",
+   "nom": "Solibra CI",
+   "var": 6.67,
+   "detail": "Clôture 40 000 F · 9,8 MF échangés"
+  }
+ ],
+ "baisses_top": [
+  {
+   "sym": "CIEC",
+   "nom": "CIE CI",
+   "var": -6.59,
+   "detail": "Clôture 3 900 F · 75,5 MF échangés"
+  },
+  {
+   "sym": "ABJC",
+   "nom": "Servair Abidjan",
+   "var": -3.4,
+   "detail": "Clôture 2 700 F · 0,9 MF échangés"
+  },
+  {
+   "sym": "BOAC",
+   "nom": "BOA CI",
+   "var": -2.95,
+   "detail": "Clôture 11 200 F · 14,8 MF échangés"
+  }
+ ],
+ "lecture": "Ecobank Transnational passe de 50 à 53 F : +6 % pour 3 francs. À ce prix, 1 franc pèse près de 2 %. La leçon : lis le cours avant le pourcentage.",
+ "solution": "Sur Campus Bourse, la fiche société met chaque cours face au bénéfice par action.",
+ "accroche_video": "+6 % en une séance… soit 3 francs par action"
+}
