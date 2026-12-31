@@ -1,0 +1,323 @@
+[
+ {
+  "numero": 1,
+  "choc": [
+   "1 000 F par jour.",
+   "Tu trouves ça petit ?",
+   "Ça fait 365 000 F par an."
+  ],
+  "regle": "Ce n'est pas ce que tu gagnes qui te fait épargner. C'est ce que tu mets de côté, chaque jour, sans exception.",
+  "calcul": [
+   [
+    "Mis de côté chaque jour",
+    "1 000 F"
+   ],
+   [
+    "Nombre de jours dans l'année",
+    "× 365"
+   ],
+   [
+    "Au bout d'un an",
+    "365 000 F"
+   ]
+  ],
+  "controle": [
+   [
+    "1000*365",
+    365000
+   ]
+  ],
+  "geste": "Choisis aujourd'hui une dépense de 1 000 F que tu ne feras plus, et mets ces 1 000 F de côté ce soir.",
+  "retenir": "Les petites sommes régulières battent les grosses résolutions.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 2,
+  "choc": [
+   "Tu épargnes ce qui reste",
+   "à la fin du mois ?",
+   "Il ne reste jamais rien."
+  ],
+  "regle": "Paie-toi en premier : le jour de la paie, mets 10 % de côté AVANT toute dépense.",
+  "calcul": [
+   [
+    "Salaire de l'exemple",
+    "150 000 F"
+   ],
+   [
+    "10 % mis de côté chaque mois",
+    "15 000 F"
+   ],
+   [
+    "Au bout d'un an",
+    "180 000 F"
+   ]
+  ],
+  "controle": [
+   [
+    "150000*0.10",
+    15000
+   ],
+   [
+    "15000*12",
+    180000
+   ]
+  ],
+  "geste": "Fixe aujourd'hui ton pourcentage, même 5 %, et programme le virement le jour de ta paie.",
+  "retenir": "L'épargne se décide avant de dépenser, jamais après.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 3,
+  "choc": [
+   "Tu investis en bourse",
+   "sans réserve de côté ?",
+   "Tu vendras au pire moment."
+  ],
+  "regle": "Avant la première action, garde l'équivalent de 3 mois de dépenses disponible à tout moment.",
+  "calcul": [
+   [
+    "Tes dépenses par mois (exemple)",
+    "100 000 F"
+   ],
+   [
+    "× 3 mois",
+    "3 mois"
+   ],
+   [
+    "Ton fonds d'urgence",
+    "300 000 F"
+   ]
+  ],
+  "controle": [
+   [
+    "100000*3",
+    300000
+   ]
+  ],
+  "geste": "Calcule aujourd'hui tes dépenses d'un mois. Multiplie par 3 : c'est ton premier objectif.",
+  "retenir": "La réserve protège tes actions des imprévus.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 4,
+  "choc": [
+   "Une dette à 15 %",
+   "coûte plus cher",
+   "que la bourse ne rapporte à coup sûr."
+  ],
+  "regle": "Rembourse d'abord tes dettes chères. Aucune action ne te garantit 15 % par an.",
+  "calcul": [
+   [
+    "Dette de l'exemple",
+    "500 000 F"
+   ],
+   [
+    "Intérêts à 15 % par an",
+    "75 000 F"
+   ],
+   [
+    "Ce que tu économises en la remboursant",
+    "75 000 F / an"
+   ]
+  ],
+  "controle": [
+   [
+    "500000*0.15",
+    75000
+   ]
+  ],
+  "geste": "Liste aujourd'hui tes dettes et leur taux. Commence par la plus chère.",
+  "retenir": "Rembourser une dette chère, c'est un rendement certain.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 5,
+  "choc": [
+   "500 F par jour",
+   "de crédit et de petits achats.",
+   "180 000 F par an."
+  ],
+  "regle": "Les grosses dépenses se voient. Les petites fuites, non : ce sont elles qui vident le budget.",
+  "calcul": [
+   [
+    "Petites dépenses par jour",
+    "500 F"
+   ],
+   [
+    "Par mois (30 jours)",
+    "15 000 F"
+   ],
+   [
+    "Par an",
+    "180 000 F"
+   ]
+  ],
+  "controle": [
+   [
+    "500*30",
+    15000
+   ],
+   [
+    "15000*12",
+    180000
+   ]
+  ],
+  "geste": "Note pendant 7 jours chaque dépense de moins de 1 000 F. Tu verras ta fuite.",
+  "retenir": "On ne coupe que ce qu'on mesure.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 6,
+  "choc": [
+   "50 % · 30 % · 20 %.",
+   "La règle la plus simple",
+   "pour un budget qui tient."
+  ],
+  "regle": "50 % pour les besoins, 30 % pour les envies, 20 % pour l'épargne et l'avenir.",
+  "calcul": [
+   [
+    "Revenu de l'exemple",
+    "200 000 F"
+   ],
+   [
+    "Besoins · Envies",
+    "100 000 F · 60 000 F"
+   ],
+   [
+    "Épargne et avenir",
+    "40 000 F"
+   ]
+  ],
+  "controle": [
+   [
+    "200000*0.5",
+    100000
+   ],
+   [
+    "200000*0.3",
+    60000
+   ],
+   [
+    "200000*0.2",
+    40000
+   ]
+  ],
+  "geste": "Range tes dépenses du mois dernier dans ces 3 cases. Laquelle déborde ?",
+  "retenir": "Un budget simple qu'on tient vaut mieux qu'un budget parfait qu'on abandonne.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 7,
+  "choc": [
+   "Perdre 50 %,",
+   "c'est devoir gagner 100 %",
+   "juste pour revenir à zéro."
+  ],
+  "regle": "Protéger ton capital passe avant chercher un gros gain.",
+  "calcul": [
+   [
+    "Tu investis",
+    "100 000 F"
+   ],
+   [
+    "Après une perte de 50 %",
+    "50 000 F"
+   ],
+   [
+    "Hausse nécessaire pour revenir",
+    "+100 %"
+   ]
+  ],
+  "controle": [
+   [
+    "100000*0.5",
+    50000
+   ],
+   [
+    "(100000/50000-1)*100",
+    100
+   ]
+  ],
+  "geste": "Avant ton prochain achat, écris combien tu acceptes de perdre au maximum, et pourquoi.",
+  "retenir": "Éviter les grosses pertes compte plus que viser les gros gains.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 8,
+  "choc": [
+   "L'argent du loyer",
+   "ne va jamais en bourse.",
+   "Jamais."
+  ],
+  "regle": "N'investis en actions que l'argent dont tu n'auras pas besoin avant 5 ans.",
+  "calcul": [],
+  "geste": "Sépare aujourd'hui ton argent en 2 : ce dont tu as besoin dans l'année, et ce qui peut attendre 5 ans.",
+  "retenir": "Le temps est ce qui rend la bourse supportable.",
+  "source": "Éducation financière Campus Bourse."
+ },
+ {
+  "numero": 9,
+  "choc": [
+   "20 000 F par mois.",
+   "Pendant 5 ans.",
+   "1 200 000 F mis de côté."
+  ],
+  "regle": "La régularité fait plus que le montant : un petit versement tenu 5 ans bat un gros versement abandonné.",
+  "calcul": [
+   [
+    "Versement mensuel",
+    "20 000 F"
+   ],
+   [
+    "× 12 mois × 5 ans",
+    "60 versements"
+   ],
+   [
+    "Total mis de côté (sans rendement)",
+    "1 200 000 F"
+   ]
+  ],
+  "controle": [
+   [
+    "20000*12*5",
+    1200000
+   ]
+  ],
+  "geste": "Choisis un montant que tu peux tenir même un mauvais mois, et note la date de ton premier versement.",
+  "retenir": "La discipline se mesure en mois, pas en coups d'éclat.",
+  "source": "Calcul Campus Bourse (exemple pédagogique)."
+ },
+ {
+  "numero": 10,
+  "choc": [
+   "Acheter puis revendre,",
+   "ça coûte environ 1,5 %.",
+   "Avant même de gagner 1 F."
+  ],
+  "regle": "Chaque aller-retour te coûte des frais. Moins tu achètes et revends, plus il te reste.",
+  "calcul": [
+   [
+    "Montant acheté puis revendu",
+    "500 000 F"
+   ],
+   [
+    "Frais aller-retour d'environ 1,5 %",
+    "7 500 F"
+   ],
+   [
+    "Ce que ton placement doit d'abord regagner",
+    "7 500 F"
+   ]
+  ],
+  "controle": [
+   [
+    "500000*0.015",
+    7500
+   ]
+  ],
+  "geste": "Avant ton prochain ordre, demande à ta SGI le détail exact de ses frais.",
+  "retenir": "La patience est la façon la moins chère d'investir.",
+  "source": "Calcul Campus Bourse ; frais : ordre de grandeur des SGI de la BRVM."
+ }
+]

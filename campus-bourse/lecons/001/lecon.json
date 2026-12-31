@@ -1,0 +1,32 @@
+{
+ "numero": 1,
+ "choc": [
+  "1 000 F par jour.",
+  "Tu trouves ça petit ?",
+  "Ça fait 365 000 F par an."
+ ],
+ "regle": "Ce n'est pas ce que tu gagnes qui te fait épargner. C'est ce que tu mets de côté, chaque jour, sans exception.",
+ "calcul": [
+  [
+   "Mis de côté chaque jour",
+   "1 000 F"
+  ],
+  [
+   "Nombre de jours dans l'année",
+   "× 365"
+  ],
+  [
+   "Au bout d'un an",
+   "365 000 F"
+  ]
+ ],
+ "controle": [
+  [
+   "1000*365",
+   365000
+  ]
+ ],
+ "geste": "Choisis aujourd'hui une dépense de 1 000 F que tu ne feras plus, et mets ces 1 000 F de côté ce soir.",
+ "retenir": "Les petites sommes régulières battent les grosses résolutions.",
+ "source": "Calcul Campus Bourse (exemple pédagogique)."
+}
