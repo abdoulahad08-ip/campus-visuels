@@ -1,0 +1,18 @@
+{
+ "seance": "2026-12-30",
+ "reference": "bilan/2026-12-30/donnees.json (cours officiels BRVM, 48 titres, 17 hausses / 19 baisses / 12 stables, tous ok)",
+ "recoupement": "classeur ligne 30/12 = clôtures officielles (46/46, écart 0 %) ; ligne 29/12 = close_veille officielle (46/46) ; close_veille = dernier cours de thermometre/2026-12-29/series.json (46/46) ; ligne 31/12 = copie du 30/12 (cours du jour non figé), ignorée ; SEMC et SICC hors classeur (0 %)",
+ "series": "thermometre/2026-12-29/series.json décalée d'une séance + clôture officielle 30/12 ; var recalculées = var officielles (46/46)",
+ "selection": "Erium CI -7.33; Tractafric +6.85; LNB +5.97; SICABLE CI -4.17; BOA CI +3.96; BOA Burkina +3.95; Servair CI +3.52; TotalEnergies CI +3.39; Ecobank CI +3.33; NEI-CEDA +2.78",
+ "accroche_reel": "Erium CI −7,33 % séance / +5,7 % 1 mois (1 315 → 1 390)",
+ "accroche_textes": "Tu ouvres la cote : Erium CI −7,33 % mercredi ; +5,7 % sur un mois",
+ "anti_repetition": "OK (0,20) : forme scène, différente du contraste du 30/12 et de la question du 29/12",
+ "constat": "8 hausses / 2 baisses (Erium CI, SICABLE CI) ; 8/10 en hausse sur 1 mois ; SICABLE CI au plus bas du mois ; BOA Burkina, Ecobank CI, NEI-CEDA au plus haut du mois",
+ "thermo": {
+  "score": 50.946996700716284,
+  "zone": "TIÈDE",
+  "n_above": 22,
+  "n": 46
+ },
+ "controles": "images Reel (accroche, hausses, zoom, thermomètre) et thermometre.png vérifiées ; ffprobe 29,6 s 1080x1920 + audio ; source présente (Reel + légende) ; TikTok sans signature ni site ; aucune prévision ; Facebook non publié (décision 30/12)"
+}
