@@ -1,0 +1,7 @@
+Post du jour 2026-12-31 (jeudi) — fiche Vivo Energy Côte d'Ivoire (SHEC), version X manuelle + texte WhatsApp (boucle du jeudi). Aucun post Buffer.
+fiches/SHEC/fiche.json : BNPA 2021-2025 = 37,46 / 56,35 / 63,65 / 84,92 / 95,71 F ; dividende (net) = 28,57 / 53,0 / 57,0 / 75,29 / 85,07 F.
+Calculs Python : dividende 85,07 / 28,57 = ×2,98 ; BNPA 95,71 / 37,46 = ×2,56 ; part versée (dividende net ÷ BNPA) 76,3 % (2021), 94,1 / 89,6 / 88,7 %, 88,9 % (2025).
+Prudence : le dividende 2025 net 85,07 F (brut 96,67 F) ; statut net/brut des années antérieures non revérifié (comme pour la tâche fiche).
+Angles écartés : BNPA vs cours (Reel Facebook du jour) ; marge nette / ventes vs bénéfice (SAPH 25/12, A SURVEILLER 0,27) ; rendement sur prix d'achat (REPETITION 0,46 avec la fiche du jour).
+anti_repetition : dividende vs BNPA = A SURVEILLER 0,29 (plus proche = fiche du jour, même société ; angle neuf).
+X : 280 caractères pondérés (lien = 23). WhatsApp : 687 caractères. Lien /titres/vivo (UTM) : HTTP 200.
