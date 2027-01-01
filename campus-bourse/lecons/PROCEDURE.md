@@ -1,3 +1,9 @@
+> **VIDÉO COMMENTÉE (01/01/2027, prioritaire sur le reste de ce fichier)** : la leçon se rend avec outils/reel_voix.py (voix D, sous-titres mot par mot,
+> icônes animées, fin imposée « Pour consulter la fiche complète… ouvrez un compte gratuit sur campusbourse.com. »). Écris lecons/<NNN>/voix.json sur le modèle
+> de lecons/001/voix.json (scènes choc → compteur → icones → texte « LA RÈGLE » → geste ; « dit » = phrases courtes, à l'oral, tutoiement ; pas de scène fin,
+> elle est ajoutée d'office ; « controle » pour chaque calcul). Contrôle : `python3 -I outils/reel_voix.py voix.json x --images /tmp/v` + Read de chaque image ;
+> rendu `reel_voix.mp4` (35-50 s). Prérequis : pip install --break-system-packages piper-tts onnxruntime num2words. Légende TikTok : « Compte gratuit : lien en bio. »
+
 > **KIT YOUTUBE (01/01/2027, prioritaire)** : après la programmation, prépare et envoie le kit YouTube Shorts de la vidéo selon campus-bourse/youtube/PROCEDURE.md (publication manuelle par l'utilisateur).
 
 # « LA LEÇON DE DISCIPLINE » — TikTok 9h00, lundi au vendredi (décision de l'utilisateur du 31/12/2026)

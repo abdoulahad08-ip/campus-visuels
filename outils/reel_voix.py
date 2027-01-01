@@ -199,7 +199,7 @@ def sc_texte(c, s, t, T, prog, titre=None):
     return im
 
 FIN_DIT = ("Pour consulter la fiche complète, la fiabilité des données et suivre les sociétés cotées à la BRVM depuis Abidjan, "
-           "Dakar, Cotonou, Lomé, Niamey ou Bamako, ouvrez un compte gratuit sur campusbourse.com.")   # décision de l'utilisateur, 01/01/2027
+           "Dakar, Cotonou, Lomé, Ouagadougou, Niamey ou Bamako, ouvrez un compte gratuit sur campusbourse.com.")   # décision de l'utilisateur, 01/01/2027
 
 def sc_fin(c, s, t, T, prog):
     """Fin commune à TOUTES les vidéos (01/01/2027) : logo, 3 bénéfices, villes, bouton, site."""
@@ -216,11 +216,12 @@ def sc_fin(c, s, t, T, prog):
     for k, (ic, txt, t0) in enumerate(items):
         y = 640 + k * 150; icone_anim(im, ic, 250, y, 52, t, t0 - .1)
         d.text((330, y), txt, font=F(MB, 44), fill=R.BLANC + (R.A(ease((t - t0) / .4)),), anchor="lm")
-    t1 = quand("abidjan", 3.5); villes = ["Abidjan", "Dakar", "Cotonou", "Lomé", "Niamey", "Bamako"]
+    t1 = quand("abidjan", 3.5); villes = ["Abidjan", "Dakar", "Cotonou", "Lomé", "Ouagadougou", "Niamey", "Bamako"]
     for k, v in enumerate(villes):
         tv = quand(v.lower()[:4], t1 + .3 * k); av = ease((t - tv) / .3)
-        x = R.W * ((k % 3) + .5) / 3; y = 1090 + (k // 3) * 62
-        d.text((x, y), v, font=F(MB, 40), fill=R.OR2 + (R.A(av),), anchor="mm")
+        rang, n = (0, 4) if k < 4 else (1, 3); j = k if k < 4 else k - 4
+        x = R.W * (j + .5) / n; y = 1090 + rang * 62
+        d.text((x, y), v, font=F(MB, 36), fill=R.OR2 + (R.A(av),), anchor="mm")
     tb = quand("ouvrez", s["_dur"] * .8); b = ease((t - tb) / .4); sc = 1 + .03 * math.sin(t * 5) * (t > tb + .5)
     cta = "Ouvrez un compte gratuit"; fb = F(B, int(50 * sc)); tw = d.textlength(cta, font=fb); yb = 1250
     d.rounded_rectangle((R.W / 2 - tw / 2 - 60, yb, R.W / 2 + tw / 2 + 60, yb + 112), 56, fill=R.OR2 + (R.A(b),))
