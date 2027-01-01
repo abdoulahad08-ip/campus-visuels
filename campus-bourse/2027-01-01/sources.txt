@@ -1,0 +1,7 @@
+Post du jour 2027-01-01 (vendredi, jour férié, BRVM fermée) — fiche Sucrivoire (SCRC), version X manuelle + texte canal WhatsApp (vendredi). Aucun post Buffer.
+fiches/SCRC/fiche.json : capitaux propres 2021-2025 = 36,44 / 27,69 / 17,36 / 24,985 / 17,243 Md F ; RN = −6,57 / −8,76 / −10,32 / +2,474 / −7,954 Md F ; dividende 0.
+Calcul Python : 17,243 / 36,44 − 1 = −52,7 % (arrondi −53 %).
+Prudence : hausse des capitaux propres en 2024 (+7,6 Md pour un RN de 2,47 Md) non expliquée (déjà signalée le 31/12) ; seules les bornes 2021 et 2025 sont citées.
+Angle écarté : cumul des pertes −31,1 Md vs capitalisation (Reel Facebook en brouillon du jour).
+anti_repetition : A SURVEILLER 0,33 (plus proche = brouillon Reel Sucrivoire, angle différent).
+X : 270 caractères pondérés (lien = 23). WhatsApp : 693 caractères. Lien /titres/sucriv-ci : HTTP 200.
