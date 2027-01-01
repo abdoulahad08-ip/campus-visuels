@@ -1,0 +1,67 @@
+{
+ "accroche": [
+  "Tu achètes peut-être",
+  "collé au plafond.",
+  "Sans le voir."
+ ],
+ "etapes": [
+  {
+   "image": "../../../captures/premium-2026-12-24/08_analyse_technique.png",
+   "crop": [
+    58,
+    210,
+    1662,
+    610
+   ],
+   "focus": [
+    58,
+    295,
+    640,
+    608
+   ],
+   "titre": "Le RSI, en un coup d'œil",
+   "texte": "39,9 · 45,2 · 37,4 : zone neutre, dynamique baissière. Un constat, pas un signal."
+  },
+  {
+   "image": "../../../captures/premium-2026-12-24/08_analyse_technique.png",
+   "crop": [
+    58,
+    210,
+    1662,
+    610
+   ],
+   "focus": [
+    735,
+    222,
+    1205,
+    606
+   ],
+   "titre": "Le canal et l'agitation",
+   "texte": "Dans le canal de Bollinger. Volatilité élevée ou modérée : tu sais à quel point le cours s'agite."
+  },
+  {
+   "image": "../../../captures/premium-2026-12-24/08_analyse_technique.png",
+   "crop": [
+    58,
+    210,
+    1662,
+    610
+   ],
+   "focus": [
+    1050,
+    400,
+    1662,
+    505
+   ],
+   "rouge": true,
+   "titre": "À 4,1 % du plafond",
+   "texte": "Bernabe CI cote à 10,6 % de son support et à 4,1 % de sa résistance. Tu sais où tu entres."
+  }
+ ],
+ "retenir": "Le graphique ne décide pas à ta place. Il te dit où tu entres.",
+ "cta_fin": [
+  "Ne place plus un ordre à l'aveugle.",
+  "Regarde le canal d'abord."
+ ],
+ "source": "Source : écrans Campus Bourse, données au 23/12/2026."
+}
