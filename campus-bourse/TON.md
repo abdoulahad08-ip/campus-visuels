@@ -84,3 +84,8 @@ Chaque post Facebook FUSIONNE dans cet ordre : 1. le fait choc (vrai, chiffré, 
 Test avant publication : si l'accroche ne surprendrait pas un investisseur de la BRVM qui lit la cote tous les jours, change-la. Pas de post « de remplissage ».
 
 ## 31/12/2026 : NE PLUS POSTER SUR NOTRE MÉTHODE (REGLES_24DEC §9). Modèle apprécié : la fiche Vivo Energy CI du 31/12 (évolution chiffrée surprenante sur 5 ans + leçon de lecture).
+
+## FIN DE TOUTES LES VIDÉOS (décision de l'utilisateur, 01/01/2027) — remplace « Crée ton compte gratuit » en fin de vidéo
+Phrase dite (voix D) et reprise à l'écran : « Pour consulter la fiche complète, la fiabilité des données et suivre les sociétés cotées à la BRVM
+depuis Abidjan, Dakar, Cotonou, Lomé, Niamey ou Bamako, ouvrez un compte gratuit sur campusbourse.com. » Bouton : « Ouvrez un compte gratuit ».
+Imposée par outils/reel_voix.py (FIN_DIT). Les légendes écrites des posts gardent leur CTA (TON.md « CTA UNIQUE »).

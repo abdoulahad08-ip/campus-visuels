@@ -13,7 +13,7 @@ script.json :
     icones   : items [[icone, légende], …] (2 à 4)              -> chaque icône apparaît quand la voix la nomme
     texte    : surtitre, texte, icone                            -> règle, piège, leçon
     geste    : texte                                             -> « TON GESTE DU JOUR »
-    fin      : cta_fin [2 lignes]                                -> logo + bouton « Crée ton compte gratuit » (essai.cta())
+    fin      : ajoutée d'office ; texte dit IMPOSÉ (FIN_DIT, décision du 01/01/2027) : fiche complète, fiabilité des données, villes, compte gratuit
   Icônes dessinées (pas d'emoji) : piece, calendrier, taxi, tasse, telephone, tirelire, cible, alerte, coche, graphique, banque, loupe, horloge.
 Chaque scène dure le temps de sa phrase + 0,5 s. Musique douce baissée sous la voix.
 Interdits : ceux de reel_lecon.verifier (promesse de gain, achetez/vendez, etc.) ; rien sur notre méthode (REGLES_24DEC §9).
@@ -198,27 +198,56 @@ def sc_texte(c, s, t, T, prog, titre=None):
         d.text((R.W // 2, 800 + k * f.size * 1.3 + 20 * (1 - ak)), l, font=f, fill=R.BLANC + (R.A(ak),), anchor="mm")
     return im
 
+FIN_DIT = ("Pour consulter la fiche complète, la fiabilité des données et suivre les sociétés cotées à la BRVM depuis Abidjan, "
+           "Dakar, Cotonou, Lomé, Niamey ou Bamako, ouvrez un compte gratuit sur campusbourse.com.")   # décision de l'utilisateur, 01/01/2027
+
 def sc_fin(c, s, t, T, prog):
-    c2 = dict(c); c2["cta_fin"] = s.get("cta_fin", c.get("cta_fin", ["Discipline aujourd'hui,", "décisions éclairées demain."]))
-    return R.s_fin(c2, t, T, prog)
+    """Fin commune à TOUTES les vidéos (01/01/2027) : logo, 3 bénéfices, villes, bouton, site."""
+    im = R.fond(); d = ImageDraw.Draw(im, "RGBA"); a = ease(t / .5)
+    d.rounded_rectangle((60, 52, R.W - 60, 60), 4, fill=R.OR2 + (255,))
+    from logo import negatif
+    lg = negatif(130, devise=True); lay = Image.new("RGBA", lg.size); lay.paste(lg, (0, 0))
+    lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a))); im.paste(lay, ((R.W - lg.width) // 2, 250), lay); d = ImageDraw.Draw(im, "RGBA")
+    mt = s["_mt"]
+    def quand(mot, defaut):
+        return next((x for w, x, y in mt if mot in w.lower()), defaut)
+    items = [("loupe", "La fiche complète", quand("fiche", .3)), ("coche", "La fiabilité des données", quand("fiabilit", 1.2)),
+             ("graphique", "Le suivi des sociétés cotées", quand("suivre", 2.2))]
+    for k, (ic, txt, t0) in enumerate(items):
+        y = 640 + k * 150; icone_anim(im, ic, 250, y, 52, t, t0 - .1)
+        d.text((330, y), txt, font=F(MB, 44), fill=R.BLANC + (R.A(ease((t - t0) / .4)),), anchor="lm")
+    t1 = quand("abidjan", 3.5); villes = ["Abidjan", "Dakar", "Cotonou", "Lomé", "Niamey", "Bamako"]
+    for k, v in enumerate(villes):
+        tv = quand(v.lower()[:4], t1 + .3 * k); av = ease((t - tv) / .3)
+        x = R.W * ((k % 3) + .5) / 3; y = 1090 + (k // 3) * 62
+        d.text((x, y), v, font=F(MB, 40), fill=R.OR2 + (R.A(av),), anchor="mm")
+    tb = quand("ouvrez", s["_dur"] * .8); b = ease((t - tb) / .4); sc = 1 + .03 * math.sin(t * 5) * (t > tb + .5)
+    cta = "Ouvrez un compte gratuit"; fb = F(B, int(50 * sc)); tw = d.textlength(cta, font=fb); yb = 1250
+    d.rounded_rectangle((R.W / 2 - tw / 2 - 60, yb, R.W / 2 + tw / 2 + 60, yb + 112), 56, fill=R.OR2 + (R.A(b),))
+    d.text((R.W / 2, yb + 56), cta, font=fb, fill=R.BG + (R.A(b),), anchor="mm")
+    d.text((R.W // 2, yb + 180), "campusbourse.com", font=F(MB, 54), fill=R.BLANC + (R.A(b),), anchor="mm")
+    return im
 
 TYPES = {"choc": sc_choc, "compteur": sc_compteur, "icones": sc_icones, "texte": sc_texte,
          "geste": lambda c, s, t, T, p: sc_texte(c, dict(s, icone=s.get("icone", "cible")), t, T, p, "TON GESTE DU JOUR"), "fin": sc_fin}
 
 def image(c, s, t, T, prog):
     im = TYPES[s["type"]](c, s, t, T, prog)
-    if s["type"] != "fin": sous_titres(im, s["_mt"], t - .15)
+    if s["type"] != "fin": sous_titres(im, s["_mt"], t - .15)   # la fin affiche déjà tout à l'écran
     d = ImageDraw.Draw(im, "RGBA"); R.pied(d, c); return im
 
 # ---------- montage ----------
 def preparer(c, tmpd):
     t0 = 0
+    if c["scenes"][-1]["type"] != "fin": c["scenes"].append({"type": "fin"})
+    c["scenes"][-1]["dit"] = FIN_DIT          # fin imposée, identique partout
     for k, s in enumerate(c["scenes"]):
         s["_wav"] = os.path.join(tmpd, f"v{k}.wav"); s["_dur"] = synth(s["dit"], s["_wav"])
         s["_mt"] = mots_temps(s["dit"], s["_dur"]); s["_T"] = max(2.4, s["_dur"] + (.9 if s["type"] == "fin" else .5)); s["_t0"] = t0; t0 += s["_T"]
     return t0
 
 def verifier(c):
+    c["scenes"] = [s for s in c["scenes"] if s["type"] != "fin"] + [{"type": "fin", "dit": FIN_DIT}]
     L.verifier({"source": c.get("source"), "controle": c.get("controle", []), "x": [s["dit"] for s in c["scenes"]]})
     txt = json.dumps(c, ensure_ascii=False).lower()
     for m in ("notre méthode", "campusbourse.com/methode", "la méthode campus"): assert m not in txt, f"REGLES §9 : {m}"
