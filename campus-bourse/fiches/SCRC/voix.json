@@ -1,0 +1,18 @@
+{
+ "source": "Source : états financiers publiés par Sucrivoire (exercices 2021–2025) ; cours BRVM du 31/12/2026.",
+ "mention": "Pas un conseil en investissement.",
+ "controle": [["-6.57-8.76-10.32+2.474-7.954", -31.13], ["1140*19600000/1e9", 22.344]],
+ "scenes": [
+  {"type": "choc", "surtitre": "FICHE SOCIÉTÉ · SUCRIVOIRE · BRVM", "icone": "alerte", "grand": ["31 milliards perdus", "en 5 ans.", "Elle en vaut 22."],
+   "dit": "Sucrivoire a perdu 31 milliards en 5 ans. En bourse, elle en vaut 22."},
+  {"type": "barres", "titre": "RÉSULTAT NET DE SUCRIVOIRE", "unite": "en milliards de FCFA", "annees": [2021, 2022, 2023, 2024, 2025],
+   "valeurs": [-6.57, -8.76, -10.32, 2.47, -7.95], "signe": true, "total": "Total : −31,1 Md",
+   "dit": "Regarde ses comptes. Perte en 2021, en 2022, en 2023. Un bénéfice en 2024. Puis une nouvelle perte en 2025."},
+  {"type": "icones", "surtitre": "CE QUE ÇA CHANGE POUR L'ACTIONNAIRE", "items": [["piece", "0 F de dividende"], ["graphique", "PER non significatif"], ["alerte", "ROE négatif"]],
+   "dit": "Résultat : aucun dividende sur ces 5 exercices. Un dividende se paie avec des bénéfices."},
+  {"type": "texte", "surtitre": "LE PIÈGE", "icone": "loupe", "texte": "Une seule bonne année fait croire au redressement. L'année suivante : −7,95 Md.",
+   "dit": "Le piège : une seule bonne année fait croire au redressement. L'année suivante, la perte revient."},
+  {"type": "geste", "surtitre": "TON RÉFLEXE", "icone": "coche", "texte": "Additionne les résultats de plusieurs exercices avant de croire à un retournement.",
+   "dit": "Ton réflexe : additionne les résultats de plusieurs exercices avant de croire à un retournement."}
+ ]
+}

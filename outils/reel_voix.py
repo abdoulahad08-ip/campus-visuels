@@ -13,7 +13,7 @@ script.json :
     icones   : items [[icone, légende], …] (2 à 4)              -> chaque icône apparaît quand la voix la nomme
     texte    : surtitre, texte, icone                            -> règle, piège, leçon
     geste    : texte                                             -> « TON GESTE DU JOUR »
-    fin      : ajoutée d'office ; texte dit IMPOSÉ (FIN_DIT, décision du 01/01/2027) : fiche complète, fiabilité des données, villes, compte gratuit
+    barres   : titre, unite, annees [..], valeurs [..], signe (bool), total (texte), or (index en or) -> barres animées\n    ecran    : image, crop, focus, titre (capture du site ; zones interdites du CATALOGUE hors crop) -> zoom + cadre or\n    fin      : ajoutée d'office ; texte dit IMPOSÉ (FIN_DIT, décision du 01/01/2027) : fiche complète, fiabilité des données, villes, compte gratuit
   Icônes dessinées (pas d'emoji) : piece, calendrier, taxi, tasse, telephone, tirelire, cible, alerte, coche, graphique, banque, loupe, horloge.
 Chaque scène dure le temps de sa phrase + 0,5 s. Musique douce baissée sous la voix.
 Interdits : ceux de reel_lecon.verifier (promesse de gain, achetez/vendez, etc.) ; rien sur notre méthode (REGLES_24DEC §9).
@@ -25,6 +25,24 @@ import reel_demo as R
 import reel_lecon as L
 from reel_une import F, B, M, MB, wrap, ease, back
 from PIL import Image, ImageDraw
+
+# --- Pillow ignore l'alpha du texte sur une image RGB : le texte « en fondu » s'affichait d'un coup. Correctif local. ---
+from PIL import ImageDraw as _ID
+_orig_Draw, _orig_text = _ID.Draw, _ID.ImageDraw.text
+def _Draw(im, mode=None):
+    d = _orig_Draw(im, mode); d._cb_img = im; return d
+def _text(self, xy, text, fill=None, font=None, anchor=None, *args, **kw):
+    img = getattr(self, "_cb_img", None)
+    if img is None or not (isinstance(fill, tuple) and len(fill) == 4) or fill[3] >= 250 or img.mode != "RGB":
+        return _orig_text(self, xy, text, fill, font, anchor, *args, **kw)
+    if fill[3] <= 2: return
+    x0, y0, x1, y1 = [int(v) for v in self.textbbox(xy, text, font=font, anchor=anchor)]
+    x0, y0 = max(0, x0 - 2), max(0, y0 - 2); x1, y1 = min(img.width, x1 + 2), min(img.height, y1 + 2)
+    if x1 <= x0 or y1 <= y0: return
+    m = Image.new("L", (x1 - x0, y1 - y0), 0)
+    _orig_text(_orig_Draw(m), (xy[0] - x0, xy[1] - y0), text, fill=fill[3], font=font, anchor=anchor)
+    img.paste(Image.new("RGB", m.size, fill[:3]), (x0, y0), m)
+_ID.Draw = _Draw; _ID.ImageDraw.text = _text
 
 VOIX = ("upmc/medium/fr_FR-upmc-medium", 1, 1.08)   # modèle, locuteur (pierre), lenteur
 CACHE = os.path.expanduser("~/.cache/campus-voix")
@@ -229,13 +247,60 @@ def sc_fin(c, s, t, T, prog):
     d.text((R.W // 2, yb + 180), "campusbourse.com", font=F(MB, 54), fill=R.BLANC + (R.A(b),), anchor="mm")
     return im
 
-TYPES = {"choc": sc_choc, "compteur": sc_compteur, "icones": sc_icones, "texte": sc_texte,
-         "geste": lambda c, s, t, T, p: sc_texte(c, dict(s, icone=s.get("icone", "cible")), t, T, p, "TON GESTE DU JOUR"), "fin": sc_fin}
+
+def sc_barres(c, s, t, T, prog):
+    """Barres animées : chaque année pousse quand la voix la prononce ; négatif en rouge sous la ligne zéro."""
+    im = base(c, prog); d = ImageDraw.Draw(im, "RGBA"); mt = s["_mt"]
+    d.text((R.W // 2, 330), s.get("titre", ""), font=F(B, 40), fill=R.OR2 + (255,), anchor="mm")
+    if s.get("unite"): d.text((R.W // 2, 385), s["unite"], font=F(M, 30), fill=R.PALE + (255,), anchor="mm")
+    an, va = s["annees"], s["valeurs"]; n = len(va); mx = max(abs(v) for v in va) or 1
+    neg = any(v < 0 for v in va); pos = any(v > 0 for v in va)
+    top, bot = 520, 1290; y0 = top + (bot - top) * (max(v for v in va + [0]) / (max(v for v in va + [0]) - min(v for v in va + [0])))
+    hmax = (bot - top) / ((1 if pos else 0) + (1 if neg else 0) or 1) if False else (bot - top)
+    rng = max(v for v in va + [0]) - min(v for v in va + [0]) or 1
+    bw = (R.W - 160) / n
+    d.line((70, y0, R.W - 70, y0), fill=R.PALE + (160,), width=3)
+    for k, (a_, v) in enumerate(zip(an, va)):
+        t0 = next((x for w, x, y in mt if str(a_) in w), k * s["_dur"] / n * .8)
+        p = ease((t - t0) / .5); h = (bot - top) * abs(v) / rng * p
+        x0 = 80 + k * bw + bw * .18; x1 = 80 + (k + 1) * bw - bw * .18
+        col = (205, 70, 60) if v < 0 else (R.OR2 if s.get("or") == k else (70, 170, 120))
+        if v < 0: d.rounded_rectangle((x0, y0, x1, y0 + max(2, h)), 10, fill=col + (R.A(p),))
+        else: d.rounded_rectangle((x0, y0 - max(2, h), x1, y0), 10, fill=col + (R.A(p),))
+        lab = L.nb((f"{v:+.2f}".replace(".", ",") if s.get("signe") else f"{v:.2f}".replace(".", ",")).replace("+-", "−").replace("-", "−"))
+        ylab = y0 + h + 36 if v < 0 else y0 - h - 36; al = ease((t - t0 - .35) / .3)
+        if al > 0: d.text(((x0 + x1) / 2, ylab), lab, font=F(B, 36), fill=R.BLANC + (R.A(al),), anchor="mm")
+        dernier = t0
+        d.text(((x0 + x1) / 2, (y0 - 30) if v < 0 else (y0 + 34)), str(a_), font=F(MB, 30), fill=R.PALE + (R.A(max(p, .4)),), anchor="mm")
+    if s.get("total"):
+        a = ease((t - max(dernier + .7, s["_dur"] * .7)) / .4)
+        d.text((R.W // 2, 1390), L.nb(s["total"]), font=F(B, 60), fill=R.OR2 + (R.A(a),), anchor="mm")
+    return im
+
+def sc_ecran(c, s, t, T, prog):
+    """Écran réel du site : zoom progressif vers le focus, cadre or tracé quand la voix arrive au point clé."""
+    im = base(c, prog); d = ImageDraw.Draw(im, "RGBA")
+    f = F(B, 54); Lt = wrap(d, s.get("titre", ""), f, R.W - 120)
+    for k, l in enumerate(Lt): d.text((R.W // 2, 330 + k * f.size * 1.2), l, font=f, fill=R.BLANC + (R.A(ease(t / .4)),), anchor="mm")
+    D = s["_dur"]; z = min(1, max(0, (t - .6) / max(1.2, D * .45))); hl = max(0, (t - D * .5) / .8)
+    R.ecran(im, s, z, ease(t / .5), 40 * (1 - back(t / .6)) - 80, hl, s.get("rouge", False))
+    return im
+
+TYPES = {"choc": sc_choc, "compteur": sc_compteur, "icones": sc_icones, "texte": sc_texte, "barres": sc_barres, "ecran": sc_ecran,
+         "geste": lambda c, s, t, T, p: sc_texte(c, dict(s, icone=s.get("icone", "cible")), t, T, p, s.get("surtitre", "TON GESTE DU JOUR")), "fin": sc_fin}
 
 def image(c, s, t, T, prog):
     im = TYPES[s["type"]](c, s, t, T, prog)
     if s["type"] != "fin": sous_titres(im, s["_mt"], t - .15)   # la fin affiche déjà tout à l'écran
-    d = ImageDraw.Draw(im, "RGBA"); R.pied(d, c); return im
+    d = ImageDraw.Draw(im, "RGBA"); pied(d, c); return im
+
+def pied(d, c):
+    """Source + mention, police réduite jusqu'à tenir dans la largeur (2 lignes max pour la source)."""
+    src, men = c.get("source", ""), c.get("mention", "")
+    f = F(M, 24); Ls = wrap(d, src, f, R.W - 100)
+    y = R.H - 108 - 34 * len(Ls)
+    for k, l in enumerate(Ls): d.text((R.W // 2, y + 34 * k), l, font=f, fill=R.PALE + (220,), anchor="mm")
+    d.text((R.W // 2, R.H - 108), men, font=f, fill=R.PALE + (220,), anchor="mm")
 
 # ---------- montage ----------
 def preparer(c, tmpd):
@@ -286,7 +351,9 @@ def reel(c, out, images_pre=None):
 if __name__ == "__main__":
     a = sys.argv[1:]; c = json.load(open(a[0], encoding="utf-8")); verifier(c)
     c.setdefault("mention", "Éducation financière. Pas un conseil en investissement.")
+    base_dir = os.path.dirname(os.path.abspath(a[0]))
     for s in c["scenes"]:
+        if s.get("image") and not os.path.isabs(s["image"]): s["image"] = os.path.normpath(os.path.join(base_dir, s["image"]))
         for k in ("grand", "texte", "label", "somme"):
             if k in s: s[k] = L.nb(s[k])
     reel(c, a[1], a[a.index("--images") + 1] if "--images" in a else None)
