@@ -1,0 +1,262 @@
+"""Reel COMMENTÉ (voix d'homme jeune, dynamique et posée = voix « D », choisie par l'utilisateur le 01/01/2027),
+sous-titres mot par mot (mot dit en or), icônes animées expliquées, compteurs. 1080x1920, 30 i/s, thème sombre, logo.
+
+Usage : python3 -I outils/reel_voix.py script.json sortie.mp4 [--images prefixe]
+Prérequis (une fois) : pip install --break-system-packages piper-tts onnxruntime num2words ;
+  voix téléchargée automatiquement dans ~/.cache/campus-voix (huggingface rhasspy/piper-voices fr_FR-upmc-medium, locuteur « pierre »).
+
+script.json :
+  source, mention (facultatif), controle [[expr, attendu], …] (facultatif, comme reel_lecon)
+  scenes : liste de scènes, chacune avec "dit" (texte dit ET sous-titré, chiffres en chiffres : « 365 000 F ») et un "type" :
+    choc     : surtitre, grand [1-3 lignes, dernière en or], icone
+    compteur : a (nombre), suffixe (« F »), label, icone      -> le nombre défile de 0 à a
+    icones   : items [[icone, légende], …] (2 à 4)              -> chaque icône apparaît quand la voix la nomme
+    texte    : surtitre, texte, icone                            -> règle, piège, leçon
+    geste    : texte                                             -> « TON GESTE DU JOUR »
+    fin      : cta_fin [2 lignes]                                -> logo + bouton « Crée ton compte gratuit » (essai.cta())
+  Icônes dessinées (pas d'emoji) : piece, calendrier, taxi, tasse, telephone, tirelire, cible, alerte, coche, graphique, banque, loupe, horloge.
+Chaque scène dure le temps de sa phrase + 0,5 s. Musique douce baissée sous la voix.
+Interdits : ceux de reel_lecon.verifier (promesse de gain, achetez/vendez, etc.) ; rien sur notre méthode (REGLES_24DEC §9).
+"""
+import json, os, sys, math, re, wave, subprocess, tempfile, shutil
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import reel_demo as R
+import reel_lecon as L
+from reel_une import F, B, M, MB, wrap, ease, back
+from PIL import Image, ImageDraw
+
+VOIX = ("upmc/medium/fr_FR-upmc-medium", 1, 1.08)   # modèle, locuteur (pierre), lenteur
+CACHE = os.path.expanduser("~/.cache/campus-voix")
+SR = 22050
+
+# ---------- voix ----------
+def _modele():
+    os.makedirs(CACHE, exist_ok=True); base = os.path.join(CACHE, os.path.basename(VOIX[0]))
+    for e in ("onnx", "onnx.json"):
+        if not os.path.exists(base + "." + e):
+            subprocess.run(["curl", "-sfL", "-m", "300", "-o", base + "." + e,
+                            f"https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/{VOIX[0]}.{e}"], check=True)
+    return base + ".onnx"
+
+def prononcer(t):
+    from num2words import num2words
+    t = t.replace("\u00a0", " ").replace("×", "fois").replace("%", " pour cent").replace("campusbourse.com", "campus bourse point com")
+    t = re.sub(r"(\d) (\d{3})", r"\1\2", t); t = re.sub(r"(\d) (\d{3})", r"\1\2", t)
+    t = re.sub(r"(\d+),(\d+)", lambda m: num2words(int(m[1]), lang="fr") + " virgule " + num2words(int(m[2]), lang="fr"), t)
+    t = re.sub(r"\d+", lambda m: num2words(int(m[0]), lang="fr"), t)
+    t = re.sub(r"\bF\b", "francs", t); t = re.sub(r"\bFCFA\b", "francs CFA", t); t = re.sub(r"\bMd\b", "milliards", t)
+    return t
+
+_V = None
+def synth(texte, path):
+    global _V
+    from piper import PiperVoice
+    from piper.config import SynthesisConfig
+    if _V is None: _V = PiperVoice.load(_modele())
+    raw = path + ".raw.wav"
+    with wave.open(raw, "wb") as w:
+        _V.synthesize_wav(prononcer(texte), w, syn_config=SynthesisConfig(speaker_id=VOIX[1], length_scale=VOIX[2], noise_scale=.6, noise_w_scale=.7))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                    "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.3:stop_threshold=-45dB,"
+                    "highpass=f=70,acompressor=threshold=-18dB:ratio=3,volume=1.4", "-ar", str(SR), "-ac", "1", path], check=True)
+    os.remove(raw)
+    with wave.open(path) as w: return w.getnframes() / w.getframerate()
+
+# ---------- icônes ----------
+def icone(d, nom, cx, cy, r, a, col=None):
+    """Icône vectorielle centrée (cx, cy), rayon r, opacité a."""
+    A = R.A(a); O = (col or R.OR2) + (A,); Wt = R.BLANC + (A,); fond = (255, 255, 255, int(A * .08)); lw = max(3, int(r * .09))
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=fond, outline=O, width=lw)
+    s = r * .55
+    if nom == "piece":
+        d.ellipse((cx - s, cy - s, cx + s, cy + s), outline=Wt, width=lw); d.text((cx, cy), "F", font=F(B, int(s * 1.2)), fill=O, anchor="mm")
+    elif nom == "calendrier":
+        d.rounded_rectangle((cx - s, cy - s * .8, cx + s, cy + s), 8, outline=Wt, width=lw); d.rectangle((cx - s, cy - s * .8, cx + s, cy - s * .35), fill=O)
+        d.text((cx, cy + s * .35), "365", font=F(B, int(s * .6)), fill=Wt, anchor="mm")
+    elif nom == "taxi":
+        d.rounded_rectangle((cx - s, cy - s * .1, cx + s, cy + s * .5), 10, fill=O); d.polygon([(cx - s * .6, cy - s * .1), (cx - s * .35, cy - s * .6), (cx + s * .35, cy - s * .6), (cx + s * .6, cy - s * .1)], fill=O)
+        for x in (-.55, .55): d.ellipse((cx + s * x - s * .22, cy + s * .35, cx + s * x + s * .22, cy + s * .8), fill=Wt)
+    elif nom == "tasse":
+        d.rounded_rectangle((cx - s * .7, cy - s * .4, cx + s * .4, cy + s * .7), 10, outline=Wt, width=lw); d.arc((cx + s * .2, cy - s * .2, cx + s * .8, cy + s * .4), -90, 90, fill=Wt, width=lw)
+        for x in (-.4, 0): d.arc((cx + s * x - s * .15, cy - s * 1.0, cx + s * x + s * .15, cy - s * .5), 90, 270, fill=O, width=lw)
+    elif nom == "telephone":
+        d.rounded_rectangle((cx - s * .5, cy - s, cx + s * .5, cy + s), 14, outline=Wt, width=lw); d.ellipse((cx - 6, cy + s * .7 - 6, cx + 6, cy + s * .7 + 6), fill=O)
+    elif nom == "tirelire":
+        d.ellipse((cx - s, cy - s * .6, cx + s * .8, cy + s * .7), outline=Wt, width=lw); d.rectangle((cx - s * .3, cy - s * .75, cx + s * .2, cy - s * .62), fill=O)
+        d.ellipse((cx + s * .3, cy - s * .2, cx + s * .45, cy - s * .05), fill=Wt)
+        for x in (-.6, .3): d.rectangle((cx + s * x, cy + s * .6, cx + s * x + s * .2, cy + s * .9), fill=Wt)
+    elif nom == "cible":
+        for k in (1, .62, .25): d.ellipse((cx - s * k, cy - s * k, cx + s * k, cy + s * k), outline=O if k != .62 else Wt, width=lw)
+    elif nom == "alerte":
+        d.polygon([(cx, cy - s), (cx + s, cy + s * .8), (cx - s, cy + s * .8)], outline=O, width=lw)
+        d.text((cx, cy + s * .2), "!", font=F(B, int(s * 1.1)), fill=O, anchor="mm")
+    elif nom == "coche":
+        d.line([(cx - s * .6, cy), (cx - s * .15, cy + s * .5), (cx + s * .7, cy - s * .5)], fill=O, width=lw * 2, joint="curve")
+    elif nom == "graphique":
+        d.line([(cx - s, cy + s), (cx - s, cy - s)], fill=Wt, width=lw); d.line([(cx - s, cy + s), (cx + s, cy + s)], fill=Wt, width=lw)
+        d.line([(cx - s * .8, cy + s * .5), (cx - s * .2, cy), (cx + s * .2, cy + s * .25), (cx + s * .8, cy - s * .6)], fill=O, width=lw, joint="curve")
+    elif nom == "banque":
+        d.polygon([(cx, cy - s), (cx + s, cy - s * .45), (cx - s, cy - s * .45)], fill=O)
+        for x in (-.7, -.23, .23, .7): d.rectangle((cx + s * x - s * .1, cy - s * .35, cx + s * x + s * .1, cy + s * .6), fill=Wt)
+        d.rectangle((cx - s, cy + s * .65, cx + s, cy + s * .8), fill=O)
+    elif nom == "loupe":
+        d.ellipse((cx - s * .8, cy - s * .8, cx + s * .3, cy + s * .3), outline=Wt, width=lw); d.line([(cx + s * .2, cy + s * .2), (cx + s * .85, cy + s * .85)], fill=O, width=lw * 2)
+    elif nom == "horloge":
+        d.ellipse((cx - s, cy - s, cx + s, cy + s), outline=Wt, width=lw); d.line([(cx, cy), (cx, cy - s * .65)], fill=O, width=lw); d.line([(cx, cy), (cx + s * .45, cy)], fill=O, width=lw)
+
+def icone_anim(im, nom, cx, cy, r, t, t0=0.0, col=None):
+    """Apparition avec léger rebond, puis respiration douce."""
+    p = (t - t0) / .45
+    if p <= 0: return
+    sc = back(min(1, p)) * (1 + .03 * math.sin((t - t0) * 3.2)); rr = max(1, int(r * sc))
+    d = ImageDraw.Draw(im, "RGBA"); icone(d, nom, cx, cy, rr, ease(p), col)
+
+# ---------- sous-titres ----------
+def mots_temps(dit, dur):
+    dit = re.sub(r" ([?!:;])", "\u00a0\\1", L.nb(dit))
+    mots = dit.split(" "); poids = [max(1, len(prononcer(m))) for m in mots]; tot = sum(poids); t = 0; out = []
+    for m, p in zip(mots, poids): out.append((m, t, t + dur * p / tot)); t += dur * p / tot
+    return out
+
+def sous_titres(im, mt, t):
+    """Groupes de ≤ 4 mots (coupés après une ponctuation), mot en cours en or, petit rebond."""
+    if not mt: return
+    groupes, g = [], []
+    for w in mt:
+        g.append(w)
+        if len(g) >= 4 or re.search(r"[.,;:?!]$", w[0]): groupes.append(g); g = []
+    if g: groupes.append(g)
+    cur = next((g for g in groupes if g[0][1] <= t < g[-1][2] + .15), None)
+    if cur is None:
+        if t >= groupes[-1][-1][2]: cur = groupes[-1]
+        else: return
+    d = ImageDraw.Draw(im, "RGBA"); f = F(B, 62); esp = d.textlength(" ", font=f)
+    txt = [w[0] for w in cur]; larg = sum(d.textlength(x, font=f) for x in txt) + esp * (len(txt) - 1)
+    while larg > R.W - 120: f = F(B, f.size - 4); esp = d.textlength(" ", font=f); larg = sum(d.textlength(x, font=f) for x in txt) + esp * (len(txt) - 1)
+    y = 1520; x = (R.W - larg) / 2
+    d.rounded_rectangle((x - 34, y - 58, x + larg + 34, y + 58), 30, fill=(0, 0, 0, 150))
+    for w, a, b in cur:
+        on = a <= t < b; dy = -6 * math.sin(min(1, (t - a) / .15) * math.pi) if on else 0
+        d.text((x, y + dy), w, font=f, fill=(R.OR2 if on else R.BLANC) + (255,), anchor="lm"); x += d.textlength(w, font=f) + esp
+
+# ---------- scènes ----------
+def base(c, prog):
+    im = R.fond(); R.entete(im, prog); return im
+
+def sc_choc(c, s, t, T, prog):
+    im = base(c, prog); d = ImageDraw.Draw(im, "RGBA")
+    if s.get("surtitre"): d.text((R.W // 2, 330), s["surtitre"], font=F(MB, 28), fill=R.OR2 + (255,), anchor="mm")
+    if s.get("icone"): icone_anim(im, s["icone"], R.W // 2, 560, 120, t)
+    Lg = s["grand"]; f = F(B, 96)
+    while max(d.textlength(l, font=f) for l in Lg) > R.W - 120: f = F(B, f.size - 2)
+    n = len(Lg); mt = s["_mt"]
+    for k, l in enumerate(Lg):
+        t0 = mt[min(len(mt) - 1, int(k * len(mt) / n))][1] if mt else 0
+        a = ease((t - t0 + .1) / .35)
+        d.text((R.W // 2, 860 + k * f.size * 1.25 + 30 * (1 - a)), l, font=f, fill=(R.OR2 if k == n - 1 else R.BLANC) + (R.A(a),), anchor="mm")
+    return im
+
+def sc_compteur(c, s, t, T, prog):
+    im = base(c, prog); d = ImageDraw.Draw(im, "RGBA")
+    if s.get("icone"): icone_anim(im, s["icone"], R.W // 2, 540, 120, t)
+    p = ease(min(1, t / max(.8, s["_dur"] * .8))); v = s["a"] * p
+    txt = L.nb(f"{int(round(v)):,}".replace(",", " ") + (s.get("suffixe") and " " + s["suffixe"] or ""))
+    f = F(B, 130)
+    while d.textlength(txt, font=f) > R.W - 100: f = F(B, f.size - 4)
+    d.text((R.W // 2, 880), txt, font=f, fill=R.OR2 + (255,), anchor="mm")
+    d.text((R.W // 2, 1010), s.get("label", ""), font=F(M, 46), fill=R.PALE + (R.A(ease(t / .5)),), anchor="mm")
+    if p >= 1: d.line((R.W // 2 - 200, 1070, R.W // 2 + 200, 1070), fill=R.OR2 + (R.A(ease((t - s["_dur"] * .8) / .3)),), width=5)
+    return im
+
+def sc_icones(c, s, t, T, prog):
+    im = base(c, prog); d = ImageDraw.Draw(im, "RGBA"); it = s["items"]; n = len(it); mt = s["_mt"]
+    if s.get("surtitre"): d.text((R.W // 2, 420), s["surtitre"], font=F(B, 34), fill=R.OR2 + (255,), anchor="mm")
+    xs = [R.W * (k + 1) / (n + 1) for k in range(n)]; r = 105 if n <= 3 else 90
+    for k, (nom, leg) in enumerate(it):
+        # apparition quand la voix prononce la légende (1er mot qui y correspond), sinon réparti
+        cle = leg.split()[-1].lower().strip(".,;:!?"); t0 = next((a for w, a, b in mt if cle in w.lower()), k * s["_dur"] / n)
+        icone_anim(im, nom, int(xs[k]), 820, r, t, t0 - .1)
+        a = ease((t - t0) / .4)
+        fl = F(MB, 38 if n <= 3 else 32); Ll = wrap(d, leg, fl, R.W / (n + .3))
+        for j, l in enumerate(Ll): d.text((xs[k], 980 + j * 46), l, font=fl, fill=R.BLANC + (R.A(a),), anchor="mm")
+    if s.get("somme"):
+        a = ease((t - s["_dur"] * .75) / .4)
+        d.text((R.W // 2, 1190), s["somme"], font=F(B, 64), fill=R.OR2 + (R.A(a),), anchor="mm")
+    return im
+
+def sc_texte(c, s, t, T, prog, titre=None):
+    im = base(c, prog); d = ImageDraw.Draw(im, "RGBA"); a = ease(t / .4)
+    if s.get("icone"): icone_anim(im, s["icone"], R.W // 2, 480, 105, t)
+    st = titre or s.get("surtitre", "")
+    d.text((R.W // 2, 650), st, font=F(B, 36), fill=R.OR2 + (R.A(a),), anchor="mm")
+    d.line((R.W // 2 - 60, 695, R.W // 2 + 60, 695), fill=R.OR2 + (R.A(a),), width=4)
+    f = F(B, 64); Lt = wrap(d, s["texte"], f, R.W - 150)
+    while len(Lt) > 5: f = F(B, f.size - 4); Lt = wrap(d, s["texte"], f, R.W - 150)
+    for k, l in enumerate(Lt):
+        ak = ease((t - .25 - .2 * k) / .4)
+        d.text((R.W // 2, 800 + k * f.size * 1.3 + 20 * (1 - ak)), l, font=f, fill=R.BLANC + (R.A(ak),), anchor="mm")
+    return im
+
+def sc_fin(c, s, t, T, prog):
+    c2 = dict(c); c2["cta_fin"] = s.get("cta_fin", c.get("cta_fin", ["Discipline aujourd'hui,", "décisions éclairées demain."]))
+    return R.s_fin(c2, t, T, prog)
+
+TYPES = {"choc": sc_choc, "compteur": sc_compteur, "icones": sc_icones, "texte": sc_texte,
+         "geste": lambda c, s, t, T, p: sc_texte(c, dict(s, icone=s.get("icone", "cible")), t, T, p, "TON GESTE DU JOUR"), "fin": sc_fin}
+
+def image(c, s, t, T, prog):
+    im = TYPES[s["type"]](c, s, t, T, prog)
+    if s["type"] != "fin": sous_titres(im, s["_mt"], t - .15)
+    d = ImageDraw.Draw(im, "RGBA"); R.pied(d, c); return im
+
+# ---------- montage ----------
+def preparer(c, tmpd):
+    t0 = 0
+    for k, s in enumerate(c["scenes"]):
+        s["_wav"] = os.path.join(tmpd, f"v{k}.wav"); s["_dur"] = synth(s["dit"], s["_wav"])
+        s["_mt"] = mots_temps(s["dit"], s["_dur"]); s["_T"] = max(2.4, s["_dur"] + (.9 if s["type"] == "fin" else .5)); s["_t0"] = t0; t0 += s["_T"]
+    return t0
+
+def verifier(c):
+    L.verifier({"source": c.get("source"), "controle": c.get("controle", []), "x": [s["dit"] for s in c["scenes"]]})
+    txt = json.dumps(c, ensure_ascii=False).lower()
+    for m in ("notre méthode", "campusbourse.com/methode", "la méthode campus"): assert m not in txt, f"REGLES §9 : {m}"
+
+def reel(c, out, images_pre=None):
+    tmpd = tempfile.mkdtemp(); tot = preparer(c, tmpd)
+    if images_pre:
+        for k, s in enumerate(c["scenes"]):
+            image(c, s, s["_T"] * .7, s["_T"], (s["_t0"] + s["_T"] * .7) / tot).convert("RGB").save(f"{images_pre}_{k}.jpg", quality=90)
+        print("ok images", round(tot, 1), "s"); shutil.rmtree(tmpd); return
+    files = []
+    for k, s in enumerate(c["scenes"]):
+        o = os.path.join(tmpd, f"s{k}.mp4")
+        R.encode(lambda t, T, s=s: image(c, s, t, T, (s["_t0"] + t) / tot), s["_T"], o, k > 0, k < len(c["scenes"]) - 1); files.append(o)
+    lst = os.path.join(tmpd, "l.txt"); open(lst, "w").write("".join(f"file '{x}'\n" for x in files))
+    vid = os.path.join(tmpd, "v.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", vid], check=True)
+    # piste voix complète (chaque phrase à son départ de scène + 0,15 s)
+    voix = np.zeros(int((tot + .5) * SR), np.float32)
+    for s in c["scenes"]:
+        with wave.open(s["_wav"]) as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+        i = int((s["_t0"] + .15) * SR); voix[i:i + len(x)] += x[:len(voix) - i]
+    vw = os.path.join(tmpd, "voix.wav")
+    with wave.open(vw, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(voix, -1, 1) * 32767).astype(np.int16).tobytes())
+    import musique_douce
+    mw = os.path.join(tmpd, "m.wav"); musique_douce.ecrire(mw, musique_douce.piste(tot, "voix-" + os.path.basename(out)))
+    tmp = out + ".tmp.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", vw, "-i", mw, "-filter_complex",
+                    "[1:a]aresample=44100,asplit=2[v][sc];[2:a]aresample=44100,volume=0.35[m];"
+                    "[m][sc]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[md];"
+                    "[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, out); shutil.rmtree(tmpd); print("ok reel", out, round(tot, 1), "s")
+
+if __name__ == "__main__":
+    a = sys.argv[1:]; c = json.load(open(a[0], encoding="utf-8")); verifier(c)
+    c.setdefault("mention", "Éducation financière. Pas un conseil en investissement.")
+    for s in c["scenes"]:
+        for k in ("grand", "texte", "label", "somme"):
+            if k in s: s[k] = L.nb(s[k])
+    reel(c, a[1], a[a.index("--images") + 1] if "--images" in a else None)

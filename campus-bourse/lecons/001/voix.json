@@ -1,0 +1,18 @@
+{
+ "numero": 1,
+ "source": "Calcul Campus Bourse (exemple pédagogique).",
+ "controle": [["1000*365", 365000], ["1000*365*2", 730000]],
+ "scenes": [
+  {"type": "choc", "surtitre": "LA LEÇON DE DISCIPLINE · N° 1", "icone": "piece", "grand": ["1 000 F par jour.", "Tu trouves ça petit ?"],
+   "dit": "1 000 F par jour. Tu trouves ça petit ?"},
+  {"type": "compteur", "icone": "calendrier", "a": 365000, "suffixe": "F", "label": "mis de côté en un an",
+   "dit": "Fais le calcul. Sur un an, ça fait 365 000 F."},
+  {"type": "icones", "surtitre": "OÙ PARTENT TES 1 000 F ?", "items": [["taxi", "Un taxi"], ["tasse", "Un café"], ["telephone", "Du crédit"]],
+   "somme": "Petit, un par un.", "dit": "Un taxi. Un café. Du crédit téléphone. Rien de grave, un par un."},
+  {"type": "texte", "surtitre": "LA RÈGLE", "icone": "tirelire", "texte": "Ce n'est pas ce que tu gagnes qui te fait épargner. C'est ce que tu mets de côté, chaque jour.",
+   "dit": "Retiens ça : ce n'est pas ce que tu gagnes qui te fait épargner. C'est ce que tu mets de côté, chaque jour."},
+  {"type": "geste", "texte": "Choisis une dépense de 1 000 F que tu ne feras plus. Ce soir, mets ces 1 000 F de côté.",
+   "dit": "Ton geste du jour : choisis une dépense de 1 000 F que tu ne feras plus. Et ce soir, mets-les de côté."},
+  {"type": "fin", "dit": "Crée ton compte gratuit sur campusbourse.com."}
+ ]
+}
