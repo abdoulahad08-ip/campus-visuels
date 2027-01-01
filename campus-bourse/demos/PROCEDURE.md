@@ -1,3 +1,7 @@
+> **VIDÉO COMMENTÉE (01/01/2027, PRIORITAIRE)** : la démo se rend avec outils/reel_voix.py : choc (accroche), une scène « ecran » par étape
+> (image, crop, focus, titre repris de demo.json ; la voix explique ce que montre la zone encadrée), « texte » À RETENIR. Une seule version (sombre)
+> pour Facebook et TikTok. Vidéo : reel_voix.mp4. Kit YouTube obligatoire. Rien sur notre méthode (REGLES §9) ; zones interdites du CATALOGUE hors crop.
+
 > **KIT YOUTUBE (01/01/2027, prioritaire)** : après la programmation, prépare et envoie le kit YouTube Shorts de la vidéo selon campus-bourse/youtube/PROCEDURE.md (publication manuelle par l'utilisateur).
 
 > **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**

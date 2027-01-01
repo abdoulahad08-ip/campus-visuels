@@ -1,3 +1,7 @@
+> **VIDÉO COMMENTÉE (01/01/2027, PRIORITAIRE)** : le Reel Facebook de la fiche se rend avec outils/reel_voix.py (modèle validé : fiches/SCRC/voix.json :
+> choc, « barres » des résultats ou dividendes par année, « icones » de ce que ça change pour l'actionnaire, « texte » LE PIÈGE ou LA LEÇON, « geste »
+> surtitre « TON RÉFLEXE »). Même contrôle des chiffres que fiche.json (« controle »). Vidéo : reel_voix.mp4 au lieu de reel_fiche.mp4. Kit YouTube obligatoire.
+
 > **KIT YOUTUBE (01/01/2027, prioritaire)** : après la programmation, prépare et envoie le kit YouTube Shorts de la vidéo selon campus-bourse/youtube/PROCEDURE.md (publication manuelle par l'utilisateur).
 
 > **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**

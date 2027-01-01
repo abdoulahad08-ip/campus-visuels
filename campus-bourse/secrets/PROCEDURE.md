@@ -1,3 +1,9 @@
+> **VIDÉO COMMENTÉE (01/01/2027, PRIORITAIRE sur les consignes de rendu vidéo de ce fichier)** : le Reel du Secret (TikTok 12h, Facebook 13h) se rend avec
+> outils/reel_voix.py, pas reel_secret.py. Écris secrets/<NNN>/voix.json : choc (l'accroche, icône), puis pour chaque étape une scène « barres »,
+> « compteur » ou « icones » avec les MÊMES chiffres que secret.json, une scène « texte » (surtitre « À RETENIR »), une scène « geste » (surtitre
+> « VÉRIFIE-LE TOI-MÊME ») ; « dit » court, oral, tutoiement ; « controle » pour chaque calcul ; pas de scène fin (imposée). Modèle : fiches/SCRC/voix.json.
+> Le PDF LinkedIn reste fait avec reel_secret.py. Vidéo : reel_voix.mp4 (35-55 s). Kit YouTube : campus-bourse/youtube/PROCEDURE.md.
+
 > **KIT YOUTUBE (01/01/2027, prioritaire)** : après la programmation, prépare et envoie le kit YouTube Shorts de la vidéo selon campus-bourse/youtube/PROCEDURE.md (publication manuelle par l'utilisateur).
 
 > **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**

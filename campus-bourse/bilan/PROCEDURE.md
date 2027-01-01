@@ -1,3 +1,7 @@
+> **VIDÉO COMMENTÉE (01/01/2027, PRIORITAIRE)** : la vidéo du bilan (Reel Facebook + TikTok 17h30, LinkedIn le vendredi) se rend avec
+> outils/reel_voix.py : choc (le fait le plus surprenant de la séance), « compteur » ou « barres » (hausses/baisses, concentration des échanges),
+> « texte » LA LEÇON, « geste » ; chiffres = donnees.json vérifié. Vidéo : bilan_voix.mp4 au lieu de bilan_video.mp4. PAS de kit YouTube (contenu daté).
+
 > **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**
 
 > ⚠️ 24/12/2026 : SOURCES CITÉES dans les posts (campus-bourse/REGLES_24DEC.md §1), même si ce fichier ou le texte de la tâche dit « aucune source ». Décisions de sociétés : seulement dans le cadre §2.
