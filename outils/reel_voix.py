@@ -1,7 +1,8 @@
 """Reel COMMENTÉ (voix d'homme jeune, dynamique et posée = voix « D », choisie par l'utilisateur le 01/01/2027),
 sous-titres mot par mot (mot dit en or), icônes animées expliquées, compteurs. 1080x1920, 30 i/s, thème sombre, logo.
 
-Usage : python3 -I outils/reel_voix.py script.json sortie.mp4 [--images prefixe]
+Usage : python3 -I outils/reel_voix.py script.json sortie.mp4 [--images prefixe] [--clair]
+  --clair : fond blanc/ivoire (décision du 01/01/2027) : MARDI et JEUDI pour toutes les vidéos, MERCREDI pour la démo (date de publication)
 Prérequis (une fois) : pip install --break-system-packages piper-tts onnxruntime num2words ;
   voix téléchargée automatiquement dans ~/.cache/campus-voix (huggingface rhasspy/piper-voices fr_FR-upmc-medium, locuteur « pierre »).
 
@@ -156,7 +157,7 @@ def sous_titres(im, mt, t):
     d.rounded_rectangle((x - 34, y - 58, x + larg + 34, y + 58), 30, fill=(0, 0, 0, 150))
     for w, a, b in cur:
         on = a <= t < b; dy = -6 * math.sin(min(1, (t - a) / .15) * math.pi) if on else 0
-        d.text((x, y + dy), w, font=f, fill=(R.OR2 if on else R.BLANC) + (255,), anchor="lm"); x += d.textlength(w, font=f) + esp
+        d.text((x, y + dy), w, font=f, fill=((230, 170, 60) if on else (242, 238, 228)) + (255,), anchor="lm"); x += d.textlength(w, font=f) + esp
 
 # ---------- scènes ----------
 def base(c, prog):
@@ -223,8 +224,8 @@ def sc_fin(c, s, t, T, prog):
     """Fin commune à TOUTES les vidéos (01/01/2027) : logo, 3 bénéfices, villes, bouton, site."""
     im = R.fond(); d = ImageDraw.Draw(im, "RGBA"); a = ease(t / .5)
     d.rounded_rectangle((60, 52, R.W - 60, 60), 4, fill=R.OR2 + (255,))
-    from logo import negatif
-    lg = negatif(130, devise=True); lay = Image.new("RGBA", lg.size); lay.paste(lg, (0, 0))
+    from logo import negatif, badge
+    lg = badge(170, "hd") if R.CLAIR else negatif(130, devise=True); lay = Image.new("RGBA", lg.size); lay.paste(lg, (0, 0))
     lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a))); im.paste(lay, ((R.W - lg.width) // 2, 250), lay); d = ImageDraw.Draw(im, "RGBA")
     mt = s["_mt"]
     def quand(mot, defaut):
@@ -356,4 +357,6 @@ if __name__ == "__main__":
         if s.get("image") and not os.path.isabs(s["image"]): s["image"] = os.path.normpath(os.path.join(base_dir, s["image"]))
         for k in ("grand", "texte", "label", "somme"):
             if k in s: s[k] = L.nb(s[k])
+    if "--clair" in a:   # fond clair « de temps en temps » (décision du 01/01/2027 : mardi et jeudi)
+        R.CLAIR = True; R.BLANC, R.PALE, R.OR2, R.BG = R._FORET, R._GRIS, R.OR, (247, 243, 234)
     reel(c, a[1], a[a.index("--images") + 1] if "--images" in a else None)

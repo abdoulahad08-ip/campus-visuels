@@ -89,3 +89,7 @@ Test avant publication : si l'accroche ne surprendrait pas un investisseur de la
 Phrase dite (voix D) et reprise à l'écran : « Pour consulter la fiche complète, la fiabilité des données et suivre les sociétés cotées à la BRVM
 depuis Abidjan, Dakar, Cotonou, Lomé, Ouagadougou, Niamey ou Bamako, ouvrez un compte gratuit sur campusbourse.com. » Bouton : « Ouvrez un compte gratuit ».
 Imposée par outils/reel_voix.py (FIN_DIT). Les légendes écrites des posts gardent leur CTA (TON.md « CTA UNIQUE »).
+
+## FOND CLAIR « DE TEMPS EN TEMPS » (décision de l'utilisateur, 01/01/2027)
+Toutes les vidéos commentées (outils/reel_voix.py) passent en fond blanc/ivoire avec l'option `--clair` : le MARDI et le JEUDI pour toutes les vidéos
+(leçon, Secret, fiche, bilan, Reel de 20h), et le MERCREDI pour la démo. Les autres jours : fond sombre. Date = date de PUBLICATION.
