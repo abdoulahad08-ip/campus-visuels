@@ -1,3 +1,5 @@
+> **KIT YOUTUBE (01/01/2027, prioritaire)** : après la programmation, prépare et envoie le kit YouTube Shorts de la vidéo selon campus-bourse/youtube/PROCEDURE.md (publication manuelle par l'utilisateur).
+
 > **30/12/2026 — CTA : modèle unique « 👉 Crée ton compte gratuit et … » (TON.md, section CTA UNIQUE), prioritaire sur tout CTA ci-dessous.**
 
 # « LA DÉMO » — vidéo pro sur les vrais écrans du site (décision de l'utilisateur du 26/12/2026)

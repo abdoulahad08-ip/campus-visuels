@@ -1,3 +1,5 @@
+> **KIT YOUTUBE (01/01/2027, prioritaire)** : après la programmation, prépare et envoie le kit YouTube Shorts de la vidéo selon campus-bourse/youtube/PROCEDURE.md (publication manuelle par l'utilisateur).
+
 # « LA LEÇON DE DISCIPLINE » — TikTok 9h00, lundi au vendredi (décision de l'utilisateur du 31/12/2026)
 Remplace « La une du jour » sur TikTok (la une n'est plus publiée nulle part). Outil : outils/reel_lecon.py (docstring). ~20-25 s, thème sombre, logo.
 Sujet : TROUVER l'argent à investir et tenir la discipline (budget, épargne, petites fuites, dettes, fonds d'urgence, frais, horizon, régularité,
