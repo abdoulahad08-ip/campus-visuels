@@ -1,0 +1,48 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "theme": "foret",
+   "tag": "Psychologie de l'investisseur",
+   "title": "*−50 %* en 4 mois. *+83 %* sur l'année.",
+   "body": "SETAO CI en 2026. Même action. Même année. Cours de fin de mois."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Le premier semestre",
+   "title": "De 1 325 F à *3 550 F*",
+   "body": "31/12/2025 : 1 325 F. 30/06/2026 : 3 550 F. Le cours a presque triplé en six mois."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "La chute",
+   "title": "Puis *1 780 F* fin octobre",
+   "body": "−50 % en quatre mois. Sur le relevé, la moitié de la valeur a disparu. C'est là que la peur décide."
+  },
+  {
+   "type": "resultat",
+   "theme": "or",
+   "tag": "Clôture du 31/12/2026",
+   "title": "Même titre, *trois histoires*",
+   "big": "2 430 F",
+   "body": "Gardé toute l'année : +83 %. Acheté fin juin à 3 550 F : −31,5 %. Vendu fin octobre : sorti à 1 780 F."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "La leçon",
+   "title": "Décide *avant* la chute, pas pendant",
+   "body": "Écris ta règle avant d'acheter. Relis les comptes, pas seulement le cours. En octobre, rien ne disait que le cours remonterait."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Le cours *et* les comptes",
+   "body": "Données historiques et comptes publiés de chaque société. 7 jours d'accès complet offerts. Source : BRVM, cours de fin de mois 2026.",
+   "big": "campusbourse.com"
+  }
+ ]
+}
