@@ -1,0 +1,60 @@
+{
+ "territoire": "bourse",
+ "slides": [
+  {
+   "type": "curiosite",
+   "tag": "Le test du crash",
+   "title": "Le marché monte. Un secteur : *−47 %*.",
+   "body": "BRVM, janvier à novembre 2023.\nVrais cours de fin de mois.\nTon portefeuille aurait tenu ?"
+  },
+  {
+   "type": "probleme",
+   "tag": "Du 31/01 au 30/11/2023",
+   "title": "*10 mois* de baisse d'affilée",
+   "body": "Les 4 sociétés agro-industrielles.\nHévéa, palmier à huile, sucre.\nPas un seul mois en hausse."
+  },
+  {
+   "type": "resultat",
+   "tag": "Le secteur agro-industriel",
+   "title": "En 10 mois",
+   "big": "−47,2 %",
+   "body": "Moyenne des 4, à parts égales.\nLa pire : −63,9 %.\nLa moins touchée : −32,0 %."
+  },
+  {
+   "type": "resultat",
+   "theme": "corail",
+   "tag": "Pendant ce temps",
+   "title": "Les 40 autres actions",
+   "big": "+8,1 %",
+   "body": "25 en hausse, 14 en baisse.\nMême marché, même période.\nLe choc est resté dans un secteur."
+  },
+  {
+   "type": "probleme",
+   "theme": "foret",
+   "tag": "Avec 1 000 000 F",
+   "title": "Tout dans *un seul* secteur ?",
+   "body": "Sur les 4 agro : 528 181 F.\nSur les 40 autres : 1 080 561 F.\nAvec 35 % en agro : 887 228 F.\n\nCalcul d'exemple, hors frais et dividendes."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "Ce que les comptes ont montré",
+   "title": "Bénéfice cumulé : *−72,5 %*",
+   "body": "65,3 Md F sur l'exercice 2022.\n17,9 Md F sur l'exercice 2023.\nQuatre actions. Un seul secteur.\nUn seul choc."
+  },
+  {
+   "type": "solution",
+   "theme": "ivoire",
+   "tag": "La règle",
+   "title": "Compte tes *secteurs*, pas tes lignes",
+   "body": "4 actions d'un même secteur = 1 seul pari.\nRetour au niveau de janvier 2023 :\nfin mai 2025. Le passé ne garantit rien.\n\nSource : BRVM, cotes 31/01-30/11/2023.\nÉtats financiers publiés, 2022-2023."
+  },
+  {
+   "type": "cta",
+   "tag": "Campus Bourse",
+   "title": "Ton portefeuille passe *le test ?*",
+   "body": "Mon portefeuille t'alerte si un secteur\ndépasse 35 % de ton capital.\nEssai gratuit 7 jours.\nPas un conseil en investissement.",
+   "big": "campusbourse.com"
+  }
+ ]
+}

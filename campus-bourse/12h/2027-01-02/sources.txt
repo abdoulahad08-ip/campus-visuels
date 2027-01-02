@@ -1,0 +1,4 @@
+Test du crash 02/01/2027 — secteur agro-industriel BRVM (PALC Palm CI, SCRC Sucrivoire, SOGC SOGB, SPHC SAPH CI ; non nommées dans le post)
+- Cours : BRVM, Bulletins officiels de la cote de fin de mois du 31/01/2023 au 30/11/2023 (historique/mensuel.csv, liste SOURCES_BOC.txt), ajustés FRACTIONNEMENTS.csv ; hors dividendes ; 44 actions (SICC et BNBC exclues : sauts non expliqués).
+- Résultats nets 2022/2023 et dividendes de l'exercice 2022 : classeur v8 'Données historiques' (états financiers publiés) l. 124-128 (SAPH), 196-200 (Sucrivoire), 304-308 (SOGB), 316-320 (Palm CI).
+- Calculs : 12h/2027-01-02/calculs.py -> calculs_sortie.txt.

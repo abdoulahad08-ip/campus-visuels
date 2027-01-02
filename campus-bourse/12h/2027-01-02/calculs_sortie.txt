@@ -1,0 +1,22 @@
+exclu (saut non expliqué) SICC
+exclu (saut non expliqué) BNBC
+titres 44 | agro 4 : -47.2% {'PALC': (10000.0, 6800.0, -32.0), 'SCRC': (800.0, 495.0, -38.1), 'SOGC': (5740.0, 2600.0, -54.7), 'SPHC': (5540.0, 2000.0, -63.9)}
+autres 40 moyenne 8.1% en hausse 25 en baisse 14
+toute la cote 3.0%
+1 M sur les 4 agro -> 528181
+1 M sur les 40 autres -> 1080561
+portefeuille 35% agro / reste autres -> -11.3% -> 887228 F
+hausse nécessaire pour effacer la baisse agro : +89%
+retour du panier agro au niveau du 31/01/2023 : 20250530 1.065
+mois 20230228 agro -3.7%
+mois 20230331 agro -1.4%
+mois 20230428 agro -5.4%
+mois 20230531 agro -9.7%
+mois 20230630 agro -4.1%
+mois 20230731 agro -10.2%
+mois 20230831 agro -4.0%
+mois 20230929 agro -3.2%
+mois 20231031 agro -11.0%
+mois 20231130 agro -8.4%
+résultat net cumulé des 4 (Md F) 2022 -> 2023 : 65.28 -> 17.93 (-72.5%)
+agro avec dividende de l'exercice 2022 : -40.4% [-19.9, -38.1, -45.0, -58.6]
