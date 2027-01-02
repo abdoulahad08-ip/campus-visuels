@@ -1,0 +1,61 @@
+{
+ "source": "Écran réel de Campus Bourse (fiche société, section Dividende & rendement) ; société non nommée.",
+ "mention": "Éducation financière. Pas un conseil en investissement.",
+ "scenes": [
+  {
+   "type": "choc",
+   "surtitre": "TON DIVIDENDE · BRVM",
+   "icone": "piece",
+   "grand": [
+    "Tu achètes pour le dividende.",
+    "Et s'il baisse",
+    "l'an prochain ?"
+   ],
+   "dit": "Tu achètes une action pour son dividende. Et s'il baisse l'an prochain, tu le verrais venir ?"
+  },
+  {
+   "type": "texte",
+   "surtitre": "LE PROBLÈME",
+   "icone": "alerte",
+   "texte": "Un beau rendement, seul, ne dit pas si le dividende peut durer.",
+   "dit": "Le problème : un beau rendement, seul, ne dit pas si le dividende peut durer. On regarde le montant versé. Rarement ce que la société gagne."
+  },
+  {
+   "type": "ecran",
+   "image": "dividende-rendement.png",
+   "crop": [
+    0,
+    0,
+    926,
+    1160
+   ],
+   "focus": [
+    40,
+    690,
+    890,
+    865
+   ],
+   "titre": "4 chiffres, un seul bloc",
+   "dit": "Sur la fiche de chaque société, un bloc réunit quatre chiffres. Le dernier dividende validé, le rendement, la part du bénéfice reversée, et la régularité des versements."
+  },
+  {
+   "type": "icones",
+   "surtitre": "CE QUE TU GAGNES",
+   "items": [
+    [
+     "loupe",
+     "Part reversée"
+    ],
+    [
+     "calendrier",
+     "Régularité"
+    ],
+    [
+     "horloge",
+     "Un seul écran"
+    ]
+   ],
+   "dit": "Tu vois la part du bénéfice reversée. Tu vois la régularité des versements. Et tout tient sur un seul écran, sans ouvrir un rapport annuel."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Reel 20h — samedi 02/01/2027 (fond sombre, vidéo commentée outils/reel_voix.py, voix D, 49 s)
+Angle commercial du samedi : démo d'une autre fonctionnalité réelle (ni Comparer, ni lecture 5-10 ans, ni analyse technique : 2 derniers Reels de 20h et 2 dernières démos).
+Fonctionnalité : section « Dividende & rendement » de la fiche société (dernier dividende validé, rendement, part du bénéfice reversée, régularité sur 5 ans).
+Angle : « changer de chaise » — attendre le dividende sans lire le bénéfice → 4 chiffres sur un seul écran, sans rapport annuel (psy : temps ; aujourd'hui 12h et 16h = succes).
+Capture : captures/sources/dividende-rendement.png (CAPTURES_AUTORISEES), version réagencée en colonne (copie de 20h/2026-12-18) ; société non nommée ; aucun statut, score, prix sécurisé ni valeur projetée. Dernier usage : 18/12 et 21/12.
+Scènes : choc (accroche) · texte LE PROBLÈME · ecran (cadre or sur la part reversée) · icones (3 bénéfices) · fin imposée.
+Lien : https://campusbourse.com/inscription (UTM dividende_jan_uemoa) ; jamais /dividendes.
+anti_repetition : OK 0,19.
+[psy: temps] [leviers: E,C,Co,A,F] [src: écran réel Campus Bourse, société non nommée ; aucun fait chiffré cité dans les légendes]
+Réseaux : TikTok 20h00 + Reel Facebook 20h00.
